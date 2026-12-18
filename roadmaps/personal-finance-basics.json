@@ -1,0 +1,277 @@
+{
+  "title": "Personal Finance: Budget, Save, Invest",
+  "description": "Know where your money goes, build a safety cushion, clear expensive debt and start investing.",
+  "level": "Beginner",
+  "icon": "coins",
+  "capstone": "Write a one-page money plan that runs mostly by itself, and follow it for a month",
+  "stages": [
+    {
+      "title": "See where your money goes",
+      "days": 6,
+      "objective": "You can't change what you can't see. Start with a true picture, not a perfect budget.",
+      "skipIf": "say within 10% what you spent last month",
+      "learn": [
+        {
+          "title": "Income, fixed costs and spending that varies",
+          "links": [
+            {
+              "title": "How to create a budget and stick with it",
+              "url": "https://www.consumerfinance.gov/archive/blog/budgeting-how-to-create-a-budget-and-stick-with-it/"
+            }
+          ]
+        },
+        {
+          "title": "Working out your net worth",
+          "links": [
+            {
+              "title": "Your Money, Your Goals toolkit",
+              "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+            }
+          ]
+        },
+        {
+          "title": "Budget methods: 50/30/20 and zero-based",
+          "links": [
+            {
+              "title": "Steps to get your money sorted",
+              "url": "https://moneysmart.gov.au/budgeting/steps-to-get-your-money-sorted"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Three-month spending map",
+        "deliverable": "Three months of transactions sorted into no more than 10 groups, with monthly averages.",
+        "doneWhen": [
+          "Every account and card is included",
+          "Yearly bills are spread over 12 months",
+          "You named your three largest groups"
+        ],
+        "need": [
+          "Bank and card statements for three months"
+        ],
+        "watchOutFor": [
+          "Cash and shared costs are easy to miss",
+          "Don't judge the numbers yet, only record them"
+        ]
+      },
+      "questions": [
+        "Which cost surprised you most?",
+        "Which of your costs could change within a month?"
+      ],
+      "milestone": "Know your average monthly income, costs and what's left"
+    },
+    {
+      "title": "Build a safety cushion",
+      "days": 6,
+      "objective": "A small emergency fund stops one bad week from turning into debt.",
+      "skipIf": "cover a surprise bill without borrowing",
+      "learn": [
+        {
+          "title": "How much to keep, and where",
+          "links": [
+            {
+              "title": "An essential guide to building an emergency fund",
+              "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+            }
+          ]
+        },
+        {
+          "title": "Interest, inflation and savings accounts",
+          "links": [
+            {
+              "title": "Compound interest calculator",
+              "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+            }
+          ]
+        },
+        {
+          "title": "Paying yourself first, automatically",
+          "links": [
+            {
+              "title": "How to start saving",
+              "url": "https://moneysmart.gov.au/saving/how-to-start-saving"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "An automatic transfer",
+        "deliverable": "A separate savings account with a target, and a transfer that runs the day after you're paid.",
+        "doneWhen": [
+          "The account is separate from daily spending",
+          "The first transfer has gone through",
+          "The target is one month of essential costs to start"
+        ],
+        "watchOutFor": [
+          "Check the account is covered by deposit protection",
+          "Start with an amount you won't need to take back"
+        ]
+      },
+      "questions": [
+        "Why shouldn't an emergency fund be invested in shares?",
+        "What counts as an emergency for you? Write three."
+      ],
+      "milestone": "Have a savings transfer that happens without you"
+    },
+    {
+      "title": "Deal with debt",
+      "days": 6,
+      "objective": "Interest works against you faster than investing works for you, so order matters.",
+      "skipIf": "list every debt with its interest rate",
+      "learn": [
+        {
+          "title": "What an annual percentage rate really costs",
+          "links": [
+            {
+              "title": "What is a credit card interest rate?",
+              "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-interest-rate-what-does-apr-mean-en-44/"
+            }
+          ]
+        },
+        {
+          "title": "Highest rate first, or smallest balance first",
+          "links": [
+            {
+              "title": "How to reduce your debt",
+              "url": "https://www.consumerfinance.gov/archive/blog/how-reduce-your-debt/"
+            }
+          ]
+        },
+        {
+          "title": "Credit reports and scores",
+          "links": [
+            {
+              "title": "Credit reports and scores",
+              "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Payoff plan",
+        "deliverable": "A list of your debts with rates and minimums, an order, and the month each one ends. No debt? Check your credit report for errors.",
+        "doneWhen": [
+          "All minimum payments are automatic",
+          "Extra money goes to one debt at a time",
+          "You know the total interest you'll avoid"
+        ],
+        "watchOutFor": [
+          "Missing a minimum payment costs more than any plan saves",
+          "If you can't pay minimums, talk to a free debt adviser now"
+        ]
+      },
+      "questions": [
+        "Why does the highest-rate order cost least?",
+        "When could the smallest-first order still be the better choice?"
+      ],
+      "milestone": "Know the date your last expensive debt ends"
+    },
+    {
+      "title": "Invest simply",
+      "days": 7,
+      "objective": "Broad, cheap funds held for a long time do better than most attempts to be clever.",
+      "skipIf": "explain what an index fund is to a friend",
+      "learn": [
+        {
+          "title": "Risk, return and time",
+          "links": [
+            {
+              "title": "Asset allocation and diversification",
+              "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+            }
+          ]
+        },
+        {
+          "title": "Index funds, and why fees matter",
+          "links": [
+            {
+              "title": "Index funds",
+              "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4"
+            }
+          ]
+        },
+        {
+          "title": "Pensions, workplace plans and tax-friendly accounts",
+          "links": [
+            {
+              "title": "Introduction to investing",
+              "url": "https://www.investor.gov/introduction-investing"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-page investing policy",
+        "deliverable": "Your goal, time frame, mix of shares and bonds, the fund types you'd use and what you'd do if prices fell 30%.",
+        "doneWhen": [
+          "Yearly fees are written down as a percentage",
+          "Money needed within five years isn't in shares",
+          "It says when you will look, and when you won't"
+        ],
+        "watchOutFor": [
+          "Anyone who promises returns without risk is selling a scam",
+          "Rules and accounts differ by country, so check yours"
+        ]
+      },
+      "questions": [
+        "Why does a 1% fee matter so much over 30 years?",
+        "What would make you sell, other than fear?"
+      ],
+      "milestone": "Write an investing policy you could follow in a bad year"
+    },
+    {
+      "title": "Protect it and put it on autopilot",
+      "days": 5,
+      "objective": "A good plan needs little willpower: automatic, insured and checked once a month.",
+      "skipIf": "run your finances in under an hour a month",
+      "learn": [
+        {
+          "title": "The insurance you need, and what you don't",
+          "links": [
+            {
+              "title": "Moneysmart: insurance and money guides",
+              "url": "https://moneysmart.gov.au/"
+            }
+          ]
+        },
+        {
+          "title": "Spotting fraud and scams",
+          "links": [
+            {
+              "title": "Fraud and scams",
+              "url": "https://www.consumerfinance.gov/consumer-tools/fraud/"
+            }
+          ]
+        },
+        {
+          "title": "Setting goals with dates and amounts",
+          "links": [
+            {
+              "title": "Savings goal calculator",
+              "url": "https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Your one-page money plan",
+        "deliverable": "One page with accounts, automatic payments, goals with dates and a 30-minute monthly check-in.",
+        "doneWhen": [
+          "Every goal has an amount and a date",
+          "Bills, savings and debt payments are automatic",
+          "Someone you trust knows where the page is"
+        ],
+        "watchOutFor": [
+          "This is general education, not personal advice",
+          "Review it when your job, home or family changes"
+        ]
+      },
+      "questions": [
+        "What would break your plan, and what's the backup?",
+        "Which three numbers will you check each month?"
+      ],
+      "milestone": "Run one full month on the plan"
+    }
+  ]
+}

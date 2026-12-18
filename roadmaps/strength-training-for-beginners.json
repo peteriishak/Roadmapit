@@ -1,0 +1,277 @@
+{
+  "title": "Strength Training for Beginners",
+  "description": "Learn the main lifts, train three days a week and add weight safely over eight weeks.",
+  "level": "Beginner",
+  "icon": "dumbbell",
+  "capstone": "Finish eight weeks of training with a log that shows steady progress in five main lifts",
+  "stages": [
+    {
+      "title": "Movement before weight",
+      "days": 7,
+      "objective": "Squat, hinge, push, pull and carry cover almost everything. Learn the shapes before you load them.",
+      "skipIf": "hold a steady squat and hip hinge on video without rounding your back",
+      "learn": [
+        {
+          "title": "The five movement patterns",
+          "links": [
+            {
+              "title": "Strength training for beginners",
+              "url": "https://www.nerdfitness.com/blog/strength-training-101/"
+            }
+          ]
+        },
+        {
+          "title": "Bodyweight squat and hip hinge technique",
+          "links": [
+            {
+              "title": "How to squat properly",
+              "url": "https://www.nerdfitness.com/blog/strength-training-101-how-to-squat-properly/"
+            }
+          ]
+        },
+        {
+          "title": "Warming up in five to ten minutes",
+          "links": [
+            {
+              "title": "How to warm up before exercising",
+              "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Movement check video",
+        "deliverable": "Short side-on videos of your squat, hinge, push-up and row, compared with a good example.",
+        "doneWhen": [
+          "Your back stays flat in the hinge",
+          "Your heels stay down in the squat",
+          "You wrote one correction for each movement"
+        ],
+        "need": [
+          "A phone, and a wall or chair to lean it on"
+        ],
+        "watchOutFor": [
+          "Sharp or joint pain means stop, not push through",
+          "See a doctor first if you have a heart condition, an injury or are pregnant"
+        ]
+      },
+      "questions": [
+        "How is a hip hinge different from a squat?",
+        "Which of the five patterns feels weakest, and why?"
+      ],
+      "milestone": "Film four clean movements with no added weight"
+    },
+    {
+      "title": "Your first full-body plan",
+      "days": 14,
+      "objective": "Three full-body days a week with rest between them is enough for a beginner to get stronger.",
+      "skipIf": "follow a three-day plan for two weeks without missing a session",
+      "learn": [
+        {
+          "title": "Sets, reps and rest for beginners",
+          "links": [
+            {
+              "title": "How many sets and reps should I do?",
+              "url": "https://www.nerdfitness.com/blog/the-correct-number-of-reps-per-set-in-the-gym/"
+            }
+          ]
+        },
+        {
+          "title": "Choosing a starting weight by reps in reserve",
+          "links": [
+            {
+              "title": "What is RPE and reps in reserve?",
+              "url": "https://www.strongerbyscience.com/reps-in-reserve/"
+            }
+          ]
+        },
+        {
+          "title": "How much activity adults need each week",
+          "links": [
+            {
+              "title": "Physical activity guidelines for adults",
+              "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Six logged sessions",
+        "deliverable": "Six full-body sessions over two weeks, with weight, sets, reps and effort written down.",
+        "doneWhen": [
+          "Each session had a squat, a hinge, a push and a pull",
+          "You finished sets with about two or three reps left",
+          "There was at least one rest day between sessions"
+        ],
+        "watchOutFor": [
+          "Starting too heavy is the most common mistake",
+          "Some soreness is normal; it isn't a measure of a good session"
+        ]
+      },
+      "questions": [
+        "What does having two reps in reserve feel like?",
+        "Why rest a day between full-body sessions?"
+      ],
+      "milestone": "Complete six sessions in two weeks and log every set"
+    },
+    {
+      "title": "Add weight on purpose",
+      "days": 14,
+      "objective": "Muscles adapt to a little more than last time: one more rep, or the smallest plate.",
+      "skipIf": "say exactly what you'll lift next session and why",
+      "learn": [
+        {
+          "title": "Progressive overload and double progression",
+          "links": [
+            {
+              "title": "The complete strength training guide",
+              "url": "https://www.strongerbyscience.com/complete-strength-training-guide/"
+            }
+          ]
+        },
+        {
+          "title": "Deadlift setup and bracing",
+          "links": [
+            {
+              "title": "How to deadlift with proper form",
+              "url": "https://www.nerdfitness.com/blog/strength-training-101-the-deadlift/"
+            }
+          ]
+        },
+        {
+          "title": "Overhead and bench press basics",
+          "links": [
+            {
+              "title": "How to bench press safely",
+              "url": "https://www.nerdfitness.com/blog/what-do-you-bench-strength-training-101-the-bench-press/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Two-week progression",
+        "deliverable": "A written target for each lift in each session, with what actually happened beside it.",
+        "doneWhen": [
+          "At least three lifts went up in weight or reps",
+          "You re-filmed one lift and the form held",
+          "No set was a failed rep under a bar without safeties"
+        ],
+        "watchOutFor": [
+          "Never bench alone without safety pins or a spotter",
+          "If form breaks down, repeat the same weight next time"
+        ]
+      },
+      "questions": [
+        "When should you add reps, and when should you add weight?",
+        "What would make you keep the weight the same?"
+      ],
+      "milestone": "Beat your first-week numbers in three lifts with the same form"
+    },
+    {
+      "title": "Food, sleep and recovery",
+      "days": 7,
+      "objective": "Training is the signal. Food and sleep are when you actually get stronger.",
+      "skipIf": "say roughly how much protein you eat on a normal day",
+      "learn": [
+        {
+          "title": "How much protein you need",
+          "links": [
+            {
+              "title": "Protein: The Nutrition Source",
+              "url": "https://nutritionsource.hsph.harvard.edu/what-should-you-eat/protein/"
+            }
+          ]
+        },
+        {
+          "title": "Sleep and training",
+          "links": [
+            {
+              "title": "How sleep affects athletic performance",
+              "url": "https://www.sleepfoundation.org/physical-activity/athletic-performance-and-sleep"
+            }
+          ]
+        },
+        {
+          "title": "Easy weeks, and the difference between tired and hurt",
+          "links": [
+            {
+              "title": "Why muscles get sore, and what helps",
+              "url": "https://www.nerdfitness.com/blog/i-worked-out-and-now-im-so-sore-help/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-week recovery record",
+        "deliverable": "Seven days of sleep hours, protein estimate and how each session felt.",
+        "doneWhen": [
+          "You have seven days of honest entries",
+          "You picked one change and kept it for the week",
+          "You trained lighter this week on purpose"
+        ],
+        "watchOutFor": [
+          "Supplements come a distant second to food and sleep",
+          "Eating far too little will stop your progress"
+        ]
+      },
+      "questions": [
+        "What was different before your best session?",
+        "How would you tell soreness from an injury?"
+      ],
+      "milestone": "Know your normal sleep and protein, and improve one of them"
+    },
+    {
+      "title": "Run your own plan",
+      "days": 14,
+      "objective": "You keep what you can repeat. Build a plan around your real week, not an ideal one.",
+      "skipIf": "adjust your own training when you miss a week",
+      "learn": [
+        {
+          "title": "Building a simple weekly plan",
+          "links": [
+            {
+              "title": "How to build your own workout routine",
+              "url": "https://www.nerdfitness.com/blog/how-to-build-your-own-workout-routine/"
+            }
+          ]
+        },
+        {
+          "title": "Swapping exercises when something hurts or is taken",
+          "links": [
+            {
+              "title": "Exercise library",
+              "url": "https://www.acefitness.org/resources/everyone/exercise-library/"
+            }
+          ]
+        },
+        {
+          "title": "Coming back after a break",
+          "links": [
+            {
+              "title": "Strength training: advice from Mayo Clinic",
+              "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046670"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Your eight-week review",
+        "deliverable": "A one-page summary of your log with starting and final numbers, and the plan for the next eight weeks.",
+        "doneWhen": [
+          "Five lifts show a start and a finish number",
+          "The next plan fits your real week",
+          "It says what you do after a missed session"
+        ],
+        "watchOutFor": [
+          "Don't change every exercise at once",
+          "Two sessions a week kept up beats four abandoned"
+        ]
+      },
+      "questions": [
+        "Which lift moved most, and what helped?",
+        "What is the smallest week you would still count as training?"
+      ],
+      "milestone": "Finish eight weeks and start the next plan you wrote yourself"
+    }
+  ]
+}

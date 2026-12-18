@@ -1,0 +1,277 @@
+{
+  "title": "Photography Fundamentals",
+  "description": "Take sharp, well-lit photos on purpose, with any camera or phone, and edit a set you're proud of.",
+  "level": "Beginner",
+  "icon": "camera",
+  "capstone": "Publish a series of 10 photos on one theme, shot and edited by you",
+  "stages": [
+    {
+      "title": "Exposure: the three controls",
+      "days": 6,
+      "objective": "Aperture, shutter speed and ISO trade light for something else: depth, motion or noise.",
+      "skipIf": "choose settings for a moving subject without auto mode",
+      "learn": [
+        {
+          "title": "The exposure triangle",
+          "links": [
+            {
+              "title": "Camera exposure",
+              "url": "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm"
+            }
+          ]
+        },
+        {
+          "title": "Aperture and depth of field",
+          "links": [
+            {
+              "title": "Aperture: a beginner's guide",
+              "url": "https://digital-photography-school.com/aperture/"
+            }
+          ]
+        },
+        {
+          "title": "Shutter speed and motion",
+          "links": [
+            {
+              "title": "What is shutter speed?",
+              "url": "https://www.adobe.com/creativecloud/photography/discover/shutter-speed.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One scene, nine exposures",
+        "deliverable": "Three apertures, three shutter speeds and three ISO values of the same scene, side by side.",
+        "doneWhen": [
+          "Only one setting changes in each group",
+          "You labelled each photo with its settings",
+          "You can point to the depth, blur and noise"
+        ],
+        "need": [
+          "Any camera, or a phone with a manual camera app"
+        ],
+        "watchOutFor": [
+          "On a phone, use an app with manual controls",
+          "Check the histogram, not just the screen"
+        ]
+      },
+      "questions": [
+        "You open the aperture by one stop. What do you change to keep the same brightness?",
+        "When is motion blur what you want?"
+      ],
+      "milestone": "Set exposure by hand and predict the result"
+    },
+    {
+      "title": "Focus and sharpness",
+      "days": 5,
+      "objective": "Most 'blurry' photos have one of three causes, and each has its own fix.",
+      "skipIf": "say whether a blurry photo was missed focus or camera shake",
+      "learn": [
+        {
+          "title": "Focus points and tracking",
+          "links": [
+            {
+              "title": "Choosing autofocus modes",
+              "url": "https://www.bhphotovideo.com/explora/photography/tips-and-solutions/choosing-autofocus-modes"
+            }
+          ]
+        },
+        {
+          "title": "Holding steady and minimum shutter speed",
+          "links": [
+            {
+              "title": "Reducing camera shake",
+              "url": "https://www.cambridgeincolour.com/tutorials/camera-shake.htm"
+            }
+          ]
+        },
+        {
+          "title": "How lenses change perspective",
+          "links": [
+            {
+              "title": "Understanding focal length",
+              "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Sharpness hunt",
+        "deliverable": "Twenty photos of people, pets or traffic, sorted into sharp, missed focus and shaken.",
+        "doneWhen": [
+          "At least 12 are sharp where you meant them to be",
+          "Each miss has a cause written next to it",
+          "You re-shot three and fixed them"
+        ],
+        "watchOutFor": [
+          "For portraits, focus on the nearest eye",
+          "Zooming in on the screen hides small misses"
+        ]
+      },
+      "questions": [
+        "What shutter speed would you start with for a running child?",
+        "Why does stepping closer look different from zooming in?"
+      ],
+      "milestone": "Get 12 sharp photos of things that move"
+    },
+    {
+      "title": "Light",
+      "days": 6,
+      "objective": "Photography is mostly choosing light: its direction, its softness and its colour.",
+      "skipIf": "describe where the light comes from in a photo you like",
+      "learn": [
+        {
+          "title": "Hard and soft light",
+          "links": [
+            {
+              "title": "Portrait lighting",
+              "url": "https://www.adobe.com/creativecloud/photography/discover/portrait-lighting.html"
+            }
+          ]
+        },
+        {
+          "title": "Golden hour, shade and midday sun",
+          "links": [
+            {
+              "title": "Golden hour photography",
+              "url": "https://www.adobe.com/creativecloud/photography/technique/golden-hour.html"
+            }
+          ]
+        },
+        {
+          "title": "White balance",
+          "links": [
+            {
+              "title": "White balance",
+              "url": "https://www.adobe.com/creativecloud/photography/technique/white-balance.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One subject, five lights",
+        "deliverable": "The same person or object in window light, open shade, midday sun, golden hour and lamplight.",
+        "doneWhen": [
+          "The subject and framing stay the same",
+          "Skin or white objects look natural in each",
+          "You ranked them and said why"
+        ],
+        "watchOutFor": [
+          "Turn off room lights when you use window light",
+          "Never point a camera at the sun through an optical viewfinder"
+        ]
+      },
+      "questions": [
+        "How could you soften hard sunlight with what you have at home?",
+        "Which direction of light shows texture best?"
+      ],
+      "milestone": "Make the same subject look five different ways"
+    },
+    {
+      "title": "Composition",
+      "days": 6,
+      "objective": "A strong photo has one clear subject, and everything else supports it or leaves.",
+      "skipIf": "say what your photo is about in three words",
+      "learn": [
+        {
+          "title": "Rule of thirds, and when to ignore it",
+          "links": [
+            {
+              "title": "Rule of thirds: the essential guide",
+              "url": "https://digital-photography-school.com/rule-of-thirds/"
+            }
+          ]
+        },
+        {
+          "title": "Leading lines, frames and empty space",
+          "links": [
+            {
+              "title": "Leading lines in photography",
+              "url": "https://www.adobe.com/creativecloud/photography/technique/leading-lines.html"
+            }
+          ]
+        },
+        {
+          "title": "Backgrounds and edges",
+          "links": [
+            {
+              "title": "The basics of composition",
+              "url": "https://www.adobe.com/creativecloud/photography/technique/composition.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Ten frames of one thing",
+        "deliverable": "Ten clearly different photos of one ordinary object or place, without moving it.",
+        "doneWhen": [
+          "High, low, close and far are all covered",
+          "The edges of each frame are clean",
+          "Someone else can tell what the subject is"
+        ],
+        "watchOutFor": [
+          "Move your feet before you zoom",
+          "Take the obvious photo first, then keep going"
+        ]
+      },
+      "questions": [
+        "What can you remove from your last photo?",
+        "Which frame surprised you, and why does it work?"
+      ],
+      "milestone": "Make ten different photos without changing the scene"
+    },
+    {
+      "title": "Edit and finish a series",
+      "days": 7,
+      "objective": "Choosing is half of editing. Ten photos that belong together beat a hundred good ones.",
+      "skipIf": "edit a photo so nobody can tell",
+      "learn": [
+        {
+          "title": "Picking your best shots",
+          "links": [
+            {
+              "title": "Magnum Photos: theory and practice",
+              "url": "https://www.magnumphotos.com/theory-and-practice/"
+            }
+          ]
+        },
+        {
+          "title": "Exposure, contrast and colour edits",
+          "links": [
+            {
+              "title": "darktable: free photo editor and guides",
+              "url": "https://www.darktable.org/resources/"
+            }
+          ]
+        },
+        {
+          "title": "Cropping, sharpening and exporting",
+          "links": [
+            {
+              "title": "Digital photo editing workflow",
+              "url": "https://www.cambridgeincolour.com/tutorials/digital-photo-editing-workflow.htm"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Ten-photo series",
+        "deliverable": "Ten photos on one theme, edited to match, in an order that makes sense, with a two-line introduction.",
+        "doneWhen": [
+          "Chosen from at least 60 photos",
+          "Colours and contrast match across the set",
+          "It's online or printed where people can see it"
+        ],
+        "watchOutFor": [
+          "Keep your originals untouched",
+          "Ask before you publish a recognisable private person"
+        ]
+      },
+      "questions": [
+        "Which good photo did you leave out, and why?",
+        "What does the first photo tell the viewer to expect?"
+      ],
+      "milestone": "Publish a 10-photo series"
+    }
+  ]
+}

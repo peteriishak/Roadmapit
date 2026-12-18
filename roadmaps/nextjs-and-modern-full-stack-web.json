@@ -51,7 +51,7 @@
           "links": [
             {
               "title": "Next.js Updating Data",
-              "url": "https://nextjs.org/docs/app/getting-started/updating-data"
+              "url": "https://nextjs.org/docs/app/getting-started/mutating-data"
             }
           ]
         },

@@ -1,0 +1,278 @@
+{
+  "title": "Start a Small Business",
+  "description": "Test a business idea with real customers, work out the numbers and make your first sales.",
+  "level": "Beginner",
+  "icon": "rocket",
+  "capstone": "Make three sales to people you didn't know before, and decide what to do next",
+  "stages": [
+    {
+      "title": "Find a problem worth paying for",
+      "days": 6,
+      "objective": "Start with a problem people already spend money or time on, not with a product.",
+      "skipIf": "name ten people who have the problem you solve",
+      "learn": [
+        {
+          "title": "Problems, customers and what they use now",
+          "links": [
+            {
+              "title": "How to get startup ideas",
+              "url": "https://www.paulgraham.com/startupideas.html"
+            }
+          ]
+        },
+        {
+          "title": "Asking questions that don't lead",
+          "links": [
+            {
+              "title": "How to talk to users",
+              "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users"
+            }
+          ]
+        },
+        {
+          "title": "Simple market research",
+          "links": [
+            {
+              "title": "Plan your business: market research",
+              "url": "https://www.sba.gov/counseling/plan-your-business/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Ten conversations",
+        "deliverable": "Ten short talks with possible customers about the last time they had the problem, with notes.",
+        "doneWhen": [
+          "You asked about the past, not about your idea",
+          "At least four people described the same problem",
+          "You know what they pay for today"
+        ],
+        "watchOutFor": [
+          "Friends will be kind instead of honest",
+          "'I would buy that' isn't evidence; spending is"
+        ]
+      },
+      "questions": [
+        "What did people do last time they had this problem?",
+        "Which answer surprised you?"
+      ],
+      "milestone": "Describe one customer and one problem, in their words"
+    },
+    {
+      "title": "Design the offer",
+      "days": 5,
+      "objective": "A clear offer says who it's for, what they get, when and for how much.",
+      "skipIf": "explain your offer in two sentences to a stranger",
+      "learn": [
+        {
+          "title": "The business model on one page",
+          "links": [
+            {
+              "title": "Business model canvas",
+              "url": "https://www.strategyzer.com/library/the-business-model-canvas"
+            }
+          ]
+        },
+        {
+          "title": "Choosing a price",
+          "links": [
+            {
+              "title": "Startup pricing 101",
+              "url": "https://www.ycombinator.com/library/6h-startup-pricing-101"
+            }
+          ]
+        },
+        {
+          "title": "The smallest version you can sell",
+          "links": [
+            {
+              "title": "Minimum viable product",
+              "url": "https://www.ycombinator.com/library/Io-how-to-build-an-mvp"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-page offer",
+        "deliverable": "A page or flyer with the customer, the result, what's included, the price and how to buy.",
+        "doneWhen": [
+          "A stranger understands it in 10 seconds",
+          "There's one price and one next step",
+          "You can deliver it within two weeks"
+        ],
+        "watchOutFor": [
+          "Too many options stop people choosing",
+          "Pricing low to be safe is hard to undo"
+        ]
+      },
+      "questions": [
+        "What would a customer compare your price with?",
+        "What can you leave out of the first version?"
+      ],
+      "milestone": "Have an offer someone could say yes to today"
+    },
+    {
+      "title": "Check the numbers and the rules",
+      "days": 6,
+      "objective": "A business works when each sale leaves something over. Know that before you grow.",
+      "skipIf": "say how many sales cover your monthly costs",
+      "learn": [
+        {
+          "title": "Costs, margin and the break-even point",
+          "links": [
+            {
+              "title": "Break-even point calculator",
+              "url": "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/"
+            }
+          ]
+        },
+        {
+          "title": "Business structures, licences and tax",
+          "links": [
+            {
+              "title": "Choose a business structure (US)",
+              "url": "https://www.sba.gov/counseling/launch-your-business/#business-structure"
+            },
+            {
+              "title": "Setting up a business in the UK",
+              "url": "https://www.gov.uk/set-up-business"
+            }
+          ]
+        },
+        {
+          "title": "Keeping business money separate",
+          "links": [
+            {
+              "title": "Manage your finances",
+              "url": "https://www.sba.gov/counseling/manage-your-business/#manage-your-finances"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Numbers on one sheet",
+        "deliverable": "A sheet with cost per sale, margin, monthly costs, break-even sales and a list of rules that apply to you.",
+        "doneWhen": [
+          "Your own time has a cost in it",
+          "Break-even is a number of sales per month",
+          "Permits, tax and insurance are listed with links"
+        ],
+        "watchOutFor": [
+          "Rules depend on your country and trade, so check the official site",
+          "Revenue isn't profit"
+        ]
+      },
+      "questions": [
+        "What happens to your margin if costs rise by 20%?",
+        "Which cost could you avoid until you have 10 customers?"
+      ],
+      "milestone": "Know your break-even point"
+    },
+    {
+      "title": "Make the first sales",
+      "days": 8,
+      "objective": "The first customers come from direct, personal effort. That's normal, and it teaches you most.",
+      "skipIf": "ask a stranger to buy without apologising",
+      "learn": [
+        {
+          "title": "Doing things that don't scale",
+          "links": [
+            {
+              "title": "Do things that don't scale",
+              "url": "https://www.paulgraham.com/ds.html"
+            }
+          ]
+        },
+        {
+          "title": "Reaching the first customers",
+          "links": [
+            {
+              "title": "The sales playbook for founders",
+              "url": "https://www.ycombinator.com/library/Mo-the-sales-playbook-for-founders"
+            }
+          ]
+        },
+        {
+          "title": "Taking payments and sending invoices",
+          "links": [
+            {
+              "title": "How to create an invoice",
+              "url": "https://stripe.com/resources/more/how-to-create-an-invoice"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Thirty asks",
+        "deliverable": "Thirty personal messages, calls or visits to people who fit, tracked with their answers.",
+        "doneWhen": [
+          "All 30 had a clear offer and price",
+          "Every 'no' has a reason beside it",
+          "At least three people you didn't know paid"
+        ],
+        "watchOutFor": [
+          "Follow up once; most replies come then",
+          "Only message people in ways the law allows"
+        ]
+      },
+      "questions": [
+        "Which 'no' came up most, and can you fix it?",
+        "Where did the people who said yes come from?"
+      ],
+      "milestone": "Make three sales to people you didn't know"
+    },
+    {
+      "title": "Deliver, learn, decide",
+      "days": 5,
+      "objective": "Delivering well brings the next customer, and the numbers tell you whether to carry on.",
+      "skipIf": "say whether you'd do this for another year, and why",
+      "learn": [
+        {
+          "title": "Asking for feedback and referrals",
+          "links": [
+            {
+              "title": "Marketing and sales",
+              "url": "https://www.sba.gov/counseling/manage-your-business/#marketing-and-sales"
+            }
+          ]
+        },
+        {
+          "title": "The few numbers to watch",
+          "links": [
+            {
+              "title": "Key startup metrics",
+              "url": "https://www.ycombinator.com/library/KR-key-startup-metrics"
+            }
+          ]
+        },
+        {
+          "title": "Writing a simple plan",
+          "links": [
+            {
+              "title": "Write a business plan",
+              "url": "https://www.gov.uk/write-business-plan"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "30-day review",
+        "deliverable": "One page with sales, margin, what customers said and a decision: grow, change or stop.",
+        "doneWhen": [
+          "Three customers gave you written feedback",
+          "The numbers come from real sales",
+          "The decision has a date for its next review"
+        ],
+        "watchOutFor": [
+          "Stopping a weak idea early is a good result",
+          "Don't spend on a logo before a second sale"
+        ]
+      },
+      "questions": [
+        "What would make a customer buy again?",
+        "What is the cheapest test of your next idea?"
+      ],
+      "milestone": "Decide to grow, change or stop, based on real sales"
+    }
+  ]
+}

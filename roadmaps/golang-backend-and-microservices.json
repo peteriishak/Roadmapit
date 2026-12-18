@@ -168,8 +168,8 @@
           "title": "Graceful shutdown & scratch/distroless Docker builds",
           "links": [
             {
-              "title": "Docker Go Guide",
-              "url": "https://docs.docker.com/guides/golang/"
+              "title": "Docker multi-stage builds",
+              "url": "https://docs.docker.com/build/building/multi-stage/"
             }
           ]
         }

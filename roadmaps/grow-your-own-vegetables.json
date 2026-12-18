@@ -1,0 +1,274 @@
+{
+  "title": "Grow Your Own Vegetables",
+  "description": "Plan, plant and harvest a small vegetable garden in beds, pots or on a balcony.",
+  "level": "Beginner",
+  "icon": "leaf",
+  "capstone": "Harvest at least five different vegetables you grew yourself, and plan next season",
+  "stages": [
+    {
+      "title": "Know your space and season",
+      "days": 7,
+      "objective": "Light and frost dates decide what will grow. Find those out before buying a single seed.",
+      "skipIf": "say how many hours of sun your space gets and when your last frost is",
+      "learn": [
+        {
+          "title": "Measuring sun, shade and wind",
+          "links": [
+            {
+              "title": "Vegetable growing basics",
+              "url": "https://www.rhs.org.uk/advice/beginners-guide/vegetable-basics"
+            }
+          ]
+        },
+        {
+          "title": "Frost dates and growing seasons",
+          "links": [
+            {
+              "title": "Planting calendar",
+              "url": "https://www.almanac.com/gardening/planting-calendar"
+            }
+          ]
+        },
+        {
+          "title": "Picking easy crops you like to eat",
+          "links": [
+            {
+              "title": "Vegetable gardening for beginners",
+              "url": "https://www.almanac.com/vegetable-gardening-for-beginners"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Garden map",
+        "deliverable": "A sketch of your space with sun hours at morning, noon and evening, and five crops that suit it.",
+        "doneWhen": [
+          "Sun hours were measured on two days",
+          "Each crop suits your season",
+          "Every crop is something you'd eat"
+        ],
+        "watchOutFor": [
+          "Buildings and trees cast longer shadows in spring and autumn",
+          "Start smaller than you want to"
+        ]
+      },
+      "questions": [
+        "Which crops manage with only four hours of sun?",
+        "What happens to tomatoes planted before the last frost?"
+      ],
+      "milestone": "Choose five crops that fit your light and dates"
+    },
+    {
+      "title": "Soil, beds and pots",
+      "days": 10,
+      "objective": "Feed the soil and it feeds the plants. Drainage matters as much as richness.",
+      "skipIf": "tell sandy soil from clay by hand",
+      "learn": [
+        {
+          "title": "Soil types and the jar or squeeze test",
+          "links": [
+            {
+              "title": "Soil types",
+              "url": "https://www.rhs.org.uk/soil-composts-mulches/soil-types"
+            }
+          ]
+        },
+        {
+          "title": "Compost: what goes in and why",
+          "links": [
+            {
+              "title": "Composting at home",
+              "url": "https://www.epa.gov/recycle/composting-home"
+            }
+          ]
+        },
+        {
+          "title": "Growing in containers",
+          "links": [
+            {
+              "title": "Vegetables in containers",
+              "url": "https://www.rhs.org.uk/vegetables/containers"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One bed or four pots, ready to plant",
+        "deliverable": "A prepared growing space with loosened soil, added compost and drainage you've tested.",
+        "doneWhen": [
+          "Water drains away within an hour",
+          "Compost is mixed in or spread on top",
+          "Pots are at least 25 cm deep for fruiting crops"
+        ],
+        "watchOutFor": [
+          "Don't dig wet clay; it sets hard",
+          "Test for lead before growing in old city soil"
+        ]
+      },
+      "questions": [
+        "What does compost do for both sandy and clay soil?",
+        "Why do pots need water more often than beds?"
+      ],
+      "milestone": "Have a planting space that drains well"
+    },
+    {
+      "title": "Sow and plant out",
+      "days": 18,
+      "objective": "Sow little and often, at the right depth, and harden young plants off before they go outside.",
+      "skipIf": "raise seedlings that are short and sturdy",
+      "learn": [
+        {
+          "title": "Sowing indoors and outdoors",
+          "links": [
+            {
+              "title": "Starting seeds indoors",
+              "url": "https://www.almanac.com/content/starting-seeds-indoors"
+            }
+          ]
+        },
+        {
+          "title": "Hardening off and transplanting",
+          "links": [
+            {
+              "title": "Hardening off seedlings",
+              "url": "https://www.almanac.com/how-harden-seedlings"
+            }
+          ]
+        },
+        {
+          "title": "Spacing and sowing a little every two weeks",
+          "links": [
+            {
+              "title": "Successional sowing",
+              "url": "https://www.rhs.org.uk/vegetables/successional-sowing"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Five crops in the ground",
+        "deliverable": "Five crops sown or planted, labelled with the date, in two batches two weeks apart.",
+        "doneWhen": [
+          "Seeds are about twice as deep as they are wide",
+          "Every row or pot has a label and a date",
+          "Young plants had a week of hardening off"
+        ],
+        "watchOutFor": [
+          "Leggy seedlings need more light, not more water",
+          "Keep some seed back in case the first batch fails"
+        ]
+      },
+      "questions": [
+        "Why are the first days outside risky for seedlings?",
+        "What do you gain by sowing in two batches?"
+      ],
+      "milestone": "Get five crops growing"
+    },
+    {
+      "title": "Water, feed and protect",
+      "days": 30,
+      "objective": "Ten minutes a day of looking catches most problems while they're still small.",
+      "skipIf": "spot under-watering, over-watering and slug damage",
+      "learn": [
+        {
+          "title": "Watering deeply, less often",
+          "links": [
+            {
+              "title": "Watering plants",
+              "url": "https://www.rhs.org.uk/garden-jobs/watering"
+            }
+          ]
+        },
+        {
+          "title": "Mulching and weeding",
+          "links": [
+            {
+              "title": "Mulches and mulching",
+              "url": "https://www.rhs.org.uk/soil-composts-mulches/mulch"
+            }
+          ]
+        },
+        {
+          "title": "Pests: look, identify, then act",
+          "links": [
+            {
+              "title": "Integrated pest management",
+              "url": "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Four-week garden diary",
+        "deliverable": "A short entry with one photo at least three times a week, and what you did about each problem.",
+        "doneWhen": [
+          "Twelve or more dated entries",
+          "Each problem is identified before it's treated",
+          "Soil stays damp a finger deep"
+        ],
+        "watchOutFor": [
+          "Most insects in a garden do no harm",
+          "Wet leaves at night invite mildew"
+        ]
+      },
+      "questions": [
+        "How do you check whether a plant needs water?",
+        "Which problem did you catch early, and how?"
+      ],
+      "milestone": "Keep all five crops alive and growing for a month"
+    },
+    {
+      "title": "Harvest, eat and plan again",
+      "days": 25,
+      "objective": "Picking often makes many plants produce more, and notes make next year easier.",
+      "skipIf": "tell when each crop is ready to pick",
+      "learn": [
+        {
+          "title": "Knowing when to pick",
+          "links": [
+            {
+              "title": "When to harvest vegetables",
+              "url": "https://www.almanac.com/when-harvest-vegetables-and-fruit-best-flavor"
+            }
+          ]
+        },
+        {
+          "title": "Storing, freezing and pickling",
+          "links": [
+            {
+              "title": "National Center for Home Food Preservation",
+              "url": "https://nchfp.uga.edu/"
+            }
+          ]
+        },
+        {
+          "title": "Crop rotation and resting the soil",
+          "links": [
+            {
+              "title": "Crop rotation",
+              "url": "https://www.rhs.org.uk/vegetables/crop-rotation"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Harvest record and next plan",
+        "deliverable": "Dates and rough weights for each crop, one meal made from them, and a map for next season.",
+        "doneWhen": [
+          "Five crops were picked and eaten",
+          "Each one is marked 'again' or 'never again'",
+          "No crop family is in the same spot next time"
+        ],
+        "watchOutFor": [
+          "Courgettes and beans stop producing if you leave them on",
+          "Use tested recipes for canning; guessing is dangerous"
+        ]
+      },
+      "questions": [
+        "Which crop was worth its space, and which wasn't?",
+        "Why move tomatoes to a new spot next year?"
+      ],
+      "milestone": "Cook a meal from your own garden"
+    }
+  ]
+}

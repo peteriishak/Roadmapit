@@ -1,0 +1,278 @@
+{
+  "title": "Drawing for Beginners",
+  "description": "Learn to draw what you actually see: lines, shapes, form, shading and simple perspective.",
+  "level": "Beginner",
+  "icon": "palette",
+  "capstone": "Finish a shaded drawing of a real corner of your home, drawn from life",
+  "stages": [
+    {
+      "title": "Confident lines",
+      "days": 5,
+      "objective": "Draw from the shoulder with one smooth stroke. Wobbly lines come from drawing too slowly.",
+      "skipIf": "draw a straight line between two points in one stroke",
+      "learn": [
+        {
+          "title": "Using your arm, not your wrist",
+          "links": [
+            {
+              "title": "Drawabox lesson 1: lines, ellipses and boxes",
+              "url": "https://drawabox.com/lesson/1"
+            }
+          ]
+        },
+        {
+          "title": "Ghosting a line before you draw it",
+          "links": [
+            {
+              "title": "Exercises for confident lines",
+              "url": "https://thevirtualinstructor.com/blog/10-exercises-for-confident-lines-and-accurate-hatching"
+            }
+          ]
+        },
+        {
+          "title": "Ellipses in one movement"
+        }
+      ],
+      "build": {
+        "title": "Five warm-up pages",
+        "deliverable": "One page a day of lines, curves and ellipses, all in pen so nothing can be erased.",
+        "doneWhen": [
+          "Lines are smooth even when they miss",
+          "Ellipses close cleanly",
+          "Page five looks steadier than page one"
+        ],
+        "need": [
+          "A fineliner and plain paper"
+        ],
+        "watchOutFor": [
+          "Speed first, accuracy second",
+          "Stop before your shoulder gets tired"
+        ]
+      },
+      "questions": [
+        "Why practise in pen when you'll draw in pencil?",
+        "What changes when you move from your wrist to your shoulder?"
+      ],
+      "milestone": "Fill five pages with smooth, sure lines"
+    },
+    {
+      "title": "See shapes, not things",
+      "days": 7,
+      "objective": "Your brain draws symbols. Measuring angles and gaps makes you draw what's there.",
+      "skipIf": "copy a photo upside down and have it look right",
+      "learn": [
+        {
+          "title": "Contours and drawing the empty space",
+          "links": [
+            {
+              "title": "What is positive and negative space?",
+              "url": "https://thevirtualinstructor.com/positive-and-negative-space.html"
+            }
+          ]
+        },
+        {
+          "title": "Measuring proportion with a pencil",
+          "links": [
+            {
+              "title": "Proportion in drawing",
+              "url": "https://thevirtualinstructor.com/blog/proportion-a-principle-of-art"
+            }
+          ]
+        },
+        {
+          "title": "Breaking objects into simple shapes",
+          "links": [
+            {
+              "title": "Turning shapes into forms",
+              "url": "https://thevirtualinstructor.com/shapes-into-forms.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Seven objects from life",
+        "deliverable": "One household object a day, drawn from life in 30 minutes, with the empty space checked.",
+        "doneWhen": [
+          "You looked at the object more than the paper",
+          "Height and width match when measured",
+          "Three drawings began with the empty space"
+        ],
+        "watchOutFor": [
+          "Draw what you see, not what you know is there",
+          "Close one eye when you measure"
+        ]
+      },
+      "questions": [
+        "Why does turning a photo upside down help?",
+        "Which angle did you guess wrong most often?"
+      ],
+      "milestone": "Draw an object a stranger can name"
+    },
+    {
+      "title": "Form and perspective",
+      "days": 7,
+      "objective": "Boxes and cylinders turned in space are the bones of nearly everything you'll draw.",
+      "skipIf": "draw a box from any angle without a photo",
+      "learn": [
+        {
+          "title": "One- and two-point perspective",
+          "links": [
+            {
+              "title": "One-point perspective",
+              "url": "https://thevirtualinstructor.com/onepointperspective.html"
+            },
+            {
+              "title": "Two-point perspective",
+              "url": "https://thevirtualinstructor.com/twopointperspective.html"
+            }
+          ]
+        },
+        {
+          "title": "Boxes in space",
+          "links": [
+            {
+              "title": "Drawabox: the 250 box challenge",
+              "url": "https://drawabox.com/lesson/250boxes"
+            }
+          ]
+        },
+        {
+          "title": "Cylinders and curved forms",
+          "links": [
+            {
+              "title": "Drawabox lesson 2: form and texture",
+              "url": "https://drawabox.com/lesson/2"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "A street of boxes",
+        "deliverable": "Thirty boxes, ten cylinders and one simple street or room in two-point perspective.",
+        "doneWhen": [
+          "Parallel edges lean towards the same point",
+          "Cylinder ends get rounder as they turn to you",
+          "The room or street has one eye level"
+        ],
+        "watchOutFor": [
+          "Vanishing points too close together make boxes look stretched",
+          "Extend the edges afterwards to find your mistakes"
+        ]
+      },
+      "questions": [
+        "Where is the horizon line if you sit on the floor?",
+        "How do you know which way an ellipse should lean?"
+      ],
+      "milestone": "Draw a room that looks like you could walk into it"
+    },
+    {
+      "title": "Light and shading",
+      "days": 6,
+      "objective": "Value does more than detail. Squint, and group everything into light, middle and dark.",
+      "skipIf": "shade a ball so that it looks round",
+      "learn": [
+        {
+          "title": "Highlight, halftone, core shadow and cast shadow",
+          "links": [
+            {
+              "title": "Pushing contrast in value",
+              "url": "https://thevirtualinstructor.com/blog/pushing-contrast-in-value"
+            }
+          ]
+        },
+        {
+          "title": "A five-step value scale",
+          "links": [
+            {
+              "title": "Value: light and dark",
+              "url": "https://thevirtualinstructor.com/Value.html"
+            }
+          ]
+        },
+        {
+          "title": "Hatching and smooth shading",
+          "links": [
+            {
+              "title": "Hatching and cross-hatching",
+              "url": "https://thevirtualinstructor.com/hatchingcrosshatching.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Egg, box and cup",
+        "deliverable": "One still life lit by a single lamp, with five clear steps from light to dark.",
+        "doneWhen": [
+          "The light comes from one side only",
+          "The darkest dark is in a cast shadow",
+          "It still reads when you squint"
+        ],
+        "need": [
+          "One lamp, and pencils from HB to 4B"
+        ],
+        "watchOutFor": [
+          "Beginners rarely go dark enough",
+          "Smudging with a finger leaves grease"
+        ]
+      },
+      "questions": [
+        "Why is the edge of a shadow sharper near the object?",
+        "Where is the light bouncing back into the shadow?"
+      ],
+      "milestone": "Shade three objects so they look solid"
+    },
+    {
+      "title": "A finished drawing",
+      "days": 5,
+      "objective": "Finishing means planning small first, then working from big shapes to small details.",
+      "skipIf": "plan a drawing with thumbnails before you start",
+      "learn": [
+        {
+          "title": "Thumbnails and choosing a view",
+          "links": [
+            {
+              "title": "Composition in art",
+              "url": "https://thevirtualinstructor.com/composition1.html"
+            }
+          ]
+        },
+        {
+          "title": "Where to put detail, and where to leave it out",
+          "links": [
+            {
+              "title": "Five ways to create a focal point",
+              "url": "https://thevirtualinstructor.com/how-to-create-focal-points.html"
+            }
+          ]
+        },
+        {
+          "title": "Keeping a sketchbook habit",
+          "links": [
+            {
+              "title": "Timed drawing practice",
+              "url": "https://line-of-action.com/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "A corner of home",
+        "deliverable": "A finished A4 drawing of a real corner of your home, from thumbnails to shading, over two or three sittings.",
+        "doneWhen": [
+          "It began with at least four thumbnails",
+          "Perspective and light are consistent",
+          "One area clearly draws the eye"
+        ],
+        "watchOutFor": [
+          "Sit in the same spot with the same light each time",
+          "Stop when changes no longer make it better"
+        ]
+      },
+      "questions": [
+        "What did your thumbnails save you from?",
+        "Compare it with day one: what changed most?"
+      ],
+      "milestone": "Finish one drawing you'd hang on a wall"
+    }
+  ]
+}

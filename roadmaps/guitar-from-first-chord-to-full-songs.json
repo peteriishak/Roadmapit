@@ -1,0 +1,277 @@
+{
+  "title": "Guitar: From First Chord to Full Songs",
+  "description": "Go from holding the guitar to playing three full songs from memory, in half an hour a day.",
+  "level": "Beginner",
+  "icon": "music",
+  "capstone": "Play three songs from start to finish, from memory, for one other person",
+  "stages": [
+    {
+      "title": "Hold it, tune it, play a note",
+      "days": 7,
+      "objective": "A tuned guitar and a relaxed hand fix most beginner problems before they start.",
+      "skipIf": "tune by ear or app and play each string without buzzing",
+      "learn": [
+        {
+          "title": "Parts of the guitar and how to hold it",
+          "links": [
+            {
+              "title": "How to hold a guitar",
+              "url": "https://www.wikihow.com/Hold-a-Guitar"
+            }
+          ]
+        },
+        {
+          "title": "Standard tuning, E A D G B E",
+          "links": [
+            {
+              "title": "How to tune a guitar",
+              "url": "https://www.wikihow.com/Tune-a-Guitar"
+            }
+          ]
+        },
+        {
+          "title": "Reading chord boxes and tab",
+          "links": [
+            {
+              "title": "How to read guitar tabs",
+              "url": "https://www.wikihow.com/Read-Guitar-Tabs"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "First clean notes",
+        "deliverable": "A one-minute recording of every open string, then frets 1 to 3 on each string.",
+        "doneWhen": [
+          "The guitar is in tune at the start and at the end",
+          "At least 20 of the 24 notes ring clearly",
+          "Your thumb isn't squeezing the neck"
+        ],
+        "need": [
+          "A playable guitar and a tuner app"
+        ],
+        "watchOutFor": [
+          "Press just behind the fret, not on top of it",
+          "Sore fingertips are normal; wrist pain isn't"
+        ]
+      },
+      "questions": [
+        "Why does a note buzz when your finger is far from the fret?",
+        "What are the six strings called, from thickest to thinnest?"
+      ],
+      "milestone": "Tune the guitar yourself and play a clean note on every string"
+    },
+    {
+      "title": "Four chords and a steady strum",
+      "days": 14,
+      "objective": "Changing chords in time matters more than playing them perfectly.",
+      "skipIf": "change between A, D and E 30 times in a minute",
+      "learn": [
+        {
+          "title": "Open A, D, E and E minor",
+          "links": [
+            {
+              "title": "How to use anchor fingers",
+              "url": "https://www.justinguitar.com/guitar-lessons/how-to-use-anchor-fingers-b1-109"
+            }
+          ]
+        },
+        {
+          "title": "One-minute chord changes",
+          "links": [
+            {
+              "title": "One-minute changes exercise",
+              "url": "https://www.justinguitar.com/guitar-lessons/one-minute-changes-exercise-b1-110"
+            }
+          ]
+        },
+        {
+          "title": "Down strums with a metronome",
+          "links": [
+            {
+              "title": "Online metronome",
+              "url": "https://www.musicca.com/metronome"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Chord change scorecard",
+        "deliverable": "Two weeks of one-minute change counts for three chord pairs, and one simple song at a slow tempo.",
+        "doneWhen": [
+          "Every pair reaches 30 changes a minute",
+          "Your strumming hand keeps moving through the change",
+          "You played one two-chord song to the end"
+        ],
+        "watchOutFor": [
+          "Slow down until it's even, then speed up",
+          "Don't stop the beat to fix a chord"
+        ]
+      },
+      "questions": [
+        "Which finger can stay put when you change from A to D?",
+        "Why keep strumming when a chord comes out wrong?"
+      ],
+      "milestone": "Play a three-chord song in time, start to finish"
+    },
+    {
+      "title": "Rhythm that sounds like music",
+      "days": 14,
+      "objective": "The same chords become a different song when the rhythm changes.",
+      "skipIf": "play down-up strumming while tapping your foot",
+      "learn": [
+        {
+          "title": "Down-up strumming and skipped strums",
+          "links": [
+            {
+              "title": "How to strum a guitar",
+              "url": "https://www.wikihow.com/Strum-a-Guitar"
+            }
+          ]
+        },
+        {
+          "title": "Counting beats, bars and eighth notes",
+          "links": [
+            {
+              "title": "Note duration",
+              "url": "https://www.musictheory.net/lessons/11"
+            }
+          ]
+        },
+        {
+          "title": "Adding C and G to the chords you know",
+          "links": [
+            {
+              "title": "How to play the C chord",
+              "url": "https://www.fender.com/articles/chords/learn-how-to-play-c-guitar-chord"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One song, two rhythms",
+        "deliverable": "The same four-chord song recorded twice: once with plain down strums, once with a down-up pattern.",
+        "doneWhen": [
+          "Both recordings stay with the metronome",
+          "C and G ring with no dead strings",
+          "A friend can tell the two versions apart"
+        ],
+        "watchOutFor": [
+          "Keep your strumming arm moving even on missed strums",
+          "Count out loud until you don't need to"
+        ]
+      },
+      "questions": [
+        "Where does your hand move without hitting the strings?",
+        "What makes a rhythm feel rushed?"
+      ],
+      "milestone": "Play one song with two rhythms, both in time"
+    },
+    {
+      "title": "First melodies and riffs",
+      "days": 10,
+      "objective": "Single notes teach accuracy, and a riff people recognise keeps you practising.",
+      "skipIf": "play a simple riff in time from tab",
+      "learn": [
+        {
+          "title": "Alternate picking",
+          "links": [
+            {
+              "title": "Pick trick: alternate picking",
+              "url": "https://www.fender.com/play/courses/pick-trick-alternate-picking"
+            }
+          ]
+        },
+        {
+          "title": "The A minor pentatonic scale",
+          "links": [
+            {
+              "title": "How to play the A minor pentatonic",
+              "url": "https://www.fender.com/articles/scales/a-minor-pentatonic-guitar-scale"
+            }
+          ]
+        },
+        {
+          "title": "Why some notes sound right together",
+          "links": [
+            {
+              "title": "Major scale",
+              "url": "https://www.musictheory.net/lessons/21"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "A riff and eight bars of your own",
+        "deliverable": "One well-known riff played in time, and an eight-bar melody you made from the pentatonic scale.",
+        "doneWhen": [
+          "The riff matches the original's rhythm at a slower tempo",
+          "Your melody uses only notes from the scale",
+          "Pick strokes alternate down and up"
+        ],
+        "watchOutFor": [
+          "Learn two bars at a time, then join them",
+          "Leave gaps: silence is part of a melody"
+        ]
+      },
+      "questions": [
+        "What does the pentatonic scale leave out compared with the major scale?",
+        "Where in the riff do you slow down?"
+      ],
+      "milestone": "Play a riff someone else can name"
+    },
+    {
+      "title": "Three songs, from memory",
+      "days": 15,
+      "objective": "Finishing songs is its own skill: joins, endings and carrying on after mistakes.",
+      "skipIf": "play a whole song without looking at a chord sheet",
+      "learn": [
+        {
+          "title": "Memorising a song in sections",
+          "links": [
+            {
+              "title": "Beginner's practice routine",
+              "url": "https://www.justinguitar.com/guitar-lessons/beginners-practice-routine-pc-501"
+            }
+          ]
+        },
+        {
+          "title": "Using a capo to suit your voice",
+          "links": [
+            {
+              "title": "How to use a capo",
+              "url": "https://www.wikihow.com/Use-a-Guitar-Capo"
+            }
+          ]
+        },
+        {
+          "title": "Finding songs at your level",
+          "links": [
+            {
+              "title": "Easy guitar songs for beginners",
+              "url": "https://www.fender.com/articles/songs/40-of-the-easiest-songs-to-learn-on-guitar"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Living-room concert",
+        "deliverable": "Three full songs played from memory for one other person, recorded in one take.",
+        "doneWhen": [
+          "You carried on through every mistake",
+          "Each song has a planned ending",
+          "The recording is one unbroken take"
+        ],
+        "watchOutFor": [
+          "Choose songs with four chords or fewer",
+          "Practise the change between sections, not only the sections"
+        ]
+      },
+      "questions": [
+        "Which join between sections breaks most often?",
+        "What will your fourth song teach you that these three didn't?"
+      ],
+      "milestone": "Play three songs for someone, without a chord sheet"
+    }
+  ]
+}

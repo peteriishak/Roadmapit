@@ -1,0 +1,274 @@
+{
+  "title": "Public Speaking with Confidence",
+  "description": "Plan, practise and give a clear ten-minute talk, and handle nerves and questions calmly.",
+  "level": "Beginner",
+  "icon": "mic",
+  "capstone": "Give a ten-minute talk to a live audience and answer their questions",
+  "stages": [
+    {
+      "title": "One idea, one audience",
+      "days": 3,
+      "objective": "A talk is a gift to a particular group of people. Decide what they should leave with.",
+      "skipIf": "put your whole talk into one sentence",
+      "learn": [
+        {
+          "title": "Finding the one idea worth a talk",
+          "links": [
+            {
+              "title": "TEDx speaker guide",
+              "url": "https://storage.ted.com/tedx/manuals/tedx_speaker_guide.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Learning who is in the room",
+          "links": [
+            {
+              "title": "Writing for an audience",
+              "url": "https://writingcenter.unc.edu/tips-and-tools/audience/"
+            }
+          ]
+        },
+        {
+          "title": "Starting from what they already believe",
+          "links": [
+            {
+              "title": "Public speaking tips from Toastmasters",
+              "url": "https://www.toastmasters.org/resources/public-speaking-tips"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-sentence talk",
+        "deliverable": "A single sentence with your idea, plus three things your audience already knows and one worry they have.",
+        "doneWhen": [
+          "The sentence has one idea, not two",
+          "A friend can repeat it back",
+          "You know why this audience should care"
+        ],
+        "watchOutFor": [
+          "'Everything about X' is not an idea",
+          "Jargon hides a fuzzy idea, even from you"
+        ]
+      },
+      "questions": [
+        "What should the audience do or think differently afterwards?",
+        "What can you leave out because they know it?"
+      ],
+      "milestone": "Say your talk in one clear sentence"
+    },
+    {
+      "title": "Build the talk",
+      "days": 5,
+      "objective": "People remember an opening, a few points and an ending. Write those first.",
+      "skipIf": "give your talk's outline without notes",
+      "learn": [
+        {
+          "title": "Opening, body and ending",
+          "links": [
+            {
+              "title": "Speeches: structure and style",
+              "url": "https://writingcenter.unc.edu/tips-and-tools/speeches/"
+            }
+          ]
+        },
+        {
+          "title": "Stories and examples people remember",
+          "links": [
+            {
+              "title": "How great leaders inspire action",
+              "url": "https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action"
+            }
+          ]
+        },
+        {
+          "title": "Slides that support you",
+          "links": [
+            {
+              "title": "10 tips for better slide decks",
+              "url": "https://www.ted.com/blog/10-tips-for-better-slide-decks/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Outline and a first draft",
+        "deliverable": "A one-page outline with three points, a story for each, and no more than eight slides.",
+        "doneWhen": [
+          "The first 30 seconds make people curious",
+          "Each point has one example",
+          "Every slide makes sense in three seconds"
+        ],
+        "watchOutFor": [
+          "Don't open with an apology or your CV",
+          "If a slide can replace you, it has too many words"
+        ]
+      },
+      "questions": [
+        "What would you cut if you lost half of your time?",
+        "How does the ending connect to the opening?"
+      ],
+      "milestone": "Have an outline you can explain in one minute"
+    },
+    {
+      "title": "Voice, pace and body",
+      "days": 5,
+      "objective": "Slower, with pauses, sounds more confident than you feel.",
+      "skipIf": "pause for two full seconds without filling it",
+      "learn": [
+        {
+          "title": "Pausing instead of 'um'",
+          "links": [
+            {
+              "title": "How to speak so that people want to listen",
+              "url": "https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen"
+            }
+          ]
+        },
+        {
+          "title": "Standing, looking and using your hands",
+          "links": [
+            {
+              "title": "How to give a killer presentation",
+              "url": "https://hbr.org/2013/06/how-to-give-a-killer-presentation"
+            }
+          ]
+        },
+        {
+          "title": "Stress and speed: what to emphasise",
+          "links": [
+            {
+              "title": "Exploring Public Speaking, free textbook",
+              "url": "https://socialsci.libretexts.org/Bookshelves/Communication/Public_Speaking/Exploring_Public_Speaking_4e_(Barton_and_Tucker)"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Three takes on video",
+        "deliverable": "The same two minutes recorded three times, changing one thing each time.",
+        "doneWhen": [
+          "Take three has half the filler words of take one",
+          "You look at the lens for whole sentences",
+          "There's a pause after each main point"
+        ],
+        "watchOutFor": [
+          "Watch once with the sound off, once without the picture",
+          "Fix one habit at a time"
+        ]
+      },
+      "questions": [
+        "Which filler word is yours, and when does it appear?",
+        "Where does a pause help most in your talk?"
+      ],
+      "milestone": "Record two minutes you'd be happy for others to watch"
+    },
+    {
+      "title": "Practise under pressure",
+      "days": 5,
+      "objective": "Nerves shrink with repetition in conditions close to the real thing.",
+      "skipIf": "calm your breathing in one minute",
+      "learn": [
+        {
+          "title": "Why nerves happen and what helps",
+          "links": [
+            {
+              "title": "Breathing exercises for stress",
+              "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+            }
+          ]
+        },
+        {
+          "title": "Practising out loud, not in your head",
+          "links": [
+            {
+              "title": "Preparing a speech",
+              "url": "https://www.toastmasters.org/resources/public-speaking-tips/preparing-a-speech"
+            }
+          ]
+        },
+        {
+          "title": "Turning anxiety into energy",
+          "links": [
+            {
+              "title": "The science of stage fright",
+              "url": "https://www.ted.com/talks/mikael_cho_the_science_of_stage_fright_and_how_to_overcome_it"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Five full rehearsals",
+        "deliverable": "Five complete run-throughs out loud: two alone, two for one person, one for a small group.",
+        "doneWhen": [
+          "Every run was timed, within a minute of ten",
+          "You carried on after each mistake",
+          "Feedback from two people changed something"
+        ],
+        "watchOutFor": [
+          "Don't memorise every word; know the first and last lines",
+          "Practise in the shoes and space you'll use, if you can"
+        ]
+      },
+      "questions": [
+        "What did you do when you lost your place?",
+        "Which feedback came up twice?"
+      ],
+      "milestone": "Run the full talk five times out loud"
+    },
+    {
+      "title": "Give the talk",
+      "days": 3,
+      "objective": "Arrive early, start slowly and treat questions as a conversation.",
+      "skipIf": "answer a question you don't know the answer to",
+      "learn": [
+        {
+          "title": "Setting up the room and your equipment",
+          "links": [
+            {
+              "title": "Practising for a successful delivery",
+              "url": "https://socialsci.libretexts.org/Courses/Fresno_City_College/COMM_1:_Introduction_to_Public_Speaking/09:_Delivering_the_Speech/9.04:_Practicing_for_Successful_Speech_Delivery"
+            }
+          ]
+        },
+        {
+          "title": "Handling questions",
+          "links": [
+            {
+              "title": "TED's secret to great public speaking",
+              "url": "https://www.ted.com/talks/chris_anderson_ted_s_secret_to_great_public_speaking"
+            }
+          ]
+        },
+        {
+          "title": "Finding places to speak again",
+          "links": [
+            {
+              "title": "Find a Toastmasters club",
+              "url": "https://www.toastmasters.org/find-a-club"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "The real thing",
+        "deliverable": "A ten-minute talk to at least five people, with five minutes of questions, recorded if they agree.",
+        "doneWhen": [
+          "You finished within your time",
+          "You answered or promised to follow up on each question",
+          "You wrote down three things to keep and one to change"
+        ],
+        "watchOutFor": [
+          "Bring your slides on a second device",
+          "'I don't know, I'll find out' is a good answer"
+        ]
+      },
+      "questions": [
+        "What landed better than you expected?",
+        "When and where is your next talk?"
+      ],
+      "milestone": "Give a ten-minute talk to a live audience"
+    }
+  ]
+}

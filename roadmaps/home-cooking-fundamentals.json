@@ -1,0 +1,278 @@
+{
+  "title": "Home Cooking Fundamentals",
+  "description": "Cook a week of good meals without a recipe open, from knife skills to a three-course dinner.",
+  "level": "Beginner",
+  "icon": "chef",
+  "capstone": "Cook and serve a three-course dinner for four, timed so everything is hot together",
+  "stages": [
+    {
+      "title": "Knife, heat and salt",
+      "days": 5,
+      "objective": "Most cooking comes down to even cutting, the right heat and salting in layers.",
+      "skipIf": "dice an onion evenly and season a soup by taste",
+      "learn": [
+        {
+          "title": "Claw grip, and how to dice an onion evenly",
+          "links": [
+            {
+              "title": "How to chop an onion",
+              "url": "https://www.wikihow.com/Chop-an-Onion"
+            }
+          ]
+        },
+        {
+          "title": "Reading pan heat: shimmer, sizzle, smoke",
+          "links": [
+            {
+              "title": "How to sauté",
+              "url": "https://www.wikihow.com/Saut%C3%A9"
+            }
+          ]
+        },
+        {
+          "title": "Salting early, in the middle and at the end",
+          "links": [
+            {
+              "title": "How salt works in cooking",
+              "url": "https://www.saltfatacidheat.com/salt"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Tomato sauce, two ways",
+        "deliverable": "Two small pots of the same tomato sauce: one salted at each step, one salted only at the end.",
+        "doneWhen": [
+          "The onion pieces are all about the same size",
+          "Nothing in the pan browned that shouldn't have",
+          "You can describe how the two sauces taste different"
+        ],
+        "need": [
+          "One chef's knife and a stable board"
+        ],
+        "watchOutFor": [
+          "A dull knife slips more easily than a sharp one",
+          "Garlic burns in seconds, so add it after the onion"
+        ]
+      },
+      "questions": [
+        "Why does a crowded pan steam food instead of browning it?",
+        "What does salt added early do that salt at the table can't?"
+      ],
+      "milestone": "Cook a tomato sauce you'd happily serve, and explain why it works"
+    },
+    {
+      "title": "Eggs, grains and pasta",
+      "days": 6,
+      "objective": "These cheap staples teach timing: a minute either way changes the result.",
+      "skipIf": "cook fluffy rice and a soft omelette without checking a recipe",
+      "learn": [
+        {
+          "title": "Boiled, scrambled and folded eggs",
+          "links": [
+            {
+              "title": "How to boil eggs",
+              "url": "https://www.recipetineats.com/how-to-boil-eggs/"
+            }
+          ]
+        },
+        {
+          "title": "Rice by the absorption method",
+          "links": [
+            {
+              "title": "How to cook rice",
+              "url": "https://www.recipetineats.com/how-to-cook-rice/"
+            }
+          ]
+        },
+        {
+          "title": "Boiling pasta and finishing it in its sauce",
+          "links": [
+            {
+              "title": "How to cook: basics, step by step",
+              "url": "https://www.bbc.co.uk/food/how_to_cook"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Five staple dinners",
+        "deliverable": "Five simple dinners in six days, each built on eggs, rice or pasta with one vegetable.",
+        "doneWhen": [
+          "Rice grains are separate and tender",
+          "The pasta sauce clings instead of pooling on the plate",
+          "Each dinner took 35 minutes or less"
+        ],
+        "watchOutFor": [
+          "Rinse rice until the water runs nearly clear",
+          "Eggs keep cooking after they leave the pan"
+        ]
+      },
+      "questions": [
+        "Why save some pasta water before draining?",
+        "What changes when rice rests with the lid on?"
+      ],
+      "milestone": "Put a staple dinner on the table in 35 minutes, five times"
+    },
+    {
+      "title": "Vegetables, roasting and browning",
+      "days": 6,
+      "objective": "Dry surfaces and high heat create the browned flavour people think needs a chef.",
+      "skipIf": "roast a tray of vegetables that is crisp and not soggy",
+      "learn": [
+        {
+          "title": "Roasting: size, oil, space and oven heat",
+          "links": [
+            {
+              "title": "How to roast vegetables",
+              "url": "https://www.loveandlemons.com/roasted-vegetables/"
+            }
+          ]
+        },
+        {
+          "title": "What browning is, and why water stops it",
+          "links": [
+            {
+              "title": "Food chemistry: the Maillard reaction",
+              "url": "https://www.compoundchem.com/2015/01/27/maillardreaction/"
+            }
+          ]
+        },
+        {
+          "title": "Balancing a dish with acid",
+          "links": [
+            {
+              "title": "Acid, from Salt Fat Acid Heat",
+              "url": "https://www.saltfatacidheat.com/acid"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One tray, four vegetables",
+        "deliverable": "A tray of four vegetables that all finish together, with a dressing you mixed yourself.",
+        "doneWhen": [
+          "Hard vegetables went in first or were cut smaller",
+          "Edges are brown and centres are tender",
+          "The dressing has both fat and acid in it"
+        ],
+        "watchOutFor": [
+          "Wet vegetables steam, so dry them well",
+          "Two half-full trays beat one full tray"
+        ]
+      },
+      "questions": [
+        "Which vegetables need a head start in the oven, and why?",
+        "When does a dish need acid instead of more salt?"
+      ],
+      "milestone": "Roast a mixed tray where every vegetable is cooked right"
+    },
+    {
+      "title": "Meat, fish and beans, safely",
+      "days": 7,
+      "objective": "A thermometer removes the guesswork: cook to a temperature, then let it rest.",
+      "skipIf": "cook chicken that is safe and still juicy",
+      "learn": [
+        {
+          "title": "Safe temperatures and keeping raw food separate",
+          "links": [
+            {
+              "title": "Safe minimum internal temperatures",
+              "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+            },
+            {
+              "title": "Four steps to food safety",
+              "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+            }
+          ]
+        },
+        {
+          "title": "Pan-searing, resting and using the pan juices",
+          "links": [
+            {
+              "title": "How to cook steak, with pan butter",
+              "url": "https://www.recipetineats.com/how-to-cook-steak/"
+            }
+          ]
+        },
+        {
+          "title": "Dried beans from soaking to simmer",
+          "links": [
+            {
+              "title": "How to cook beans",
+              "url": "https://www.loveandlemons.com/how-to-cook-beans/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Three proteins log",
+        "deliverable": "Chicken, fish or tofu, and a pot of beans, with temperature, time and a tasting note for each.",
+        "doneWhen": [
+          "Chicken reached 74 °C (165 °F) at its thickest part",
+          "Beans are creamy with no hard centres",
+          "Raw and cooked food never shared a board"
+        ],
+        "need": [
+          "An instant-read thermometer"
+        ],
+        "watchOutFor": [
+          "Boil kidney beans hard for 10 minutes: undercooked ones can make you ill",
+          "Meat keeps rising a few degrees while it rests"
+        ]
+      },
+      "questions": [
+        "Why measure the thickest part and stay away from the bone?",
+        "What does resting do to a piece of meat?"
+      ],
+      "milestone": "Cook three different proteins safely and without drying them out"
+    },
+    {
+      "title": "Plan a week, then host a dinner",
+      "days": 6,
+      "objective": "Planning is the skill that keeps you cooking: shop once, reuse parts, work back from serving time.",
+      "skipIf": "plan and shop for five dinners with almost nothing wasted",
+      "learn": [
+        {
+          "title": "Planning meals around what you already have",
+          "links": [
+            {
+              "title": "Eight tips for healthy eating",
+              "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/"
+            }
+          ]
+        },
+        {
+          "title": "Storing leftovers for the right time",
+          "links": [
+            {
+              "title": "Cold food storage chart",
+              "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+            }
+          ]
+        },
+        {
+          "title": "Working back from the moment you serve"
+        }
+      ],
+      "build": {
+        "title": "Dinner for four",
+        "deliverable": "A three-course dinner with a written timeline that works back from when everyone sits down.",
+        "doneWhen": [
+          "One course was finished the day before",
+          "The main and its sides were hot together",
+          "You sat down to eat with your guests"
+        ],
+        "watchOutFor": [
+          "Ask about allergies before you choose the menu",
+          "Don't cook any dish for the first time that night"
+        ]
+      },
+      "questions": [
+        "Which parts of your menu can wait, and which can't?",
+        "What from this week's shopping could become next week's lunch?"
+      ],
+      "milestone": "Serve three courses to four people, on time"
+    }
+  ]
+}

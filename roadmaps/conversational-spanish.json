@@ -1,0 +1,274 @@
+{
+  "title": "Conversational Spanish",
+  "description": "Hold a 15-minute conversation in Spanish about your life, plans and past, in three months.",
+  "level": "Beginner",
+  "icon": "languages",
+  "capstone": "Have a 15-minute conversation with a Spanish speaker, without switching to English",
+  "stages": [
+    {
+      "title": "Sounds and survival phrases",
+      "days": 10,
+      "objective": "Spanish spelling is regular: learn the sounds and you can say almost any word you read.",
+      "skipIf": "read a Spanish menu aloud and be understood",
+      "learn": [
+        {
+          "title": "Vowels, the rolled r, ñ, j and ll",
+          "links": [
+            {
+              "title": "Spanish pronunciation guide",
+              "url": "https://www.spanishdict.com/guide/spanish-alphabet-pronunciation"
+            }
+          ]
+        },
+        {
+          "title": "Greetings, polite phrases and asking for help",
+          "links": [
+            {
+              "title": "Greetings in Spanish",
+              "url": "https://www.spanishdict.com/guide/greetings-in-spanish"
+            }
+          ]
+        },
+        {
+          "title": "Numbers, prices and times",
+          "links": [
+            {
+              "title": "Spanish numbers, 0 to 100",
+              "url": "https://www.spanishdict.com/guide/numbers-in-spanish-0-100"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-minute introduction",
+        "deliverable": "A recorded introduction: your name, where you're from, what you do and one question back.",
+        "doneWhen": [
+          "You said it without reading",
+          "Every vowel is short and clear",
+          "It ends with a question the listener can answer"
+        ],
+        "watchOutFor": [
+          "English vowels slide; Spanish ones don't",
+          "Learn whole phrases, not lists of single words"
+        ]
+      },
+      "questions": [
+        "How do you politely ask someone to repeat or slow down?",
+        "Which Spanish sound doesn't exist in your language?"
+      ],
+      "milestone": "Introduce yourself in Spanish for one minute from memory"
+    },
+    {
+      "title": "Everyday present tense",
+      "days": 20,
+      "objective": "A few very common verbs carry most small talk, so learn those before long tables.",
+      "skipIf": "describe your day in ten sentences",
+      "learn": [
+        {
+          "title": "Ser and estar",
+          "links": [
+            {
+              "title": "Ser vs. estar",
+              "url": "https://www.spanishdict.com/guide/ser-vs-estar"
+            }
+          ]
+        },
+        {
+          "title": "Regular present tense, plus tener, ir, querer and poder",
+          "links": [
+            {
+              "title": "Present tense in Spanish",
+              "url": "https://www.spanishdict.com/guide/spanish-present-tense-forms"
+            }
+          ]
+        },
+        {
+          "title": "Nouns, articles and agreement",
+          "links": [
+            {
+              "title": "Masculine and feminine nouns",
+              "url": "https://www.spanishdict.com/guide/masculine-and-feminine-nouns"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "A day in my life",
+        "deliverable": "A two-minute voice note about a normal day, then the same day told about a friend.",
+        "doneWhen": [
+          "At least 12 different verbs",
+          "Ser and estar are right each time",
+          "The second version changes every verb form"
+        ],
+        "watchOutFor": [
+          "Drop the subject when the verb already shows it",
+          "Learn each noun with its article"
+        ]
+      },
+      "questions": [
+        "Why is it 'estoy cansado' but 'soy alto'?",
+        "How do you say what you're going to do without the future tense?"
+      ],
+      "milestone": "Describe a normal day for two minutes, yours and a friend's"
+    },
+    {
+      "title": "Listening at your level",
+      "days": 15,
+      "objective": "You learn fastest from speech you mostly understand, every day, even for 20 minutes.",
+      "skipIf": "follow a slow podcast without a transcript",
+      "learn": [
+        {
+          "title": "Learning from input you can understand",
+          "links": [
+            {
+              "title": "How learning from input works",
+              "url": "https://www.dreaming.com/method"
+            }
+          ]
+        },
+        {
+          "title": "Thinking in Spanish instead of translating",
+          "links": [
+            {
+              "title": "Complete Spanish audio course",
+              "url": "https://www.languagetransfer.org/complete-spanish"
+            }
+          ]
+        },
+        {
+          "title": "Remembering words with spaced repetition",
+          "links": [
+            {
+              "title": "Anki manual: getting started",
+              "url": "https://docs.ankiweb.net/getting-started.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Fifteen-day listening log",
+        "deliverable": "Twenty minutes of listening a day, with a one-line summary in Spanish and five new words each time.",
+        "doneWhen": [
+          "Fifteen entries with no more than one gap",
+          "Summaries get longer towards the end",
+          "You can use 40 of the new words in a sentence"
+        ],
+        "watchOutFor": [
+          "If you understand less than most of it, go easier",
+          "Subtitles in English turn listening into reading"
+        ]
+      },
+      "questions": [
+        "What helps you understand a word you've never heard?",
+        "Which is harder for you: speed, accent or vocabulary?"
+      ],
+      "milestone": "Follow a 10-minute beginner podcast without a transcript"
+    },
+    {
+      "title": "Talking about the past and plans",
+      "days": 20,
+      "objective": "Stories need two past tenses: one for what happened, one for the scene around it.",
+      "skipIf": "tell a story about last weekend",
+      "learn": [
+        {
+          "title": "Preterite for finished events",
+          "links": [
+            {
+              "title": "Preterite tense forms",
+              "url": "https://www.spanishdict.com/guide/spanish-preterite-tense-forms"
+            }
+          ]
+        },
+        {
+          "title": "Imperfect for background and habits",
+          "links": [
+            {
+              "title": "Preterite vs. imperfect",
+              "url": "https://www.spanishdict.com/guide/preterite-vs-imperfect-in-spanish"
+            }
+          ]
+        },
+        {
+          "title": "Direct and indirect object pronouns",
+          "links": [
+            {
+              "title": "Spanish direct object pronouns",
+              "url": "https://www.spanishdict.com/guide/direct-object-pronouns-in-spanish"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Three true stories",
+        "deliverable": "Three short stories about your life, told aloud, written down, corrected and told again.",
+        "doneWhen": [
+          "Each story uses both past tenses",
+          "A speaker or tutor corrected all three",
+          "The second telling is smoother than the first"
+        ],
+        "watchOutFor": [
+          "Ask 'what happened?' for one tense, 'what was it like?' for the other",
+          "Keep talking around a word you don't know"
+        ]
+      },
+      "questions": [
+        "In 'llovía cuando salí', why are the tenses different?",
+        "How would you tell the same story about a habit?"
+      ],
+      "milestone": "Tell a three-minute story about your past"
+    },
+    {
+      "title": "Real conversations",
+      "days": 25,
+      "objective": "Speaking improves by speaking. Regular short calls beat one long one.",
+      "skipIf": "keep a five-minute conversation going",
+      "learn": [
+        {
+          "title": "Finding a conversation partner",
+          "links": [
+            {
+              "title": "Conversation Exchange: find a partner",
+              "url": "https://www.conversationexchange.com/"
+            }
+          ]
+        },
+        {
+          "title": "Keeping going: fillers, reactions and questions",
+          "links": [
+            {
+              "title": "Filler words in Spanish",
+              "url": "https://www.spanishdict.com/guide/filler-words-in-spanish"
+            }
+          ]
+        },
+        {
+          "title": "Checking your level",
+          "links": [
+            {
+              "title": "Language levels, A1 to C2",
+              "url": "https://europass.europa.eu/en/common-european-framework-reference-language-skills"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Eight calls",
+        "deliverable": "Eight conversations of 10 to 15 minutes with a tutor or partner, each with a short note afterwards.",
+        "doneWhen": [
+          "You spoke about half of the time",
+          "Notes list three things to fix each time",
+          "The last call stayed in Spanish throughout"
+        ],
+        "watchOutFor": [
+          "Agree how corrections work before you start",
+          "Meet online partners in public places first"
+        ]
+      },
+      "questions": [
+        "Which question reliably keeps a conversation alive?",
+        "What did you have to say in English, and how would you say it now?"
+      ],
+      "milestone": "Talk for 15 minutes in Spanish without switching"
+    }
+  ]
+}

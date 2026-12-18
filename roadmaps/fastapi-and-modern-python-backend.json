@@ -1,0 +1,188 @@
+{
+  "title": "FastAPI & Modern Python Backend",
+  "description": "Build high-performance, typed Python web APIs with FastAPI, Pydantic v2, async SQLAlchemy, PostgreSQL migrations, auth, and Docker.",
+  "level": "Intermediate",
+  "icon": "python",
+  "capstone": "Deploy a containerized, multi-user FastAPI service backed by PostgreSQL, background jobs, and automated pytest coverage.",
+  "stages": [
+    {
+      "title": "Modern Python Tooling, Async & Pydantic v2",
+      "days": 6,
+      "objective": "Adopt fast modern Python tooling (uv, ruff, type hints) and strict request/response modeling with Pydantic v2.",
+      "skipIf": "you already structure Python APIs with uv, ruff, and Pydantic v2 models",
+      "learn": [
+        {
+          "title": "Fast dependency management with uv & linting with Ruff",
+          "links": [
+            {
+              "title": "uv Documentation",
+              "url": "https://docs.astral.sh/uv/"
+            },
+            {
+              "title": "Ruff Documentation",
+              "url": "https://docs.astral.sh/ruff/"
+            }
+          ]
+        },
+        {
+          "title": "FastAPI routing, Pydantic v2 schemas & dependency injection",
+          "links": [
+            {
+              "title": "FastAPI Tutorial",
+              "url": "https://fastapi.tiangolo.com/tutorial/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Typed Bookmark & Tag API",
+        "deliverable": "Clean FastAPI service with versioned routers, Pydantic v2 validation, and auto-generated OpenAPI docs.",
+        "doneWhen": [
+          "Strict ruff + mypy/pyright checks pass",
+          "Returns consistent RFC-style error payloads"
+        ]
+      },
+      "milestone": "Build clean, self-documenting FastAPI endpoints using modern Python tooling."
+    },
+    {
+      "title": "Async PostgreSQL, SQLAlchemy & Alembic",
+      "days": 7,
+      "objective": "Design normalized database tables, run async queries safely, and evolve schemas cleanly with Alembic migrations.",
+      "skipIf": "you already run async SQLAlchemy 2.0 sessions with Alembic migrations",
+      "learn": [
+        {
+          "title": "SQLAlchemy 2.0 async engine, models & N+1 prevention",
+          "links": [
+            {
+              "title": "SQLAlchemy 2.0 Docs",
+              "url": "https://docs.sqlalchemy.org/en/20/"
+            }
+          ]
+        },
+        {
+          "title": "Schema versioning & safe rollbacks with Alembic",
+          "links": [
+            {
+              "title": "Alembic Tutorial",
+              "url": "https://alembic.sqlalchemy.org/en/latest/tutorial.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Database-Backed Resource Service",
+        "deliverable": "Async Postgres repository layer with indexed foreign keys, pagination, and reproducible Alembic migrations.",
+        "doneWhen": [
+          "Zero N+1 queries on list endpoints",
+          "Alembic upgrade/downgrade runs cleanly"
+        ]
+      },
+      "milestone": "Persist relational data asynchronously with clean migrations and zero N+1 bottlenecks."
+    },
+    {
+      "title": "Authentication, Authorization & Security",
+      "days": 6,
+      "objective": "Implement Argon2 password hashing, JWT access/refresh tokens, RBAC dependencies, and rate limiting.",
+      "skipIf": "you have built secure OAuth2/JWT auth and rate limiting in FastAPI",
+      "learn": [
+        {
+          "title": "OAuth2, JWT tokens & Argon2 password hashing",
+          "links": [
+            {
+              "title": "FastAPI Security Guide",
+              "url": "https://fastapi.tiangolo.com/tutorial/security/"
+            }
+          ]
+        },
+        {
+          "title": "CORS, CSRF, rate limiting & secret management",
+          "links": [
+            {
+              "title": "OWASP API Security Top 10",
+              "url": "https://owasp.org/API-Security/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Multi-User Auth & Permissions Layer",
+        "deliverable": "Signup, login, token refresh, and owner-only authorization dependencies protecting user records.",
+        "doneWhen": [
+          "Passwords hashed with Argon2/bcrypt",
+          "Cross-user access returns 403/404 consistently"
+        ]
+      },
+      "milestone": "Secure every API route with verified authentication and strict authorization."
+    },
+    {
+      "title": "Background Workers, Caching & Integration Tests",
+      "days": 6,
+      "objective": "Offload slow work (emails, AI calls, exports) to background queues and test endpoints against a real test database.",
+      "skipIf": "you routinely test async FastAPI apps with pytest and background queues",
+      "learn": [
+        {
+          "title": "Background tasks vs Redis job queues (ARQ / Celery)",
+          "links": [
+            {
+              "title": "FastAPI Background Tasks",
+              "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+            }
+          ]
+        },
+        {
+          "title": "Async integration testing with pytest & httpx",
+          "links": [
+            {
+              "title": "FastAPI Testing Docs",
+              "url": "https://fastapi.tiangolo.com/tutorial/testing/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Async Test Suite & Worker Pipeline",
+        "deliverable": "Pytest integration suite using isolated Postgres transactions plus an async webhook/email worker.",
+        "doneWhen": [
+          "80%+ route coverage with real DB assertions",
+          "Slow tasks return 202 and process asynchronously"
+        ]
+      },
+      "milestone": "Decouple slow work into workers and verify every API behavior with pytest."
+    },
+    {
+      "title": "Structured Logging, Docker & Production Deploy",
+      "days": 5,
+      "objective": "Containerize with slim multi-stage Docker builds, emit JSON logs, expose health checks, and deploy cleanly.",
+      "skipIf": "you already ship Dockerized FastAPI services with structured observability",
+      "learn": [
+        {
+          "title": "Multi-stage Docker builds with uv & Uvicorn/Gunicorn",
+          "links": [
+            {
+              "title": "FastAPI in Containers",
+              "url": "https://fastapi.tiangolo.com/deployment/docker/"
+            }
+          ]
+        },
+        {
+          "title": "Structured JSON logging, request IDs & `/health` probes",
+          "links": [
+            {
+              "title": "structlog Docs",
+              "url": "https://www.structlog.org/en/stable/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Production-Ready FastAPI Backend",
+        "deliverable": "Dockerized API deployed with live health check, request-ID logging, and CI test workflow.",
+        "doneWhen": [
+          "Non-root slim container image",
+          "Zero-downtime startup and clean graceful shutdown"
+        ]
+      },
+      "milestone": "Deploy a fast, tested, production-grade Python backend in containers."
+    }
+  ]
+}

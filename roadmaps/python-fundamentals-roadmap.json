@@ -1,0 +1,173 @@
+{
+  "title": "Python Fundamentals Roadmap",
+  "description": "This roadmap is designed for beginners to build a solid foundation in Python programming over 30 days, covering core concepts from basic syntax to file handling and object-oriented principles.",
+  "level": "Beginner",
+  "icon": "python",
+  "stages": [
+    {
+      "title": "Introduction to Python and Basic Syntax",
+      "days": 6,
+      "objective": "Understand Python's environment, basic data types, variables, and fundamental operations.",
+      "learn": [
+        {
+          "title": "Introduction to Python and its applications"
+        },
+        {
+          "title": "Setting up a Python development environment (VS Code)"
+        },
+        {
+          "title": "Variables and basic data types (integers, floats, strings, booleans)"
+        },
+        {
+          "title": "Basic input and output operations (print(), input())"
+        },
+        {
+          "title": "Arithmetic, comparison, and logical operators"
+        },
+        {
+          "title": "Type conversion"
+        }
+      ],
+      "practice": [
+        "Install Python and a code editor",
+        "Write and run 'Hello World!' program",
+        "Practice defining variables and performing basic calculations in an interactive interpreter",
+        "Complete guided readings on Python fundamentals",
+        "Solve small coding challenges involving user input and variable manipulation"
+      ],
+      "milestone": "Successfully write a script that takes user input, performs a simple calculation, and prints the result."
+    },
+    {
+      "title": "Control Flow and Functions",
+      "days": 6,
+      "objective": "Master decision-making with conditionals and implement reusable code blocks using functions.",
+      "learn": [
+        {
+          "title": "Conditional statements (if, elif, else)"
+        },
+        {
+          "title": "Looping constructs (for loop, while loop)"
+        },
+        {
+          "title": "Using `break` and `continue` statements"
+        },
+        {
+          "title": "The `range()` function"
+        },
+        {
+          "title": "Defining and calling functions"
+        },
+        {
+          "title": "Function parameters and return values"
+        },
+        {
+          "title": "Scope of variables (local vs. global)"
+        }
+      ],
+      "practice": [
+        "Code exercises implementing conditional logic for different scenarios",
+        "Practice using for and while loops to automate repetitive tasks",
+        "Create simple functions to encapsulate common operations",
+        "Work through examples of debugging code with control flow issues",
+        "Design functions that accept arguments and return values"
+      ],
+      "milestone": "Develop a simple 'Number Guessing Game' or a program that uses functions to calculate a sequence (e.g., Fibonacci)."
+    },
+    {
+      "title": "Core Data Structures",
+      "days": 6,
+      "objective": "Learn to effectively store and manipulate collections of data using Python's built-in data structures.",
+      "learn": [
+        {
+          "title": "Lists: creation, indexing, slicing, methods (append, insert, remove, sort)"
+        },
+        {
+          "title": "Tuples: immutable sequences"
+        },
+        {
+          "title": "Dictionaries: key-value pairs, methods (keys, values, items)"
+        },
+        {
+          "title": "Sets: unique unordered collections"
+        },
+        {
+          "title": "Basic list comprehensions (for concise list creation)"
+        }
+      ],
+      "practice": [
+        "Practice creating, accessing, and modifying elements in lists and dictionaries",
+        "Solve problems requiring efficient data organization (e.g., managing inventory, student grades)",
+        "Experiment with tuple unpacking and set operations",
+        "Work on coding challenges that involve choosing the appropriate data structure",
+        "Implement basic list comprehensions for data transformation"
+      ],
+      "milestone": "Build a simple 'Contact Manager' that stores contact information (name, phone, email) in a dictionary or list of dictionaries."
+    },
+    {
+      "title": "Introduction to Object-Oriented Programming (OOP) and Modules",
+      "days": 6,
+      "objective": "Grasp the fundamental concepts of OOP and understand how to organize code using modules and packages.",
+      "learn": [
+        {
+          "title": "Understanding classes and objects"
+        },
+        {
+          "title": "Defining classes, attributes, and methods"
+        },
+        {
+          "title": "The `__init__` method (constructor)"
+        },
+        {
+          "title": "Basic principles of inheritance"
+        },
+        {
+          "title": "Introduction to Python modules (importing, creating custom modules)"
+        },
+        {
+          "title": "Exploring useful built-in modules (e.g., `math`, `random`, `datetime` basics)"
+        }
+      ],
+      "practice": [
+        "Define simple classes to model real-world entities (e.g., 'Car', 'Book', 'Animal')",
+        "Create objects from classes and interact with their attributes and methods",
+        "Experiment with basic inheritance by extending a base class",
+        "Practice importing and using functions/variables from existing modules",
+        "Create a simple personal module and import it into another script"
+      ],
+      "milestone": "Design and implement a basic class structure with at least one inherited class, demonstrating attributes and methods, for example, a 'Shape' class with 'Circle' and 'Square' subclasses."
+    },
+    {
+      "title": "File Handling, Error Management, and Project Application",
+      "days": 6,
+      "objective": "Learn to interact with files, handle unexpected errors gracefully, and apply all learned concepts in a small integrated project.",
+      "learn": [
+        {
+          "title": "Reading from text files (`open()`, `read()`, `readline()`, `readlines()`)"
+        },
+        {
+          "title": "Writing to text files (`write()`, `writelines()`)"
+        },
+        {
+          "title": "Using the `with` statement for automatic file closing"
+        },
+        {
+          "title": "Understanding common types of errors (exceptions)"
+        },
+        {
+          "title": "Handling exceptions using `try`, `except`, `else`, `finally` blocks"
+        },
+        {
+          "title": "Putting it all together: project planning and execution"
+        }
+      ],
+      "practice": [
+        "Practice reading data from existing text files and processing it",
+        "Write data to new or existing files",
+        "Implement robust error handling in previous coding exercises",
+        "Work on a mini-project that integrates file I/O, control flow, functions, and data structures",
+        "Refactor existing code to include proper exception handling"
+      ],
+      "milestone": "Develop a simple command-line 'To-Do List Manager' application that can add, view, and delete tasks, storing them in a text file, and includes basic error handling for file operations."
+    }
+  ]
+}

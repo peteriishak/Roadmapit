@@ -1,0 +1,315 @@
+{
+  "title": "x86-64 Assembly Fundamentals",
+  "description": "Write, assemble and debug x86-64 Linux programs that call functions, manage the stack and perform syscalls.",
+  "level": "Beginner",
+  "icon": "cpu",
+  "capstone": "Stdin word counter in x86-64 NASM: syscalls only, plus a System V count_words() routine.",
+  "stages": [
+    {
+      "title": "Machine Model and Toolchain",
+      "days": 3,
+      "objective": "A NASM program is plain bytes the CPU runs; the kernel sees only a syscall and an 8-bit exit status, so results must fit that boundary.",
+      "skipIf": "Assemble and link a NASM program by hand and explain how its exit status is set",
+      "learn": [
+        {
+          "title": "Linux x86-64 syscall entry via syscall instruction",
+          "links": [
+            {
+              "title": "syscalls(2) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man2/syscalls.2.html"
+            },
+            {
+              "title": "exit(2) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man2/exit.2.html"
+            }
+          ]
+        },
+        {
+          "title": "NASM section layout and _start entry symbol",
+          "links": [
+            {
+              "title": "NASM documentation",
+              "url": "https://www.nasm.us/doc/"
+            }
+          ]
+        },
+        {
+          "title": "ELF64 object files and static linking with ld",
+          "links": [
+            {
+              "title": "ld(1) - GNU Binutils documentation",
+              "url": "https://sourceware.org/binutils/docs/ld/"
+            },
+            {
+              "title": "elf(5) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man5/elf.5.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Constant-folded exit status binary",
+        "deliverable": "A NASM source that computes (3+4)*6 in registers, then exits via sys_exit with the result, built into a static ELF64 binary.",
+        "doneWhen": [
+          "nasm -f elf64 assembles with zero warnings",
+          "ld -o produces a file reported as ELF 64-bit by file(1)",
+          "Running the binary then echo $? prints 42",
+          "Changing the multiplier to 50 makes echo $? print 44"
+        ],
+        "need": [
+          "Hardcoded constants in a single .asm source file"
+        ],
+        "result": [
+          "Linked ELF64 executable whose exit status equals the computed value"
+        ],
+        "watchOutFor": [
+          "Computed value above 255 is truncated to its low byte on exit",
+          "Missing _start symbol makes ld fail to link the object file",
+          "Assembling without -f elf64 produces an object the linker rejects"
+        ],
+        "keepTo": [
+          "No libc or C runtime; only the exit syscall, number 60",
+          "Linux x86-64 only; no ld options beyond -o"
+        ]
+      },
+      "questions": [
+        "Why does the kernel keep only the low 8 bits of a computed exit value, and how would you detect that truncation during testing?",
+        "What does nasm produce versus what ld produces, and why does linking fail without a _start symbol?"
+      ],
+      "milestone": "Assembled, linked ELF binary that exits with a computed status code via sys_exit."
+    },
+    {
+      "title": "Data Movement and Flags",
+      "days": 4,
+      "objective": "Registers hold working values, memory is reached through base+index*scale addressing, and each ALU result sets flags that branches read, trading explicit control for speed.",
+      "skipIf": "explain how cmp and add set ZF, SF, CF and OF, and write an indexed qword loop without help",
+      "learn": [
+        {
+          "title": "Memory operands with base, index and scale",
+          "links": [
+            {
+              "title": "x86 MOV instruction reference",
+              "url": "https://www.felixcloutier.com/x86/mov"
+            },
+            {
+              "title": "NASM documentation",
+              "url": "https://www.nasm.us/doc/"
+            }
+          ]
+        },
+        {
+          "title": "EFLAGS bits and conditional jumps after cmp",
+          "links": [
+            {
+              "title": "FLAGS register",
+              "url": "https://en.wikipedia.org/wiki/FLAGS_register"
+            },
+            {
+              "title": "x86 Jcc instruction reference",
+              "url": "https://www.felixcloutier.com/x86/jcc"
+            }
+          ]
+        },
+        {
+          "title": "Add with carry and unsigned versus signed overflow",
+          "links": [
+            {
+              "title": "x86 ADD instruction reference",
+              "url": "https://www.felixcloutier.com/x86/add"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Qword Array Sum Exit Code",
+        "deliverable": "A NASM x86-64 program that sums a 10-element qword array in a loop and exits with the sum's low byte.",
+        "doneWhen": [
+          "Builds with nasm -f elf64 and ld with no warnings",
+          "echo $? matches the expected low byte for three datasets",
+          "Loop indexes with [arr+rcx*8], with no unrolled adds",
+          "Exit uses sys_exit (rax=60) with the sum in edi"
+        ],
+        "need": [
+          "Ten signed 64-bit values hardcoded in the .data section"
+        ],
+        "result": [
+          "Process exit status equal to the low 8 bits of the 64-bit sum"
+        ],
+        "watchOutFor": [
+          "Total exceeds 2^64 and wraps, so only the low byte is valid",
+          "Negative elements produce a two's-complement sum whose low byte is still correct",
+          "All-zero array exits with status 0"
+        ],
+        "keepTo": [
+          "No libc, no push or pop, no calls: use only mov, add, cmp, jcc and syscall",
+          "Loop count is held in a register, not taken from memory each iteration"
+        ]
+      },
+      "questions": [
+        "Why can a 64-bit unsigned sum wrap and still give the correct low byte, and which flag reports the wrap?",
+        "In mov rax,[arr+rcx*8], what does rcx represent and why is the scale 8 rather than 1?"
+      ],
+      "milestone": "Program that sums a 10-element qword array and exits with the low byte of the sum."
+    },
+    {
+      "title": "Calls, Stack and ABI",
+      "days": 4,
+      "objective": "call pushes a return address; System V divides registers into caller-saved and callee-saved sets, trading save cost for reuse.",
+      "skipIf": "write a NASM routine that saves callee-saved registers across a recursive call.",
+      "learn": [
+        {
+          "title": "System V AMD64 argument and return registers",
+          "links": [
+            {
+              "title": "System V Application Binary Interface AMD64 Architecture Processor Supplement",
+              "url": "https://refspecs.linuxbase.org/elf/x86_64-abi-0.99.pdf"
+            },
+            {
+              "title": "X86 calling conventions",
+              "url": "https://en.wikipedia.org/wiki/X86_calling_conventions"
+            }
+          ]
+        },
+        {
+          "title": "Caller-saved versus callee-saved register discipline",
+          "links": [
+            {
+              "title": "System V Application Binary Interface AMD64 Architecture Processor Supplement",
+              "url": "https://refspecs.linuxbase.org/elf/x86_64-abi-0.99.pdf"
+            }
+          ]
+        },
+        {
+          "title": "call, ret and stack frame layout with push and pop",
+          "links": [
+            {
+              "title": "CALL - Call Procedure (felixcloutier x86 reference)",
+              "url": "https://www.felixcloutier.com/x86/call"
+            },
+            {
+              "title": "RET - Return from Procedure (felixcloutier x86 reference)",
+              "url": "https://www.felixcloutier.com/x86/ret"
+            }
+          ]
+        },
+        {
+          "title": "Stack alignment at call sites and recursion depth",
+          "links": [
+            {
+              "title": "System V Application Binary Interface AMD64 Architecture Processor Supplement",
+              "url": "https://refspecs.linuxbase.org/elf/x86_64-abi-0.99.pdf"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Recursive factorial and Fibonacci routines",
+        "deliverable": "NASM factorial and fib routines, System V callable, linked into a C driver that checks their results.",
+        "doneWhen": [
+          "C driver output matches reference values for factorial n=0..20",
+          "C driver output matches reference values for fib n=0..93",
+          "rsp equals its entry value after every return (checked in gdb)",
+          "rbx and rbp hold caller values after each routine returns"
+        ],
+        "need": [
+          "n as unsigned 32-bit value passed in edi from the C driver"
+        ],
+        "result": [
+          "64-bit result returned in rax; C driver prints and compares each value"
+        ],
+        "watchOutFor": [
+          "n=0 and n=1 base cases return 1 and 0 respectively",
+          "factorial n above 20 returns 0 as an overflow sentinel",
+          "fib n above 93 returns 0 as an overflow sentinel"
+        ],
+        "keepTo": [
+          "Both routines must recurse; no loops or memoization inside them",
+          "No libc calls in the assembly; only the C driver links libc"
+        ]
+      },
+      "questions": [
+        "Why must a recursive NASM routine save rbx before using it, and what breaks if it skips that save?",
+        "At a call site, why does the System V ABI require rsp to be 16-byte aligned, and where does the callee's return address sit relative to that?"
+      ],
+      "milestone": "Recursive factorial and fibonacci routines, linked and called from a C driver."
+    },
+    {
+      "title": "Addressing and Syscall I/O",
+      "days": 4,
+      "objective": "Memory operands are base+index*scale+disp, and each syscall trades libc convenience for a raw register contract you must honour.",
+      "skipIf": "read stdin with read(2) into a .bss buffer and print decimal numbers with write(2)",
+      "learn": [
+        {
+          "title": "x86-64 effective address modes and RIP-relative data",
+          "links": [
+            {
+              "title": "Addressing mode - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Addressing_mode"
+            }
+          ]
+        },
+        {
+          "title": "Linux x86-64 syscall register convention and clobbers",
+          "links": [
+            {
+              "title": "syscall(2) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man2/syscall.2.html"
+            }
+          ]
+        },
+        {
+          "title": "read(2) loops, partial reads and EOF handling",
+          "links": [
+            {
+              "title": "read(2) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man2/read.2.html"
+            },
+            {
+              "title": "write(2) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man2/write.2.html"
+            }
+          ]
+        },
+        {
+          "title": "Byte classification with a two-state word machine",
+          "links": [
+            {
+              "title": "ascii(7) - Linux man-pages",
+              "url": "https://man7.org/linux/man-pages/man7/ascii.7.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Stdin word counter via write(2)",
+        "deliverable": "NASM program that reads stdin via read(2) and prints line, word and byte totals via write(2).",
+        "doneWhen": [
+          "Output matches wc -lwc on every test file",
+          "Word split across a 4096-byte read boundary counts once",
+          "Empty stdin prints 0 0 0 and exits with status 0",
+          "nm shows no undefined symbols; binary is statically linked"
+        ],
+        "need": [
+          "Arbitrary stdin byte stream of any size, including empty"
+        ],
+        "result": [
+          "One line: lines words bytes as decimal ASCII, matching wc -lwc output"
+        ],
+        "watchOutFor": [
+          "Word split across a 4096-byte read boundary must count once",
+          "Empty stdin and input without a trailing newline",
+          "Runs of spaces, tabs and CR/LF count as separators"
+        ],
+        "keepTo": [
+          "Syscalls only: no libc, no printf; build with nasm -felf64 and ld",
+          "Single 4096-byte buffer in .bss; decimal output via div loop"
+        ]
+      },
+      "questions": [
+        "Why must the word-state flag persist across read(2) calls, and which register or memory slot holds it between chunks?",
+        "Given a 4096-byte buffer, what does a read(2) return of 0 versus a partial count mean for your loop's exit condition?"
+      ],
+      "milestone": "Stdin word counter that prints line, word and byte totals via write(2)."
+    }
+  ]
+}

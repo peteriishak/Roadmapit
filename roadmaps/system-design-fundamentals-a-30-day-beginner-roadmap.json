@@ -1,0 +1,178 @@
+{
+  "title": "System Design Fundamentals: A 30-Day Beginner Roadmap",
+  "description": "A structured 30-day curriculum for beginners to master fundamental web architecture, distributed systems concepts, and real-world system design interview patterns.",
+  "level": "Beginner",
+  "icon": "network",
+  "stages": [
+    {
+      "title": "Foundations of Web Architecture & Networking",
+      "days": 4,
+      "objective": "Understand core networking principles and basic client-server communication models.",
+      "learn": [
+        {
+          "title": "Client-Server Architecture Basics"
+        },
+        {
+          "title": "HTTP/HTTPS Protocols and RESTful API Fundamentals"
+        },
+        {
+          "title": "DNS (Domain Name System) Lookup Process"
+        },
+        {
+          "title": "TCP vs UDP and Network Layer Protocols"
+        }
+      ],
+      "practice": [
+        "Trace a complete HTTP request-response flow in browser developer tools",
+        "Draw a basic architecture diagram showing DNS resolution and server connection",
+        "Compare payload sizes and latency between REST and basic TCP sockets"
+      ],
+      "milestone": "Ability to explain every step of what happens when a user types a URL into a web browser."
+    },
+    {
+      "title": "Traffic Management & Caching Strategies",
+      "days": 5,
+      "objective": "Learn how to distribute load across servers and optimize data access speeds using caches.",
+      "learn": [
+        {
+          "title": "Load Balancers (Layer 4 vs Layer 7, Round Robin, Least Connections)"
+        },
+        {
+          "title": "API Gateways and Reverse Proxies"
+        },
+        {
+          "title": "In-Memory Caching (Redis/Memcached) and Caching Patterns"
+        },
+        {
+          "title": "Cache Eviction Policies (LRU, LFU) and Cache Invalidation"
+        }
+      ],
+      "practice": [
+        "Diagram a load balancer setup distributing traffic to multiple backend instances",
+        "Implement a simple LRU cache in code to understand eviction mechanics",
+        "Identify caching points (client, CDN, application, DB) for a read-heavy app"
+      ],
+      "milestone": "Design a high-availability entry layer utilizing load balancers and a multi-level caching layer."
+    },
+    {
+      "title": "Data Persistence & Scaling Databases",
+      "days": 5,
+      "objective": "Master SQL vs NoSQL selection criteria and database scaling patterns.",
+      "learn": [
+        {
+          "title": "Relational (SQL) vs Non-Relational (NoSQL) Use Cases"
+        },
+        {
+          "title": "Database Replication (Leader-Follower, Multi-Leader)"
+        },
+        {
+          "title": "Database Sharding, Partitioning, and Partition Keys"
+        },
+        {
+          "title": "CAP Theorem, ACID vs BASE Properties"
+        }
+      ],
+      "practice": [
+        "Evaluate database choices for a social network vs an e-commerce platform",
+        "Design a database sharding scheme using consistent hashing",
+        "Diagram master-slave replication and model failover scenarios"
+      ],
+      "milestone": "Select and justify appropriate database technologies based on CAP theorem requirements."
+    },
+    {
+      "title": "Asynchronous Systems & Messaging Queues",
+      "days": 4,
+      "objective": "Understand decoupled architectures, background job processing, and message brokers.",
+      "learn": [
+        {
+          "title": "Synchronous vs Asynchronous Communication"
+        },
+        {
+          "title": "Message Queues (RabbitMQ, SQS) vs Event Streaming (Kafka)"
+        },
+        {
+          "title": "Publish-Subscribe (Pub/Sub) Pattern"
+        },
+        {
+          "title": "Handling Message Ordering and Idempotency"
+        }
+      ],
+      "practice": [
+        "Architect an email notification service powered by an asynchronous message queue",
+        "Write pseudo-code for an idempotent API endpoint using request keys",
+        "Map out message retry loops and Dead Letter Queue (DLQ) flows"
+      ],
+      "milestone": "Architect a resilient, decoupled background task system designed for traffic spikes."
+    },
+    {
+      "title": "Mid-Way Review & Catch-Up",
+      "days": 3,
+      "review": true,
+      "objective": "Review core foundational concepts, fill knowledge gaps, and solidify trade-off understanding.",
+      "learn": [
+        {
+          "title": "Comprehensive Review of Networking, Load Balancing, DBs, and Messaging"
+        },
+        {
+          "title": "Trade-off Analysis Frameworks (Latency vs Throughput, Consistency vs Availability)"
+        }
+      ],
+      "practice": [
+        "Revisit and complete any unfinished activities from Phases 1-4",
+        "Combine prior phase diagrams into one cohesive end-to-end system diagram",
+        "Conduct a self-quiz on system design terminology and core trade-offs"
+      ],
+      "milestone": "Successfully complete a comprehensive mid-course knowledge check without referring to notes."
+    },
+    {
+      "title": "Capacity Estimation, CDNs & Rate Limiting",
+      "days": 5,
+      "objective": "Learn back-of-the-envelope estimation skills and protective edge architecture.",
+      "learn": [
+        {
+          "title": "Back-of-the-Envelope Estimation (QPS, Bandwidth, Storage, RAM)"
+        },
+        {
+          "title": "Rate Limiting Algorithms (Token Bucket, Leaky Bucket, Sliding Window)"
+        },
+        {
+          "title": "Content Delivery Networks (CDN) and Edge Servers"
+        },
+        {
+          "title": "System Monitoring, Alerting, and Circuit Breakers"
+        }
+      ],
+      "practice": [
+        "Calculate QPS, storage, and bandwidth requirements for a photo-sharing app",
+        "Design a rate limiter module to prevent API abuse",
+        "Specify CDN configuration for static media vs dynamic content"
+      ],
+      "milestone": "Perform rapid capacity calculations and design protection layers for a scalable service."
+    },
+    {
+      "title": "End-to-End Case Studies & Blueprint Design",
+      "days": 4,
+      "objective": "Synthesize all concepts into structured end-to-end system design case studies.",
+      "learn": [
+        {
+          "title": "4-Step System Design Framework (Scope, Scale, High-Level, Deep Dive)"
+        },
+        {
+          "title": "Case Study 1: Designing a URL Shortener (TinyURL)"
+        },
+        {
+          "title": "Case Study 2: Designing a Social Media News Feed (Twitter/Facebook)"
+        },
+        {
+          "title": "Identifying Single Points of Failure (SPOF) and Bottlenecks"
+        }
+      ],
+      "practice": [
+        "Create a complete end-to-end architecture blueprint for a URL Shortener",
+        "Compare Push vs Pull models for news feed generation",
+        "Conduct a mock system design walkthrough explaining trade-offs"
+      ],
+      "milestone": "Produce a production-ready system architecture blueprint for a complex real-world application."
+    }
+  ]
+}

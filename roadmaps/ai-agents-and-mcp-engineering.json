@@ -1,0 +1,243 @@
+{
+  "title": "AI Agents & MCP Engineering",
+  "description": "Design, build, and evaluate autonomous tool-calling AI agents with Model Context Protocol (MCP) servers, structured outputs, and production guardrails.",
+  "level": "Intermediate",
+  "icon": "bot",
+  "capstone": "Ship a multi-tool research and workspace agent backed by custom MCP servers with automated trace evals.",
+  "stages": [
+    {
+      "title": "Tool Calling & Agent Loops",
+      "days": 6,
+      "objective": "Understand how LLMs execute ReAct loops, choose tools via JSON schemas, and recover cleanly from tool failures.",
+      "skipIf": "you have already shipped structured function-calling loops with schema validation",
+      "learn": [
+        {
+          "title": "ReAct pattern, tool schemas & structured JSON outputs",
+          "links": [
+            {
+              "title": "Anthropic Tool Use Guide",
+              "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview"
+            },
+            {
+              "title": "OpenAI Function Calling",
+              "url": "https://platform.openai.com/docs/guides/function-calling"
+            }
+          ]
+        },
+        {
+          "title": "State loops, max-step budgets & retry policies",
+          "links": [
+            {
+              "title": "Building Effective Agents",
+              "url": "https://www.anthropic.com/engineering/building-effective-agents"
+            }
+          ]
+        },
+        {
+          "title": "Strict input/output validation with Pydantic or Zod",
+          "links": [
+            {
+              "title": "Pydantic Docs",
+              "url": "https://docs.pydantic.dev/latest/"
+            },
+            {
+              "title": "Zod Docs",
+              "url": "https://zod.dev/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Bounded CLI Tool-Calling Agent",
+        "deliverable": "A single-loop agent that searches local files, runs safe read-only commands, and returns schema-validated summaries.",
+        "doneWhen": [
+          "Enforces strict max-iteration cap",
+          "Validates every tool payload before execution",
+          "Recovers cleanly when a tool returns an error"
+        ],
+        "keepTo": [
+          "TypeScript or Python",
+          "Zero external agent framework"
+        ]
+      },
+      "milestone": "Run a deterministic ReAct agent loop from scratch without black-box wrappers."
+    },
+    {
+      "title": "Model Context Protocol (MCP) Servers",
+      "days": 6,
+      "objective": "Expose data sources, prompts, and actions to any compatible AI host using the open Model Context Protocol.",
+      "skipIf": "you have already built and connected a custom stdio or HTTP MCP server",
+      "learn": [
+        {
+          "title": "MCP architecture: hosts, clients, servers, tools & resources",
+          "links": [
+            {
+              "title": "Model Context Protocol Docs",
+              "url": "https://modelcontextprotocol.io/introduction"
+            }
+          ]
+        },
+        {
+          "title": "Building stdio and Streamable HTTP MCP servers",
+          "links": [
+            {
+              "title": "MCP Server Quickstart",
+              "url": "https://modelcontextprotocol.io/quickstart/server"
+            }
+          ]
+        },
+        {
+          "title": "Tool descriptions, pagination, and least-privilege scopes",
+          "links": [
+            {
+              "title": "MCP Specification",
+              "url": "https://modelcontextprotocol.io/specification/latest"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Custom Knowledge & Task MCP Server",
+        "deliverable": "An MCP server exposing read resources and validated write tools tested with MCP Inspector.",
+        "doneWhen": [
+          "Passes MCP Inspector schema checks",
+          "Returns clear actionable errors on invalid inputs",
+          "Handles auth and read-only guardrails"
+        ]
+      },
+      "milestone": "Connect your custom MCP server to a live AI host and execute multi-step tool calls."
+    },
+    {
+      "title": "Stateful Multi-Step Graphs & Memory",
+      "days": 7,
+      "objective": "Move beyond fragile while-loops using explicit state graphs, checkpointing, human-in-the-loop approvals, and episodic memory.",
+      "skipIf": "you routinely build stateful multi-agent workflows with human approval gates",
+      "learn": [
+        {
+          "title": "Explicit state machines & cyclic graphs with LangGraph",
+          "links": [
+            {
+              "title": "LangGraph Documentation",
+              "url": "https://langchain-ai.github.io/langgraph/"
+            }
+          ]
+        },
+        {
+          "title": "Short-term thread state vs long-term semantic memory",
+          "links": [
+            {
+              "title": "LangGraph Memory Concepts",
+              "url": "https://langchain-ai.github.io/langgraph/concepts/memory/"
+            }
+          ]
+        },
+        {
+          "title": "Human-in-the-loop interrupts before destructive actions",
+          "links": [
+            {
+              "title": "Human-in-the-loop Patterns",
+              "url": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Human-Approved Triage Workflow",
+        "deliverable": "A stateful workflow that researches an issue, drafts a plan, pauses for approval, and resumes from checkpoint.",
+        "doneWhen": [
+          "Persists thread state across restarts",
+          "Blocks side-effect actions until explicitly approved"
+        ]
+      },
+      "milestone": "Persist, pause, and safely resume an agent execution graph after human review."
+    },
+    {
+      "title": "Agent Evals, Tracing & Guardrails",
+      "days": 6,
+      "objective": "Treat agent reliability like software engineering: log full traces, score tool selection accuracy, and block prompt injection.",
+      "skipIf": "you already run automated trajectory evals in CI",
+      "learn": [
+        {
+          "title": "Tracing multi-step token usage, latency & tool trajectories",
+          "links": [
+            {
+              "title": "OpenTelemetry GenAI",
+              "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+            }
+          ]
+        },
+        {
+          "title": "Writing task-completion and LLM-as-judge eval suites",
+          "links": [
+            {
+              "title": "Anthropic Eval Guide",
+              "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests"
+            }
+          ]
+        },
+        {
+          "title": "Defending against indirect prompt injection & data exfiltration",
+          "links": [
+            {
+              "title": "OWASP Top 10 for LLM Apps",
+              "url": "https://genai.owasp.org/llm-top-10/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "25-Case Agent Evaluation Harness",
+        "deliverable": "An automated test runner measuring task success rate, tool accuracy, cost per run, and injection resistance.",
+        "doneWhen": [
+          "Outputs pass/fail breakdown per scenario",
+          "Catches regression when prompt or model changes"
+        ]
+      },
+      "milestone": "Measure and improve agent task success rate using a repeatable evaluation suite."
+    },
+    {
+      "title": "Production Deployment & Cost Control",
+      "days": 5,
+      "objective": "Deploy streaming agents with prompt caching, model routing, rate limits, and clean failure fallbacks.",
+      "skipIf": "you have deployed streaming agent backends under real traffic",
+      "learn": [
+        {
+          "title": "Streaming partial responses & tool-progress events (SSE)",
+          "links": [
+            {
+              "title": "MDN Server-Sent Events",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events"
+            }
+          ]
+        },
+        {
+          "title": "Prompt caching, tiered model routing & token budgets",
+          "links": [
+            {
+              "title": "Anthropic Prompt Caching",
+              "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching"
+            }
+          ]
+        },
+        {
+          "title": "Sandboxed execution, timeouts & graceful degradation",
+          "links": [
+            {
+              "title": "Twelve-Factor App",
+              "url": "https://12factor.net/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Production MCP Research Assistant",
+        "deliverable": "Deployed streaming web + MCP agent with live step visibility, token cap, and eval dashboard.",
+        "doneWhen": [
+          "Streams tool progress cleanly to the UI",
+          "Stays under latency and token budget caps"
+        ]
+      },
+      "milestone": "Ship a monitored, cost-bounded AI agent system powered by custom MCP tools."
+    }
+  ]
+}

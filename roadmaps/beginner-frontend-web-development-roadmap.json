@@ -1,0 +1,225 @@
+{
+  "title": "Beginner Frontend Web Development Roadmap",
+  "description": "This roadmap guides beginners through the essentials of frontend web development over 30 days, covering HTML, CSS, JavaScript, and foundational modern tooling to build interactive and responsive web pages.",
+  "level": "Beginner",
+  "icon": "layout",
+  "stages": [
+    {
+      "title": "Phase 1: HTML - Structuring the Web",
+      "days": 5,
+      "objective": "Understand the fundamental role of HTML in structuring web content and master common HTML elements.",
+      "learn": [
+        {
+          "title": "What is HTML and its role in web development"
+        },
+        {
+          "title": "HTML Document Structure: Doctype, html, head, body"
+        },
+        {
+          "title": "Basic HTML Tags: Headings, paragraphs, links, images"
+        },
+        {
+          "title": "Semantic HTML5 Elements: header, nav, main, article, section, footer, aside"
+        },
+        {
+          "title": "Lists: Ordered, unordered, and definition lists"
+        },
+        {
+          "title": "Forms: Input types, labels, buttons, form attributes"
+        },
+        {
+          "title": "Tables: Basic structure, rows, cells, headers"
+        },
+        {
+          "title": "Multimedia Embedding: Audio and video tags"
+        }
+      ],
+      "practice": [
+        "Create a personal profile page using various HTML tags",
+        "Build a basic contact form with different input types",
+        "Develop an HTML structure for a blog post or article",
+        "Organize content using semantic HTML elements"
+      ],
+      "milestone": "A well-structured HTML page with semantic elements and forms."
+    },
+    {
+      "title": "Phase 2: CSS - Styling the Web",
+      "days": 5,
+      "objective": "Learn how to style HTML elements using CSS to create visually appealing and responsive layouts.",
+      "learn": [
+        {
+          "title": "What is CSS and how it's linked to HTML (inline, internal, external)"
+        },
+        {
+          "title": "CSS Selectors: Type, class, ID, attribute, pseudo-classes"
+        },
+        {
+          "title": "CSS Properties: Color, typography, background, borders, padding, margin (Box Model)"
+        },
+        {
+          "title": "Display Properties: block, inline, inline-block"
+        },
+        {
+          "title": "Basic Layouts with Flexbox: containers, items, common properties"
+        },
+        {
+          "title": "Introduction to Responsive Design: Viewports and basic Media Queries"
+        },
+        {
+          "title": "CSS Units: px, em, rem, %, vw, vh"
+        },
+        {
+          "title": "Specificity and the Cascade"
+        }
+      ],
+      "practice": [
+        "Style the personal profile page created in Phase 1 using external CSS",
+        "Recreate a simple card component layout using Flexbox",
+        "Experiment with different CSS selectors to target specific elements",
+        "Apply basic responsive styling to a webpage using media queries"
+      ],
+      "milestone": "A visually styled HTML page with basic responsive adjustments using CSS."
+    },
+    {
+      "title": "Phase 3: JavaScript Basics - Adding Interactivity",
+      "days": 5,
+      "objective": "Understand fundamental JavaScript programming concepts to add basic interactivity to web pages.",
+      "learn": [
+        {
+          "title": "What is JavaScript and its role in web development"
+        },
+        {
+          "title": "Variables: var, let, const"
+        },
+        {
+          "title": "Data Types: Primitives (string, number, boolean, null, undefined, symbol, bigint) and Objects"
+        },
+        {
+          "title": "Operators: Arithmetic, assignment, comparison, logical"
+        },
+        {
+          "title": "Conditional Statements: if, else if, else, switch"
+        },
+        {
+          "title": "Loops: for, while, do-while"
+        },
+        {
+          "title": "Functions: Declaration, expression, arrow functions, parameters, return values"
+        },
+        {
+          "title": "Arrays: Declaration, access, common methods (push, pop, splice, forEach)"
+        },
+        {
+          "title": "Objects: Creation, properties, methods"
+        }
+      ],
+      "practice": [
+        "Write a JavaScript program to perform basic arithmetic operations",
+        "Create a function that checks if a number is even or odd",
+        "Implement a simple counter that increments/decrements in the console",
+        "Work with arrays to store and manipulate a list of items"
+      ],
+      "milestone": "A JavaScript program demonstrating control flow, functions, arrays, and objects."
+    },
+    {
+      "title": "Phase 4: DOM Manipulation & Event Handling",
+      "days": 5,
+      "objective": "Learn to dynamically modify web page content, style, and respond to user interactions using JavaScript and the DOM.",
+      "learn": [
+        {
+          "title": "The Document Object Model (DOM) - What it is and its structure"
+        },
+        {
+          "title": "Selecting DOM Elements: getElementById, querySelector, querySelectorAll"
+        },
+        {
+          "title": "Manipulating Elements: changing textContent, innerHTML, attributes (setAttribute)"
+        },
+        {
+          "title": "Manipulating Styles: element.style, classList (add, remove, toggle)"
+        },
+        {
+          "title": "Creating and Appending Elements: createElement, appendChild, insertBefore"
+        },
+        {
+          "title": "Event Handling: addEventListener, common events (click, submit, keydown, mouseover)"
+        },
+        {
+          "title": "Event Object and its properties"
+        },
+        {
+          "title": "Introduction to Form Validation basics"
+        }
+      ],
+      "practice": [
+        "Build an interactive 'To-Do List' application that adds, deletes, and marks tasks as complete",
+        "Create a simple image gallery with next/previous buttons",
+        "Implement a 'Read More' button that toggles content visibility",
+        "Change element styles dynamically based on user input or events"
+      ],
+      "milestone": "An interactive web application that dynamically updates content and responds to user events."
+    },
+    {
+      "title": "Phase 5: Modern Frontend Concepts & Tooling",
+      "days": 5,
+      "objective": "Introduce essential modern frontend development practices, tools, and best practices for building robust applications.",
+      "learn": [
+        {
+          "title": "Version Control with Git: Introduction, basic commands (init, add, commit, push, pull, clone)"
+        },
+        {
+          "title": "GitHub Basics: Repositories, commits, pull requests (conceptual)"
+        },
+        {
+          "title": "Responsive Design Best Practices: Mobile-first approach, fluid images, responsive units"
+        },
+        {
+          "title": "Web Accessibility (A11y) Basics: Semantic HTML for screen readers, ARIA attributes (intro)"
+        },
+        {
+          "title": "Browser Developer Tools: Inspection, console, debugging"
+        },
+        {
+          "title": "Introduction to npm/yarn (package managers) concepts"
+        },
+        {
+          "title": "Deployment Basics: Hosting static sites (e.g., GitHub Pages, Netlify concept)"
+        }
+      ],
+      "practice": [
+        "Initialize a Git repository for a project and make several commits",
+        "Push a local project to a remote GitHub repository",
+        "Optimize a previous project to be fully responsive across different screen sizes",
+        "Use browser developer tools to debug a simple JavaScript issue and inspect CSS"
+      ],
+      "milestone": "A version-controlled, responsive web project deployed to a static hosting service."
+    },
+    {
+      "title": "Phase 6: Review & Catch-up",
+      "days": 5,
+      "review": true,
+      "objective": "Consolidate all learned concepts, revisit challenging areas, and work on a comprehensive project to solidify understanding.",
+      "learn": [
+        {
+          "title": "Review all HTML, CSS, and JavaScript fundamentals"
+        },
+        {
+          "title": "Revisit any challenging concepts or areas of confusion"
+        },
+        {
+          "title": "Explore additional resources for advanced topics"
+        },
+        {
+          "title": "Best practices for code organization and readability"
+        }
+      ],
+      "practice": [
+        "Rebuild one of your previous projects from scratch, incorporating all best practices learned",
+        "Start a new small project (e.g., a simple landing page, a calculator with UI) applying all skills",
+        "Identify and fix bugs in your existing projects",
+        "Refactor code for better organization and performance"
+      ],
+      "milestone": "A refined project showcasing solid understanding and application of frontend fundamentals, ready for further learning."
+    }
+  ]
+}

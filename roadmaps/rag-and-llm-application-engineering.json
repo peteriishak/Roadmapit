@@ -1,0 +1,220 @@
+{
+  "title": "RAG & LLM Application Engineering",
+  "description": "Build accurate, grounded Retrieval-Augmented Generation systems using hybrid search, semantic chunking, pgvector, reranking, and automated retrieval evaluations.",
+  "level": "Intermediate",
+  "icon": "brain",
+  "capstone": "Deploy a hybrid-search document Q&A engine with inline citations, reranking, and automated faithfulness evaluation.",
+  "stages": [
+    {
+      "title": "LLM APIs, Tokenization & Structured Outputs",
+      "days": 5,
+      "objective": "Master context windows, deterministic JSON extraction, streaming, and error-resilient API clients.",
+      "skipIf": "you already ship typed LLM API pipelines with retries and streaming",
+      "learn": [
+        {
+          "title": "Tokenization, context limits & temperature trade-offs",
+          "links": [
+            {
+              "title": "OpenAI Tokenizer & Concepts",
+              "url": "https://platform.openai.com/docs/concepts"
+            }
+          ]
+        },
+        {
+          "title": "Strict JSON Schema structured outputs",
+          "links": [
+            {
+              "title": "Structured Outputs Guide",
+              "url": "https://platform.openai.com/docs/guides/structured-outputs"
+            }
+          ]
+        },
+        {
+          "title": "Idempotent retries, exponential backoff & fallback models",
+          "links": [
+            {
+              "title": "AWS Exponential Backoff",
+              "url": "https://docs.aws.amazon.com/general/latest/gr/api-retries.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Typed Document Metadata Extractor",
+        "deliverable": "A pipeline that ingests Markdown/PDF documents and outputs validated JSON titles, summaries, and entities.",
+        "doneWhen": [
+          "Zero unparsed JSON failures across 20 docs",
+          "Logs token cost and latency per request"
+        ]
+      },
+      "milestone": "Extract clean, schema-validated structured data reliably from messy documents."
+    },
+    {
+      "title": "Chunking Strategies & Vector Embeddings",
+      "days": 7,
+      "objective": "Understand why chunk boundaries make or break retrieval accuracy and how embeddings map meaning into vector space.",
+      "skipIf": "you have benchmarked multiple chunking strategies on real corpora",
+      "learn": [
+        {
+          "title": "Document parsing, Markdown-aware & contextual chunking",
+          "links": [
+            {
+              "title": "Contextual Retrieval",
+              "url": "https://www.anthropic.com/news/contextual-retrieval"
+            }
+          ]
+        },
+        {
+          "title": "Dense embeddings, cosine similarity & dimensionality",
+          "links": [
+            {
+              "title": "Pinecone Embeddings Primer",
+              "url": "https://www.pinecone.io/learn/vector-embeddings/"
+            }
+          ]
+        },
+        {
+          "title": "Storing and indexing vectors with PostgreSQL + pgvector",
+          "links": [
+            {
+              "title": "pgvector Documentation",
+              "url": "https://github.com/pgvector/pgvector"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "pgvector Document Ingestion Pipeline",
+        "deliverable": "An incremental indexer that chunks docs with section headers, stores embeddings in Postgres, and deduplicates updates.",
+        "doneWhen": [
+          "Uses HNSW index in pgvector",
+          "Preserves source URL, title, and section metadata"
+        ]
+      },
+      "milestone": "Index a multi-hundred-document corpus into PostgreSQL with pgvector HNSW search."
+    },
+    {
+      "title": "Hybrid Search & Cross-Encoder Reranking",
+      "days": 7,
+      "objective": "Combine lexical BM25 keyword precision with semantic vector recall, then fuse and rerank top candidates.",
+      "skipIf": "you already use Reciprocal Rank Fusion and rerankers in production",
+      "learn": [
+        {
+          "title": "Full-text search (tsvector / BM25) vs vector search",
+          "links": [
+            {
+              "title": "PostgreSQL Full Text Search",
+              "url": "https://www.postgresql.org/docs/current/textsearch.html"
+            }
+          ]
+        },
+        {
+          "title": "Reciprocal Rank Fusion (RRF) & metadata pre-filtering",
+          "links": [
+            {
+              "title": "Hybrid Search Explained",
+              "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/rrf.html"
+            }
+          ]
+        },
+        {
+          "title": "Cross-encoder reranking & query rewriting",
+          "links": [
+            {
+              "title": "Cohere Rerank Concepts",
+              "url": "https://docs.cohere.com/docs/rerank-overview"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Hybrid Retrieval API",
+        "deliverable": "A search endpoint merging Postgres full-text search and pgvector similarity via RRF plus reranking.",
+        "doneWhen": [
+          "Outperforms vector-only search on exact-ID and acronym queries",
+          "Returns top-5 ranked passages in under 400ms"
+        ]
+      },
+      "milestone": "Beat pure vector search on exact-match and conceptual queries using hybrid RRF + reranking."
+    },
+    {
+      "title": "Grounded Generation & Citations",
+      "days": 5,
+      "objective": "Force models to answer strictly from retrieved evidence, cite exact chunks, and abstain honestly when data is missing.",
+      "skipIf": "your RAG system already enforces verifiable citations and refusal behavior",
+      "learn": [
+        {
+          "title": "Prompting for grounded answers & inline source attribution",
+          "links": [
+            {
+              "title": "Anthropic Mitigate Hallucinations",
+              "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+            }
+          ]
+        },
+        {
+          "title": "Handling conflicting passages & abstention triggers",
+          "links": [
+            {
+              "title": "Google Grounding Concepts",
+              "url": "https://ai.google.dev/gemini-api/docs/grounding"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Cited Q&A Answer Synthesizer",
+        "deliverable": "A streaming answer generator linking every claim to numbered source snippets and refusing unanswerable prompts.",
+        "doneWhen": [
+          "Every factual claim links to a real chunk ID",
+          "Refuses out-of-corpus questions cleanly"
+        ]
+      },
+      "milestone": "Generate verifiable, citation-backed responses that refuse to hallucinate."
+    },
+    {
+      "title": "RAG Evaluation & Production Hardening",
+      "days": 6,
+      "objective": "Measure retrieval Recall@K, MRR, context precision, and answer faithfulness before and after every pipeline change.",
+      "skipIf": "you already track retrieval Recall@K and faithfulness in CI",
+      "learn": [
+        {
+          "title": "Retrieval metrics: Recall@K, Precision@K & MRR",
+          "links": [
+            {
+              "title": "Ragas Metrics Docs",
+              "url": "https://docs.ragas.io/en/stable/concepts/metrics/"
+            }
+          ]
+        },
+        {
+          "title": "Generation metrics: Faithfulness & Answer Relevance",
+          "links": [
+            {
+              "title": "DeepEval RAG Guide",
+              "url": "https://docs.confident-ai.com/docs/guides-rag-evaluation"
+            }
+          ]
+        },
+        {
+          "title": "Caching frequent queries & multi-tenant ACL filtering",
+          "links": [
+            {
+              "title": "PostgreSQL Row Level Security",
+              "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Evaluated Production RAG App",
+        "deliverable": "Deployed hybrid RAG app with a 40-question golden dataset benchmark showing Recall@5 and faithfulness scores.",
+        "doneWhen": [
+          "Recall@5 >= 85% on golden dataset",
+          "Enforces per-tenant access filters at query time"
+        ]
+      },
+      "milestone": "Ship a measured, citation-backed RAG application with reproducible quality benchmarks."
+    }
+  ]
+}

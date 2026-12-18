@@ -1,0 +1,265 @@
+{
+  "title": "First Year Computer Science Learning Roadmap",
+  "description": "This roadmap provides a foundational understanding of core computer science principles, programming fundamentals, and essential data structures and algorithms, preparing beginners for advanced studies.",
+  "level": "Beginner",
+  "icon": "graduation",
+  "stages": [
+    {
+      "title": "Phase 1: Introduction to CS & Programming Basics",
+      "days": 10,
+      "objective": "Understand fundamental computer science concepts and write basic Python programs.",
+      "learn": [
+        {
+          "title": "What is Computer Science?"
+        },
+        {
+          "title": "Computational Thinking & Problem Solving"
+        },
+        {
+          "title": "Introduction to Python"
+        },
+        {
+          "title": "Variables, Data Types (int, float, str, bool)"
+        },
+        {
+          "title": "Basic Input/Output (print(), input())"
+        },
+        {
+          "title": "Arithmetic Operators"
+        }
+      ],
+      "practice": [
+        "Set up Python development environment.",
+        "Write a 'Hello, World!' program.",
+        "Create a program to calculate simple arithmetic expressions.",
+        "Write a program that takes user's name and prints a greeting."
+      ],
+      "milestone": "Successfully write and run a Python program that takes user input and performs a simple calculation."
+    },
+    {
+      "title": "Phase 2: Control Flow & Logic",
+      "days": 10,
+      "objective": "Implement decision-making and repetitive tasks in programs using conditional statements and loops.",
+      "learn": [
+        {
+          "title": "Comparison Operators & Boolean Logic"
+        },
+        {
+          "title": "Conditional Statements (if, elif, else)"
+        },
+        {
+          "title": "Loops (for loop, while loop)"
+        },
+        {
+          "title": "Break and Continue statements"
+        }
+      ],
+      "practice": [
+        "Build a simple 'guess the number' game.",
+        "Write a program that checks if a number is even or odd.",
+        "Implement a loop to print numbers from 1 to 10.",
+        "Calculate the factorial of a number using a loop."
+      ],
+      "milestone": "Develop a text-based game or utility that uses both conditional logic and loops effectively."
+    },
+    {
+      "title": "Phase 3: Functions & Modular Programming",
+      "days": 10,
+      "objective": "Organize code into reusable blocks and understand program structure through functions.",
+      "learn": [
+        {
+          "title": "Defining and Calling Functions"
+        },
+        {
+          "title": "Function Parameters and Arguments"
+        },
+        {
+          "title": "Return Values"
+        },
+        {
+          "title": "Local vs. Global Scope"
+        },
+        {
+          "title": "Introduction to Recursion (simple examples)"
+        }
+      ],
+      "practice": [
+        "Refactor previous programs by extracting logic into functions.",
+        "Write functions for common mathematical operations (e.g., 'add', 'subtract').",
+        "Implement a recursive function for Fibonacci sequence or factorial.",
+        "Create a module with a few utility functions."
+      ],
+      "milestone": "Design and implement a program with multiple, well-defined functions that pass data between them."
+    },
+    {
+      "title": "Phase 4: Basic Data Structures - Lists & Tuples",
+      "days": 10,
+      "objective": "Store and manipulate collections of data efficiently using lists and tuples.",
+      "learn": [
+        {
+          "title": "Introduction to Lists"
+        },
+        {
+          "title": "List Indexing, Slicing, and Methods (append, insert, remove, sort)"
+        },
+        {
+          "title": "List Comprehensions (basic)"
+        },
+        {
+          "title": "Introduction to Tuples (immutable sequences)"
+        }
+      ],
+      "practice": [
+        "Create a program to manage a To-Do list (add, view, remove items).",
+        "Write a script to find the maximum/minimum value in a list.",
+        "Sort a list of numbers or strings.",
+        "Use tuples to store coordinates or immutable records."
+      ],
+      "milestone": "Build a program that effectively manages a collection of items, demonstrating list manipulation skills."
+    },
+    {
+      "title": "Phase 5: Review & Catch-up",
+      "days": 10,
+      "review": true,
+      "objective": "Consolidate understanding of the foundational concepts from the first four phases and reinforce learning.",
+      "learn": [
+        {
+          "title": "Review Python Syntax & Semantics"
+        },
+        {
+          "title": "Practice Problem Solving with Control Flow"
+        },
+        {
+          "title": "Revisit Function Design Principles"
+        },
+        {
+          "title": "Reinforce List and Tuple Operations"
+        }
+      ],
+      "practice": [
+        "Re-attempt challenging exercises or projects from previous phases.",
+        "Work on a small, integrated project combining functions, loops, and lists.",
+        "Read official Python documentation for covered topics.",
+        "Explain key concepts to a peer (or rubber duck debugging)."
+      ],
+      "milestone": "Confidently explain and implement solutions for problems requiring a mix of Python fundamentals, control flow, functions, and basic data structures."
+    },
+    {
+      "title": "Phase 6: Advanced Data Structures - Dictionaries & Sets",
+      "days": 10,
+      "objective": "Understand and apply more complex data storage mechanisms like dictionaries and sets.",
+      "learn": [
+        {
+          "title": "Introduction to Dictionaries (key-value pairs)"
+        },
+        {
+          "title": "Dictionary Operations (add, retrieve, update, delete)"
+        },
+        {
+          "title": "Dictionary Methods (keys(), values(), items())"
+        },
+        {
+          "title": "Introduction to Sets (unique, unordered collections)"
+        },
+        {
+          "title": "Set Operations (union, intersection, difference)"
+        }
+      ],
+      "practice": [
+        "Build a simple contact book using a dictionary.",
+        "Create a program to count word frequencies in a sentence using dictionaries.",
+        "Use sets to find unique elements in a list or common elements between two lists.",
+        "Implement a basic 'lookup' system (e.g., student grades)."
+      ],
+      "milestone": "Develop a program that utilizes dictionaries to store and retrieve structured data efficiently."
+    },
+    {
+      "title": "Phase 7: File I/O & Error Handling",
+      "days": 10,
+      "objective": "Enable programs to interact with files and make them robust against common errors.",
+      "learn": [
+        {
+          "title": "Reading from Text Files (open(), read(), readline(), readlines(), close())"
+        },
+        {
+          "title": "Writing to Text Files"
+        },
+        {
+          "title": "Context Managers (with open() as file)"
+        },
+        {
+          "title": "Understanding Exceptions"
+        },
+        {
+          "title": "Handling Exceptions (try-except blocks)"
+        },
+        {
+          "title": "Common Exception Types"
+        }
+      ],
+      "practice": [
+        "Write a program that reads data from a text file and processes it.",
+        "Create a script to write user-generated content to a file.",
+        "Implement error handling for potential file not found errors.",
+        "Add try-except blocks to user input validation loops."
+      ],
+      "milestone": "Create a program that reads and writes data to files, incorporating robust error handling for common issues."
+    },
+    {
+      "title": "Phase 8: Introduction to Object-Oriented Programming (OOP)",
+      "days": 10,
+      "objective": "Grasp the basic principles of Object-Oriented Programming for designing modular and reusable code.",
+      "learn": [
+        {
+          "title": "What is OOP? (Concepts: objects, classes)"
+        },
+        {
+          "title": "Defining Classes and Creating Objects"
+        },
+        {
+          "title": "Attributes (instance and class variables)"
+        },
+        {
+          "title": "Methods (instance methods, `self` parameter)"
+        },
+        {
+          "title": "Constructors (`__init__` method)"
+        }
+      ],
+      "practice": [
+        "Define a simple class like 'Car' or 'Person' with attributes and methods.",
+        "Create multiple objects (instances) from the defined class.",
+        "Implement a method that modifies an object's attribute.",
+        "Design a class for a bank account with deposit/withdraw methods."
+      ],
+      "milestone": "Design and implement at least two related classes with appropriate attributes and methods, demonstrating basic OOP principles."
+    },
+    {
+      "title": "Phase 9: Final Project & Review",
+      "days": 10,
+      "review": true,
+      "objective": "Apply all learned concepts to a comprehensive project and prepare for continued learning in computer science.",
+      "learn": [
+        {
+          "title": "Integration of all previously learned concepts"
+        },
+        {
+          "title": "Project Planning and Design"
+        },
+        {
+          "title": "Debugging and Testing Strategies"
+        },
+        {
+          "title": "Review of Core CS Principles"
+        }
+      ],
+      "practice": [
+        "Develop a command-line application (e.g., simple library management system, text-based adventure game, basic inventory system) that incorporates functions, data structures, file I/O, and basic OOP.",
+        "Document your project code and design choices.",
+        "Review all topics covered in the roadmap, identify areas for further study.",
+        "Explore potential next steps in computer science (e.g., algorithms, web development, data science)."
+      ],
+      "milestone": "Complete a functional personal project that integrates multiple core computer science and Python programming concepts, demonstrating proficiency gained over the 90 days."
+    }
+  ]
+}

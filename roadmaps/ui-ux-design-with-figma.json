@@ -1,0 +1,184 @@
+{
+  "title": "UI/UX Design with Figma",
+  "description": "Design clean, modern digital products in Figma: visual hierarchy, typography, color systems, Auto Layout, reusable components, and developer handoff.",
+  "level": "Beginner",
+  "icon": "palette",
+  "capstone": "Design a complete responsive web & mobile app in Figma backed by variables, component variants, and a clickable prototype.",
+  "stages": [
+    {
+      "title": "Visual Hierarchy, Spacing & Typography",
+      "days": 4,
+      "objective": "Master the 80/20 of great UI: consistent spacing rhythm, crisp type scales, contrast, and deliberate focal points.",
+      "skipIf": "you already build clean layouts with balanced type scales and spacing grids",
+      "learn": [
+        {
+          "title": "Visual hierarchy, alignment & 4px/8px spacing systems",
+          "links": [
+            {
+              "title": "Laws of UX",
+              "url": "https://lawsofux.com/"
+            }
+          ]
+        },
+        {
+          "title": "Choosing font pairings, line heights & readable contrast",
+          "links": [
+            {
+              "title": "Google Fonts Knowledge",
+              "url": "https://fonts.google.com/knowledge"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Hero & Dashboard Card Redesign",
+        "deliverable": "Redesign a cluttered screen in Figma applying an 8px spacing scale, clear type hierarchy, and AA color contrast.",
+        "doneWhen": [
+          "Passes WCAG AA text contrast",
+          "Every gap aligns cleanly to the 4/8px grid"
+        ]
+      },
+      "milestone": "Turn cluttered screens into calm, readable interfaces using spacing and hierarchy."
+    },
+    {
+      "title": "Figma Mastery & Responsive Auto Layout",
+      "days": 5,
+      "objective": "Build layouts in Figma that resize like real CSS Flexbox using nested Auto Layout frames, constraints, and grids.",
+      "skipIf": "all your Figma frames resize smoothly between desktop and mobile breakpoints",
+      "learn": [
+        {
+          "title": "Auto Layout padding, gap, fill-container & wrap",
+          "links": [
+            {
+              "title": "Figma Auto Layout Guide",
+              "url": "https://help.figma.com/hc/en-us/articles/5731482952599-Using-auto-layout"
+            }
+          ]
+        },
+        {
+          "title": "Responsive grids & designing desktop + mobile breakpoints",
+          "links": [
+            {
+              "title": "Figma Learn",
+              "url": "https://help.figma.com/hc/en-us/categories/360002051613"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Responsive Landing & Card Grid",
+        "deliverable": "A landing hero, nav bar, and card grid built with Auto Layout across 1440px desktop and 390px mobile frames.",
+        "doneWhen": [
+          "Resizing any frame reflows content cleanly",
+          "Zero manually nudged floating elements"
+        ]
+      },
+      "milestone": "Construct responsive, Flexbox-ready layouts effortlessly using Figma Auto Layout."
+    },
+    {
+      "title": "Color Systems, Variables & Component Libraries",
+      "days": 5,
+      "objective": "Create semantic color/spacing tokens and reusable component variants so one edit updates your entire product.",
+      "skipIf": "you organize Figma systems with semantic variables and component properties",
+      "learn": [
+        {
+          "title": "Color variables, semantic tokens (surface/ink/accent) & states",
+          "links": [
+            {
+              "title": "Figma Variables Guide",
+              "url": "https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma"
+            }
+          ]
+        },
+        {
+          "title": "Components, variants & boolean/text properties",
+          "links": [
+            {
+              "title": "Figma Components Guide",
+              "url": "https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Mini Product Design System",
+        "deliverable": "A token library plus Button, Input, Card, Badge, and Modal components with hover/focus/disabled variants.",
+        "doneWhen": [
+          "Semantic color & spacing variables applied throughout",
+          "Zero detached component copies"
+        ]
+      },
+      "milestone": "Build a scalable Figma component library powered by semantic design tokens."
+    },
+    {
+      "title": "UX Flows, Empty States & Micro-Interactions",
+      "days": 4,
+      "objective": "Design the real product experience — onboarding, loading, validation errors, empty states, and crisp navigation.",
+      "skipIf": "you systematically design happy paths plus empty, loading, and error states",
+      "learn": [
+        {
+          "title": "User flows, information architecture & friction audits",
+          "links": [
+            {
+              "title": "Nielsen Norman Group Articles",
+              "url": "https://www.nngroup.com/articles/"
+            }
+          ]
+        },
+        {
+          "title": "Interactive prototyping & Smart Animate transitions",
+          "links": [
+            {
+              "title": "Figma Prototyping Guide",
+              "url": "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Clickable End-to-End Prototype",
+        "deliverable": "A 6-screen interactive Figma prototype covering onboarding, core action, empty state, and confirmation modal.",
+        "doneWhen": [
+          "Every button connects to a real destination",
+          "Includes mobile navigation and error states"
+        ]
+      },
+      "milestone": "Prototype realistic multi-screen user journeys including edge and empty states."
+    },
+    {
+      "title": "Usability Testing & Developer Handoff",
+      "days": 3,
+      "objective": "Validate designs with 3 quick user tests and organize Figma files cleanly so engineers ship pixel-accurate UIs.",
+      "skipIf": "your Figma files are handoff-ready with clear specs and clean layer naming",
+      "learn": [
+        {
+          "title": "Running 15-minute hallway usability tests & iterating",
+          "links": [
+            {
+              "title": "Usability.gov Basics",
+              "url": "https://www.usability.gov/"
+            }
+          ]
+        },
+        {
+          "title": "Organizing pages, naming layers & Dev Mode specs",
+          "links": [
+            {
+              "title": "Figma Dev Mode Guide",
+              "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Handoff-Ready Product Case Study",
+        "deliverable": "A tidy, documented Figma file with desktop + mobile frames, design tokens, and usability test improvements.",
+        "doneWhen": [
+          "Clean layer names and annotated edge cases",
+          "Documented 3 concrete fixes from user feedback"
+        ]
+      },
+      "milestone": "Deliver a tested, developer-ready product design system and responsive prototype."
+    }
+  ]
+}

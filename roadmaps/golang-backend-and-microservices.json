@@ -1,0 +1,188 @@
+{
+  "title": "Go (Golang) Backend & Microservices",
+  "description": "Learn idiomatic Go, goroutines, channels, standard-library HTTP services, PostgreSQL, observability, and resilient microservices.",
+  "level": "Intermediate",
+  "icon": "server",
+  "capstone": "Build and containerize an observable Go REST microservice backed by PostgreSQL with graceful shutdown and load tests.",
+  "stages": [
+    {
+      "title": "Idiomatic Go, Slices, Maps & Interfaces",
+      "days": 6,
+      "objective": "Embrace Go's simplicity: explicit errors, small implicit interfaces, value vs pointer semantics, and clear packages.",
+      "skipIf": "you write idiomatic Go code passing golangci-lint with small interfaces",
+      "learn": [
+        {
+          "title": "Go syntax, slices, structs, pointers & error wrapping",
+          "links": [
+            {
+              "title": "A Tour of Go",
+              "url": "https://go.dev/tour/welcome/1"
+            },
+            {
+              "title": "Effective Go",
+              "url": "https://go.dev/doc/effective_go"
+            }
+          ]
+        },
+        {
+          "title": "Implicit interfaces, table-driven unit tests & modules",
+          "links": [
+            {
+              "title": "Go Testing Package",
+              "url": "https://pkg.go.dev/testing"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Table-Tested Log & Metrics Aggregator",
+        "deliverable": "A clean Go package parsing structured logs with small reader/writer interfaces and table-driven tests.",
+        "doneWhen": [
+          "Passes `go test -race ./...`",
+          "Zero swallowed errors; uses `errors.Is`/`fmt.Errorf`"
+        ]
+      },
+      "milestone": "Write clean, idiomatic Go with small interfaces and table-driven tests."
+    },
+    {
+      "title": "Concurrency: Goroutines, Channels & Context",
+      "days": 6,
+      "objective": "Coordinate concurrent work cleanly using `context.Context` cancellation, `errgroup`, and leak-free channels.",
+      "skipIf": "you routinely write leak-free concurrent Go pipelines with context timeouts",
+      "learn": [
+        {
+          "title": "Goroutines, buffered/unbuffered channels & select",
+          "links": [
+            {
+              "title": "Go Concurrency Patterns",
+              "url": "https://go.dev/blog/pipelines"
+            }
+          ]
+        },
+        {
+          "title": "context.Context propagation, sync.WaitGroup & race detector",
+          "links": [
+            {
+              "title": "Go Context Package",
+              "url": "https://pkg.go.dev/context"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Concurrent Job Worker Pool",
+        "deliverable": "A bounded worker pool processing tasks with per-job timeouts, cancellation, and zero goroutine leaks.",
+        "doneWhen": [
+          "Zero data races under `-race`",
+          "Cleanly drains in-flight work on context cancel"
+        ]
+      },
+      "milestone": "Build race-free, cancellable concurrent pipelines using goroutines and context."
+    },
+    {
+      "title": "HTTP Services, Middleware & JSON APIs",
+      "days": 6,
+      "objective": "Build clean HTTP APIs directly on Go's enhanced `net/http` ServeMux with composable middleware and timeouts.",
+      "skipIf": "you already ship production net/http services with timeouts and middleware",
+      "learn": [
+        {
+          "title": "net/http ServeMux routing, request decoding & timeouts",
+          "links": [
+            {
+              "title": "Go net/http Docs",
+              "url": "https://pkg.go.dev/net/http"
+            }
+          ]
+        },
+        {
+          "title": "Middleware chains: logging, panic recovery, auth & rate limiting",
+          "links": [
+            {
+              "title": "Writing Web Applications in Go",
+              "url": "https://go.dev/doc/articles/wiki/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Idiomatic Go REST API",
+        "deliverable": "A standard-library HTTP server with structured `log/slog`, middleware, and strict server/client timeouts.",
+        "doneWhen": [
+          "Sets ReadHeaderTimeout, ReadTimeout, and IdleTimeout",
+          "Tests handlers cleanly via httptest"
+        ]
+      },
+      "milestone": "Serve reliable JSON APIs with Go's standard library and composable middleware."
+    },
+    {
+      "title": "PostgreSQL with pgx/sqlc & Transactions",
+      "days": 6,
+      "objective": "Connect Postgres with connection pooling, type-safe SQL codegen (`sqlc`), and safe transactional boundaries.",
+      "skipIf": "you already use pgx pools, sqlc, and database migrations in Go",
+      "learn": [
+        {
+          "title": "Connection pooling & queries with pgx",
+          "links": [
+            {
+              "title": "pgx Documentation",
+              "url": "https://pkg.go.dev/github.com/jackc/pgx/v5"
+            }
+          ]
+        },
+        {
+          "title": "Compile-time checked SQL queries with sqlc",
+          "links": [
+            {
+              "title": "sqlc Docs",
+              "url": "https://docs.sqlc.dev/en/latest/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Transactional Ledger / Order Store",
+        "deliverable": "A Postgres-backed Go repository using sqlc migrations, connection pooling, and atomic transactions.",
+        "doneWhen": [
+          "Rollback verified on mid-transaction failure",
+          "Zero SQL string interpolation"
+        ]
+      },
+      "milestone": "Query PostgreSQL safely with connection pooling and compile-time-verified SQL."
+    },
+    {
+      "title": "Observability, Graceful Shutdown & Containers",
+      "days": 6,
+      "objective": "Instrument metrics/traces with OpenTelemetry, handle SIGTERM cleanly, and ship tiny static Docker binaries.",
+      "skipIf": "you deploy static Go Docker images with Prometheus/OTel metrics",
+      "learn": [
+        {
+          "title": "Structured logging (`log/slog`) & OpenTelemetry tracing",
+          "links": [
+            {
+              "title": "Go slog Guide",
+              "url": "https://go.dev/blog/slog"
+            }
+          ]
+        },
+        {
+          "title": "Graceful shutdown & scratch/distroless Docker builds",
+          "links": [
+            {
+              "title": "Docker Go Guide",
+              "url": "https://docs.docker.com/guides/golang/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Production-Ready Go Microservice",
+        "deliverable": "Containerized Go API with `/healthz`, `/metrics`, graceful shutdown, and a k6/hey load-test report.",
+        "doneWhen": [
+          "Docker image under 25MB",
+          "Zero dropped in-flight requests during SIGTERM"
+        ]
+      },
+      "milestone": "Ship a tiny, observable, production-hardened Go microservice."
+    }
+  ]
+}

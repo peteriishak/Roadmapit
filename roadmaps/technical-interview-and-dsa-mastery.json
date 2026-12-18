@@ -1,0 +1,184 @@
+{
+  "title": "Technical Interview & DSA Mastery",
+  "description": "Build durable problem-solving intuition across core data structures, algorithm patterns, complexity analysis, and timed technical interviews.",
+  "level": "Intermediate",
+  "icon": "code",
+  "capstone": "Solve unseen medium-level algorithmic problems under 35-minute interview conditions while articulating clean trade-offs.",
+  "stages": [
+    {
+      "title": "Big-O, Arrays, Hashing & Two Pointers",
+      "days": 9,
+      "objective": "Recognize O(n) hash-map lookups, prefix sums, two pointers, and sliding windows immediately when reading prompts.",
+      "skipIf": "you solve array, hashmap, and sliding-window medium problems consistently",
+      "learn": [
+        {
+          "title": "Time/space complexity, hash maps & prefix sums",
+          "links": [
+            {
+              "title": "Big-O Cheat Sheet",
+              "url": "https://www.bigocheatsheet.com/"
+            }
+          ]
+        },
+        {
+          "title": "Two pointers & variable-length sliding windows",
+          "links": [
+            {
+              "title": "NeetCode Roadmap",
+              "url": "https://neetcode.io/roadmap"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "15-Problem Pattern Drill (Arrays & Windows)",
+        "deliverable": "Clean, commented solutions in your primary language with Big-O notes and edge-case tests for 15 curated problems.",
+        "doneWhen": [
+          "All solutions run in optimal time complexity",
+          "Tests cover empty, single-item, and duplicate inputs"
+        ]
+      },
+      "milestone": "Turn brute-force O(n²) array loops into clean O(n) hash and sliding-window solutions."
+    },
+    {
+      "title": "Stacks, Linked Lists & Binary Search",
+      "days": 9,
+      "objective": "Master monotonic stacks, pointer manipulation, and binary search over answer spaces—not just sorted arrays.",
+      "skipIf": "you write bug-free binary search and monotonic stack solutions quickly",
+      "learn": [
+        {
+          "title": "Monotonic stacks, queues & fast/slow linked-list pointers",
+          "links": [
+            {
+              "title": "CP-Algorithms Data Structures",
+              "url": "https://cp-algorithms.com/"
+            }
+          ]
+        },
+        {
+          "title": "Binary search invariants & searching monotonic predicates",
+          "links": [
+            {
+              "title": "Binary Search on Answer",
+              "url": "https://usaco.guide/silver/binary-search"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Binary Search & Stack Mastery Set",
+        "deliverable": "12 solved problems plus a written invariant template that prevents off-by-one infinite loops.",
+        "doneWhen": [
+          "Zero off-by-one bugs on boundary tests",
+          "Applies binary search on answer cleanly"
+        ]
+      },
+      "milestone": "Solve monotonic stack and binary-search problems cleanly without off-by-one traps."
+    },
+    {
+      "title": "Trees, Recursion & Heaps",
+      "days": 9,
+      "objective": "Break recursive tree problems into clean base cases and subproblem return values, and use heaps for top-K streams.",
+      "skipIf": "you solve DFS/BFS tree traversals and priority-queue problems smoothly",
+      "learn": [
+        {
+          "title": "DFS (pre/in/post-order), BFS level-order & BST invariants",
+          "links": [
+            {
+              "title": "VisuAlgo Trees & Heaps",
+              "url": "https://visualgo.net/en"
+            }
+          ]
+        },
+        {
+          "title": "Min/Max Heaps, Top-K patterns & Trie prefix trees",
+          "links": [
+            {
+              "title": "Python heapq / Priority Queues",
+              "url": "https://docs.python.org/3/library/heapq.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Tree & Heap Problem Pack",
+        "deliverable": "15 solved tree, trie, and priority-queue problems implemented both recursively and iteratively where useful.",
+        "doneWhen": [
+          "Clearly states recursion stack space complexity",
+          "Handles skewed and null trees safely"
+        ]
+      },
+      "milestone": "Reason effortlessly about tree recursion, BFS levels, and heap priority queues."
+    },
+    {
+      "title": "Graphs, Shortest Paths & Backtracking",
+      "days": 9,
+      "objective": "Model grids, dependencies, and networks as graphs using BFS/DFS, topological sort, Union-Find, and Dijkstra.",
+      "skipIf": "you implement topological sort, Union-Find, and Dijkstra from scratch",
+      "learn": [
+        {
+          "title": "Adjacency lists, grid BFS/DFS & cycle detection",
+          "links": [
+            {
+              "title": "USACO Guide: Graphs",
+              "url": "https://usaco.guide/silver/graph-traversal"
+            }
+          ]
+        },
+        {
+          "title": "Topological sort, Union-Find, Dijkstra & backtracking pruning",
+          "links": [
+            {
+              "title": "CP-Algorithms Graphs",
+              "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Graph & Backtracking Playbook",
+        "deliverable": "12 solved graph/backtracking problems plus reusable snippets for Kahn's topo sort, Union-Find, and Dijkstra.",
+        "doneWhen": [
+          "Avoids visited-set bugs on cyclic graphs",
+          "Clean pruning cuts exponential search trees"
+        ]
+      },
+      "milestone": "Model real dependency and grid challenges cleanly with graph algorithms."
+    },
+    {
+      "title": "Dynamic Programming & Timed Mock Interviews",
+      "days": 9,
+      "objective": "Derive DP states from recursive memoization to bottom-up tables, and practice explaining thoughts clearly under a timer.",
+      "skipIf": "you regularly pass 45-minute live mock coding interviews cleanly",
+      "learn": [
+        {
+          "title": "1D/2D DP: state definition, transitions & space optimization",
+          "links": [
+            {
+              "title": "Tech Interview Handbook",
+              "url": "https://www.techinterviewhandbook.org/"
+            }
+          ]
+        },
+        {
+          "title": "Interview communication: clarify -> examples -> code -> dry run",
+          "links": [
+            {
+              "title": "Tech Interview Coding Best Practices",
+              "url": "https://www.techinterviewhandbook.org/coding-interview-cheatsheet/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "4 Timed Mock Interviews + Review Log",
+        "deliverable": "Complete four 35-minute timed unseen sessions with written post-mortems tracking mistakes and speed.",
+        "doneWhen": [
+          "Clarifies constraints before coding",
+          "Dry-runs code on edge cases before finishing"
+        ]
+      },
+      "milestone": "Approach unseen coding interviews with calm structure, clean code, and clear communication."
+    }
+  ]
+}

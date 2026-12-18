@@ -1,0 +1,184 @@
+{
+  "title": "PyTorch & Deep Learning Foundations",
+  "description": "Build neural networks, vision models, and Transformer language models from scratch in PyTorch, then fine-tune open-weight LLMs with LoRA.",
+  "level": "Intermediate",
+  "icon": "brain",
+  "capstone": "Implement a mini GPT Transformer from scratch and fine-tune an open-weight LLM with LoRA on a domain dataset.",
+  "stages": [
+    {
+      "title": "Tensors, Autograd & Training Loops",
+      "days": 9,
+      "objective": "Understand how PyTorch tracks computation graphs, computes gradients automatically, and updates weights.",
+      "skipIf": "you can write custom PyTorch training and validation loops from memory",
+      "learn": [
+        {
+          "title": "Tensors, device placement (CPU/CUDA/MPS) & autograd",
+          "links": [
+            {
+              "title": "PyTorch Learn the Basics",
+              "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+            }
+          ]
+        },
+        {
+          "title": "Datasets, DataLoaders, loss functions & AdamW",
+          "links": [
+            {
+              "title": "PyTorch DataLoader Tutorial",
+              "url": "https://pytorch.org/tutorials/beginner/basics/data_tutorial.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Tabular & Image MLP Classifier",
+        "deliverable": "A clean PyTorch training script with train/val split, learning-rate scheduling, and checkpointing.",
+        "doneWhen": [
+          "Tracks train vs validation loss cleanly",
+          "Reproducible results with fixed random seed"
+        ]
+      },
+      "milestone": "Write clean, modular PyTorch training loops without magic boilerplate."
+    },
+    {
+      "title": "Optimization, Regularization & Debugging Models",
+      "days": 9,
+      "objective": "Diagnose overfitting, exploding gradients, and learning-rate issues systematically instead of guessing hyperparameters.",
+      "skipIf": "you routinely debug neural nets via overfit-one-batch sanity checks and gradient norms",
+      "learn": [
+        {
+          "title": "Normalization (BatchNorm/LayerNorm), Dropout & weight decay",
+          "links": [
+            {
+              "title": "Andrej Karpathy Recipe for Training Neural Nets",
+              "url": "https://karpathy.github.io/2019/04/25/recipe/"
+            }
+          ]
+        },
+        {
+          "title": "Mixed precision (bf16/fp16) & gradient clipping",
+          "links": [
+            {
+              "title": "PyTorch Automatic Mixed Precision",
+              "url": "https://pytorch.org/docs/stable/amp.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Transfer-Learned Vision Classifier",
+        "deliverable": "Fine-tuned ResNet/ViT model with data augmentation, mixed precision, and confusion matrix error analysis.",
+        "doneWhen": [
+          "Passes 1-batch overfit sanity test",
+          "Logs per-class precision/recall and failure cases"
+        ]
+      },
+      "milestone": "Train stable, well-generalizing deep models and diagnose failures methodically."
+    },
+    {
+      "title": "Attention & Transformers from Scratch",
+      "days": 10,
+      "objective": "Demystify modern LLMs by coding token embeddings, multi-head self-attention, residual blocks, and sampling yourself.",
+      "skipIf": "you have implemented causal multi-head self-attention from scratch",
+      "learn": [
+        {
+          "title": "Scaled dot-product & causal multi-head self-attention",
+          "links": [
+            {
+              "title": "The Illustrated Transformer",
+              "url": "https://jalammar.github.io/illustrated-transformer/"
+            }
+          ]
+        },
+        {
+          "title": "Positional encodings (RoPE), LayerNorm & KV caching",
+          "links": [
+            {
+              "title": "PyTorch Transformer Docs",
+              "url": "https://pytorch.org/docs/stable/nn.html#transformer-layers"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Mini Decoder-Only GPT from Scratch",
+        "deliverable": "A character/BPE Transformer trained on a text corpus with temperature and top-p text generation.",
+        "doneWhen": [
+          "Causal mask prevents future token leakage",
+          "Validation perplexity drops cleanly during training"
+        ]
+      },
+      "milestone": "Implement and train a working Transformer language model from scratch in PyTorch."
+    },
+    {
+      "title": "Fine-Tuning Open LLMs with LoRA & QLoRA",
+      "days": 9,
+      "objective": "Adapt modern open-weight models on consumer GPUs using parameter-efficient adapters and curated instruction datasets.",
+      "skipIf": "you have already fine-tuned and evaluated LoRA adapters on open models",
+      "learn": [
+        {
+          "title": "Hugging Face Transformers, tokenizers & chat templates",
+          "links": [
+            {
+              "title": "Hugging Face LLM Course",
+              "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+            }
+          ]
+        },
+        {
+          "title": "LoRA, QLoRA 4-bit quantization & dataset quality curation",
+          "links": [
+            {
+              "title": "PEFT LoRA Documentation",
+              "url": "https://huggingface.co/docs/peft/conceptual_guides/lora"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Domain-Tuned LoRA Adapter",
+        "deliverable": "A fine-tuned open-weight adapter trained on a cleaned 500-example dataset, benchmarked against the base model.",
+        "doneWhen": [
+          "Measurable accuracy gain on held-out eval split",
+          "Adapter weights merged or cleanly exported"
+        ]
+      },
+      "milestone": "Fine-tune an open-weight LLM efficiently with LoRA and prove its improvement."
+    },
+    {
+      "title": "Inference Optimization & Model Serving",
+      "days": 8,
+      "objective": "Serve trained models fast and cheaply using torch.compile, quantization, batching, and vLLM/ONNX.",
+      "skipIf": "you already serve quantized models behind benchmarked inference APIs",
+      "learn": [
+        {
+          "title": "torch.compile, ONNX export & INT8/INT4 quantization",
+          "links": [
+            {
+              "title": "PyTorch torch.compile Tutorial",
+              "url": "https://pytorch.org/tutorials/intermediate/torch_compile_tutorial.html"
+            }
+          ]
+        },
+        {
+          "title": "High-throughput LLM serving with vLLM",
+          "links": [
+            {
+              "title": "vLLM Documentation",
+              "url": "https://docs.vllm.ai/en/latest/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Benchmarked Model Inference Service",
+        "deliverable": "An HTTP inference endpoint serving your model with latency/throughput load benchmarks before and after optimization.",
+        "doneWhen": [
+          "Reports p50/p95 latency and tokens/sec",
+          "Clean reproducible Docker or Colab setup"
+        ]
+      },
+      "milestone": "Optimize and serve deep learning models with measurable latency and throughput gains."
+    }
+  ]
+}

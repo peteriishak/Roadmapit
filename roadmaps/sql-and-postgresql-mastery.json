@@ -1,0 +1,184 @@
+{
+  "title": "SQL & PostgreSQL Mastery",
+  "description": "Master relational schema design, CTEs, window functions, indexing, EXPLAIN ANALYZE query tuning, transactions, and modern PostgreSQL features.",
+  "level": "Beginner",
+  "icon": "database",
+  "capstone": "Design, populate, benchmark, and tune a real multi-table PostgreSQL database handling complex analytical and transactional workloads.",
+  "stages": [
+    {
+      "title": "Core SQL, Joins & Aggregations",
+      "days": 4,
+      "objective": "Think in sets, not rows: write accurate joins, filters, and grouped summaries without accidental row duplication.",
+      "skipIf": "you write complex multi-table joins and HAVING aggregations effortlessly",
+      "learn": [
+        {
+          "title": "SELECT execution order, INNER/LEFT joins & NULL semantics",
+          "links": [
+            {
+              "title": "PostgreSQL Tutorial",
+              "url": "https://www.postgresql.org/docs/current/tutorial.html"
+            }
+          ]
+        },
+        {
+          "title": "GROUP BY, HAVING, FILTER & conditional aggregation",
+          "links": [
+            {
+              "title": "PostgreSQL Aggregate Functions",
+              "url": "https://www.postgresql.org/docs/current/tutorial-agg.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "SaaS Revenue & Usage Query Pack",
+        "deliverable": "12 verified SQL queries computing MRR, active users, conversion funnels, and missing-data audits.",
+        "doneWhen": [
+          "Handles NULLs explicitly with COALESCE/IS NULL",
+          "Zero duplicate-join inflation bugs"
+        ]
+      },
+      "milestone": "Write accurate multi-table analytical queries with crystal-clear join semantics."
+    },
+    {
+      "title": "CTEs, Subqueries & Window Functions",
+      "days": 5,
+      "objective": "Solve ranking, running totals, deduplication, and retention cohorts cleanly in pure SQL using window functions.",
+      "skipIf": "you fluently use ROW_NUMBER, LAG/LEAD, and recursive CTEs",
+      "learn": [
+        {
+          "title": "Common Table Expressions (WITH) & readable query layering",
+          "links": [
+            {
+              "title": "PostgreSQL WITH Queries",
+              "url": "https://www.postgresql.org/docs/current/queries-with.html"
+            }
+          ]
+        },
+        {
+          "title": "Window functions: ROW_NUMBER, RANK, LAG, LEAD & frames",
+          "links": [
+            {
+              "title": "PostgreSQL Window Functions",
+              "url": "https://www.postgresql.org/docs/current/tutorial-window.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Retention & Leaderboard SQL Report",
+        "deliverable": "A single clean CTE + window-function script computing rolling 7-day retention and top-N per group.",
+        "doneWhen": [
+          "Deduplicates latest event per user cleanly",
+          "Computes moving averages without self-joins"
+        ]
+      },
+      "milestone": "Master window functions and CTEs to replace slow application-side post-processing."
+    },
+    {
+      "title": "Schema Modeling, Constraints & JSONB",
+      "days": 4,
+      "objective": "Let the database protect data integrity with primary/foreign keys, CHECK constraints, unique partials, and smart JSONB.",
+      "skipIf": "you design normalized schemas with strict constraints and targeted JSONB",
+      "learn": [
+        {
+          "title": "Normalization, foreign keys, CHECK & partial unique indexes",
+          "links": [
+            {
+              "title": "PostgreSQL Constraints",
+              "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+            }
+          ]
+        },
+        {
+          "title": "Choosing columns vs JSONB & GIN indexing",
+          "links": [
+            {
+              "title": "PostgreSQL JSON Types",
+              "url": "https://www.postgresql.org/docs/current/datatype-json.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Normalized Multi-Tenant App Schema",
+        "deliverable": "An SQL migration defining users, workspaces, items, and audit logs with constraints and safe defaults.",
+        "doneWhen": [
+          "Impossible to insert orphaned or invalid states",
+          "Uses `timestamptz` and proper data types throughout"
+        ]
+      },
+      "milestone": "Model clean relational schemas where the database enforces business invariants."
+    },
+    {
+      "title": "Indexes & EXPLAIN ANALYZE Tuning",
+      "days": 5,
+      "objective": "Stop guessing why queries are slow: read query plans, design composite B-tree indexes, and eliminate sequential scans.",
+      "skipIf": "you routinely read EXPLAIN (ANALYZE, BUFFERS) to tune slow queries",
+      "learn": [
+        {
+          "title": "B-tree, composite column order, covering & partial indexes",
+          "links": [
+            {
+              "title": "Use The Index, Luke",
+              "url": "https://use-the-index-luke.com/"
+            }
+          ]
+        },
+        {
+          "title": "Reading EXPLAIN (ANALYZE, BUFFERS) plans",
+          "links": [
+            {
+              "title": "PostgreSQL EXPLAIN Docs",
+              "url": "https://www.postgresql.org/docs/current/using-explain.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "100x Query Speedup Lab",
+        "deliverable": "Benchmark 5 slow queries on a 500k-row table before and after adding targeted indexes, documenting each plan.",
+        "doneWhen": [
+          "Documents execution time and buffer hits before/after",
+          "Removes unused redundant indexes"
+        ]
+      },
+      "milestone": "Diagnose slow SQL queries with EXPLAIN ANALYZE and design surgical indexes."
+    },
+    {
+      "title": "Transactions, Concurrency & Modern Postgres",
+      "days": 3,
+      "objective": "Prevent race conditions with isolation levels and row locks, and explore full-text search, RLS, and pgvector.",
+      "skipIf": "you understand MVCC, row locking, and Row Level Security in Postgres",
+      "learn": [
+        {
+          "title": "ACID transactions, isolation levels & SELECT FOR UPDATE",
+          "links": [
+            {
+              "title": "PostgreSQL Concurrency Control",
+              "url": "https://www.postgresql.org/docs/current/mvcc.html"
+            }
+          ]
+        },
+        {
+          "title": "Full-text search, Row Level Security & pgvector",
+          "links": [
+            {
+              "title": "PostgreSQL Full Text Search",
+              "url": "https://www.postgresql.org/docs/current/textsearch.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Race-Safe Inventory & Search Database",
+        "deliverable": "Transactional stock-reservation SQL procedure plus full-text search query verified under concurrent scripts.",
+        "doneWhen": [
+          "Zero double-booking under concurrent transactions",
+          "Fast ranked search with GIN tsvector index"
+        ]
+      },
+      "milestone": "Run race-safe transactions and unlock PostgreSQL's built-in search and security superpowers."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "title": "Agentic Coding with Claude Code & Cursor",
+  "description": "Master terminal and IDE coding agents: repo-wide refactoring, test-driven agent loops, MCP developer tools, hooks, and safe code review.",
+  "level": "Intermediate",
+  "icon": "terminal",
+  "capstone": "Configure a custom agentic engineering workflow with repo instructions, MCP tools, and automated test verification.",
+  "stages": [
+    {
+      "title": "Repository Instructions & Mental Models",
+      "days": 3,
+      "objective": "Teach coding agents your codebase conventions once using crisp instruction files so every session starts aligned.",
+      "skipIf": "your repositories already ship concise AGENTS.md / CLAUDE.md guidelines",
+      "learn": [
+        {
+          "title": "Authoring high-signal CLAUDE.md / AGENTS.md files",
+          "links": [
+            {
+              "title": "Claude Code Best Practices",
+              "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+            }
+          ]
+        },
+        {
+          "title": "Plan-first workflows vs direct edit workflows",
+          "links": [
+            {
+              "title": "Claude Code Documentation",
+              "url": "https://docs.anthropic.com/en/docs/claude-code/overview"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Repo Agent Configuration Pack",
+        "deliverable": "A concise instruction file covering architecture, exact build/test commands, style rules, and pitfalls.",
+        "doneWhen": [
+          "Under 150 lines with zero fluff",
+          "Includes exact single-command test & lint recipes"
+        ]
+      },
+      "milestone": "Onboard any coding agent into your codebase accurately in seconds."
+    },
+    {
+      "title": "Test-Driven Agent Loops & Multi-File Refactors",
+      "days": 3,
+      "objective": "Give the agent failing tests or strict types first so it iterates autonomously until every assertion is green.",
+      "skipIf": "you already drive multi-file refactors with TDD agent loops",
+      "learn": [
+        {
+          "title": "Red-green TDD prompts & compiler-guided refactors",
+          "links": [
+            {
+              "title": "Cursor Agent Workflows",
+              "url": "https://docs.cursor.com/"
+            }
+          ]
+        },
+        {
+          "title": "Scoping diffs and isolating risky changes on feature branches",
+          "links": [
+            {
+              "title": "Git Branching Workflows",
+              "url": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Zero-Regression Feature Migration",
+        "deliverable": "Migrate a non-trivial module across 5+ files driven by unit tests and strict TypeScript/pytest checks.",
+        "doneWhen": [
+          "Tests written before implementation",
+          "Every diff hunk reviewed and understood"
+        ]
+      },
+      "milestone": "Execute multi-file changes safely using compiler and test feedback loops."
+    },
+    {
+      "title": "Developer MCP Tools, Skills & Hooks",
+      "days": 4,
+      "objective": "Connect issue trackers, docs, browser DevTools, and pre-commit hooks so agents verify UI and live specs directly.",
+      "skipIf": "you use MCP servers and automated hooks in daily coding sessions",
+      "learn": [
+        {
+          "title": "Connecting documentation, database & browser MCP servers",
+          "links": [
+            {
+              "title": "Model Context Protocol Docs",
+              "url": "https://modelcontextprotocol.io/introduction"
+            }
+          ]
+        },
+        {
+          "title": "Custom slash commands, skills & deterministic hooks",
+          "links": [
+            {
+              "title": "Claude Code Hooks Guide",
+              "url": "https://docs.anthropic.com/en/docs/claude-code/hooks"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Custom Skill & Auto-Format Hook",
+        "deliverable": "A reusable repo skill plus a post-edit lint/format check ensuring consistent style automatically.",
+        "doneWhen": [
+          "Triggers cleanly without slowing normal work",
+          "Scoped with least-privilege permissions"
+        ]
+      },
+      "milestone": "Extend your coding agent with custom project skills and automated safety hooks."
+    },
+    {
+      "title": "Parallel Worktrees & Subagent Reviews",
+      "days": 2,
+      "objective": "Run independent investigations or feature branches in parallel Git worktrees without tangling uncommitted edits.",
+      "skipIf": "you use Git worktrees to parallelize agent work cleanly",
+      "learn": [
+        {
+          "title": "Git worktrees for isolated parallel agent sessions",
+          "links": [
+            {
+              "title": "Git Worktree Docs",
+              "url": "https://git-scm.com/docs/git-worktree"
+            }
+          ]
+        },
+        {
+          "title": "Using a fresh agent session purely for adversarial code review",
+          "links": [
+            {
+              "title": "Code Review Checklist",
+              "url": "https://google.github.io/eng-practices/review/reviewer/looking-for.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Parallel Feature + Adversarial Review Drill",
+        "deliverable": "Implement a feature in one worktree and run an independent review pass catching edge cases before merge.",
+        "doneWhen": [
+          "Clean merge with zero conflict debris",
+          "Review pass catches at least 2 real improvements"
+        ]
+      },
+      "milestone": "Multiply engineering throughput safely with isolated worktrees and independent reviews."
+    },
+    {
+      "title": "Security Hygiene & Production Discipline",
+      "days": 2,
+      "objective": "Maintain human ownership of architecture, secrets, dependencies, and production reliability.",
+      "skipIf": "you audit every AI-added dependency, permission, and migration before merge",
+      "learn": [
+        {
+          "title": "Auditing AI-suggested packages, SQL & auth logic",
+          "links": [
+            {
+              "title": "OWASP Secure Coding Practices",
+              "url": "https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/"
+            }
+          ]
+        },
+        {
+          "title": "Keeping clean commits, PR notes & rollback plans",
+          "links": [
+            {
+              "title": "Conventional Commits",
+              "url": "https://www.conventionalcommits.org/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Team AI Engineering Playbook",
+        "deliverable": "A 1-page team standard covering agent rules, review gates, secret safety, and verification checklists.",
+        "doneWhen": [
+          "Actionable checklist usable on every PR",
+          "Tested end-to-end on a real pull request"
+        ]
+      },
+      "milestone": "Lead high-velocity, high-trust AI-assisted engineering without sacrificing code quality."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "title": "Python for Data Science & Analytics",
+  "description": "Clean, analyze, visualize, and extract real business insights from messy datasets using Python, Pandas, Polars, Plotly, and statistics.",
+  "level": "Beginner",
+  "icon": "chart",
+  "capstone": "Publish an interactive exploratory analysis report and dashboard answering real product and revenue questions.",
+  "stages": [
+    {
+      "title": "NumPy, Jupyter & Vectorized Thinking",
+      "days": 6,
+      "objective": "Replace slow Python loops with vectorized NumPy operations and clean reproducible notebook workflows.",
+      "skipIf": "you are fluent with NumPy arrays, broadcasting, and Jupyter workflows",
+      "learn": [
+        {
+          "title": "NumPy arrays, slicing, masking & broadcasting",
+          "links": [
+            {
+              "title": "NumPy Quickstart",
+              "url": "https://numpy.org/doc/stable/user/quickstart.html"
+            }
+          ]
+        },
+        {
+          "title": "Reproducible notebooks with JupyterLab or Marimo",
+          "links": [
+            {
+              "title": "JupyterLab Docs",
+              "url": "https://jupyterlab.readthedocs.io/en/stable/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Vectorized Financial & Sales Metrics Lab",
+        "deliverable": "A clean notebook computing rolling growth, cohort metrics, and anomaly flags purely with NumPy.",
+        "doneWhen": [
+          "Zero slow Python for-loops over rows",
+          "Verified against manual calculations"
+        ]
+      },
+      "milestone": "Think in vectorized arrays and structured tabular operations."
+    },
+    {
+      "title": "Data Cleaning & Wrangling with Pandas",
+      "days": 7,
+      "objective": "Spend 80% of real analytics work wisely: fix missing values, messy dates, duplicates, joins, and reshaped tables.",
+      "skipIf": "you confidently wrangle messy multi-table CSV/JSON datasets in Pandas",
+      "learn": [
+        {
+          "title": "DataFrames, filtering, groupby aggregations & merges",
+          "links": [
+            {
+              "title": "Pandas 10 Minutes Guide",
+              "url": "https://pandas.pydata.org/docs/user_guide/10min.html"
+            }
+          ]
+        },
+        {
+          "title": "Handling nulls, time-series resampling & tidy data",
+          "links": [
+            {
+              "title": "Pandas Missing Data",
+              "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "E-Commerce Cohort & Retention Pipeline",
+        "deliverable": "A reproducible script cleaning raw orders, users, and refunds into an analysis-ready cohort table.",
+        "doneWhen": [
+          "Documents every data-quality fix explicitly",
+          "Zero silent join row explosions"
+        ]
+      },
+      "milestone": "Transform raw, messy multi-table exports into clean, trustworthy analytical tables."
+    },
+    {
+      "title": "Exploratory Data Analysis & Visual Storytelling",
+      "days": 6,
+      "objective": "Choose the right chart for every question and turn noisy tables into crisp, executive-ready visual insights.",
+      "skipIf": "you design clear, annotated Plotly/Seaborn charts without chartjunk",
+      "learn": [
+        {
+          "title": "Distributions, outliers, correlations & segment comparisons",
+          "links": [
+            {
+              "title": "Seaborn Tutorial",
+              "url": "https://seaborn.pydata.org/tutorial.html"
+            }
+          ]
+        },
+        {
+          "title": "Interactive charts with Plotly Express",
+          "links": [
+            {
+              "title": "Plotly Python Docs",
+              "url": "https://plotly.com/python/plotly-express/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Visual Insights Storyboard",
+        "deliverable": "A 6-chart annotated analysis notebook uncovering top revenue drivers, churn patterns, and seasonal trends.",
+        "doneWhen": [
+          "Every chart has a takeaway headline and labeled units",
+          "Interactive hover tooltips work cleanly"
+        ]
+      },
+      "milestone": "Communicate clear data findings visually with zero misleading axes or clutter."
+    },
+    {
+      "title": "Practical Statistics & A/B Testing",
+      "days": 6,
+      "objective": "Separate real signal from random noise using confidence intervals, hypothesis tests, and sample-size calculations.",
+      "skipIf": "you routinely calculate power, confidence intervals, and A/B significance",
+      "learn": [
+        {
+          "title": "Distributions, confidence intervals & p-values without myths",
+          "links": [
+            {
+              "title": "SciPy Stats Docs",
+              "url": "https://docs.scipy.org/doc/scipy/reference/stats.html"
+            }
+          ]
+        },
+        {
+          "title": "A/B test design, sample size & avoiding peeking bias",
+          "links": [
+            {
+              "title": "Seeing Theory",
+              "url": "https://seeing-theory.brown.edu/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "A/B Experiment Analyzer",
+        "deliverable": "A reusable Python report evaluating conversion lift, p-value, confidence interval, and ship/hold decision.",
+        "doneWhen": [
+          "Checks sample ratio mismatch first",
+          "Reports practical effect size alongside significance"
+        ]
+      },
+      "milestone": "Make statistically sound product decisions from real experiment data."
+    },
+    {
+      "title": "Polars Speed & Interactive Dashboards",
+      "days": 5,
+      "objective": "Scale to millions of rows with Polars/DuckDB and share insights via a clean interactive web dashboard.",
+      "skipIf": "you already ship interactive Streamlit/Dash apps backed by Polars or DuckDB",
+      "learn": [
+        {
+          "title": "High-speed lazy queries with Polars & DuckDB",
+          "links": [
+            {
+              "title": "Polars User Guide",
+              "url": "https://docs.pola.rs/"
+            },
+            {
+              "title": "DuckDB Python Docs",
+              "url": "https://duckdb.org/docs/api/python/overview.html"
+            }
+          ]
+        },
+        {
+          "title": "Publishing interactive apps with Streamlit",
+          "links": [
+            {
+              "title": "Streamlit Docs",
+              "url": "https://docs.streamlit.io/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Interactive Analytics Dashboard",
+        "deliverable": "A deployed Streamlit dashboard with date/segment filters, KPI cards, and downloadable CSV summaries.",
+        "doneWhen": [
+          "Loads smoothly on 500k+ rows",
+          "Clean mobile and desktop readability"
+        ]
+      },
+      "milestone": "Publish a fast, interactive analytics app that non-technical teammates can explore."
+    }
+  ]
+}

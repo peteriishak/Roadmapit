@@ -1,0 +1,184 @@
+{
+  "title": "Cybersecurity & Ethical Hacking",
+  "description": "Learn practical offensive and defensive security: networking, Linux hardening, OWASP Top 10 web exploits, Burp Suite labs, and remediation.",
+  "level": "Beginner",
+  "icon": "shield",
+  "capstone": "Complete a full authorized web-app security assessment report identifying vulnerabilities, proofs of concept, and verified code fixes.",
+  "stages": [
+    {
+      "title": "Networking, HTTP & Linux Security Basics",
+      "days": 9,
+      "objective": "You cannot secure or test systems you do not understand: master TCP/IP, DNS, TLS, HTTP headers, and Linux permissions.",
+      "skipIf": "you comfortably inspect packets, TLS handshakes, and Linux process permissions",
+      "learn": [
+        {
+          "title": "TCP/IP, ports, DNS, HTTP requests & TLS handshakes",
+          "links": [
+            {
+              "title": "MDN HTTP Overview",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+            }
+          ]
+        },
+        {
+          "title": "Linux users, permissions, SSH hardening & firewalls",
+          "links": [
+            {
+              "title": "Linux Journey",
+              "url": "https://linuxjourney.com/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Local Network & HTTP Recon Lab",
+        "deliverable": "Inspect live local HTTP traffic, TLS certs, and open ports on your own test VM using curl, ss, and Wireshark.",
+        "doneWhen": [
+          "Documents every open local port and process",
+          "Hardens a test Linux VM with key-only SSH and UFW"
+        ]
+      },
+      "milestone": "Inspect network traffic and lock down baseline Linux and HTTP configurations."
+    },
+    {
+      "title": "Web Proxy Tooling & Reconnaissance",
+      "days": 9,
+      "objective": "Intercept, modify, and replay HTTP traffic cleanly using Burp Suite in authorized practice labs.",
+      "skipIf": "you fluently use Burp Proxy, Repeater, and browser DevTools for web testing",
+      "learn": [
+        {
+          "title": "Setting up Burp Suite Community & intercepting requests",
+          "links": [
+            {
+              "title": "PortSwigger Web Security Academy",
+              "url": "https://portswigger.net/web-security"
+            }
+          ]
+        },
+        {
+          "title": "Mapping attack surfaces: endpoints, cookies, JWTs & APIs",
+          "links": [
+            {
+              "title": "OWASP Web Security Testing Guide",
+              "url": "https://owasp.org/www-project-web-security-testing-guide/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Authorized Lab Attack-Surface Map",
+        "deliverable": "A structured inventory of endpoints, auth cookies, parameters, and roles from a local OWASP Juice Shop instance.",
+        "doneWhen": [
+          "Maps all public vs authenticated endpoints",
+          "Identifies client-side vs server-side checks"
+        ]
+      },
+      "milestone": "Systematically map an application's attack surface using ethical proxy tooling."
+    },
+    {
+      "title": "OWASP Top 10: Injection, XSS & SSRF",
+      "days": 10,
+      "objective": "Understand root causes behind SQL injection, Cross-Site Scripting, and SSRF by exploiting and patching controlled labs.",
+      "skipIf": "you can both identify and cleanly remediate SQLi, XSS, and SSRF flaws",
+      "learn": [
+        {
+          "title": "SQL Injection & parameterized query defenses",
+          "links": [
+            {
+              "title": "PortSwigger SQL Injection",
+              "url": "https://portswigger.net/web-security/sql-injection"
+            }
+          ]
+        },
+        {
+          "title": "Reflected/Stored XSS, CSP headers & SSRF prevention",
+          "links": [
+            {
+              "title": "OWASP Top 10",
+              "url": "https://owasp.org/www-project-top-ten/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Exploit-and-Patch Lab Portfolio",
+        "deliverable": "Solve 8 PortSwigger Academy SQLi/XSS/SSRF labs and write the exact defensive code fix for each class.",
+        "doneWhen": [
+          "Explains both root cause and remediation per bug",
+          "Demonstrates parameterized queries and strict CSP"
+        ]
+      },
+      "milestone": "Identify, demonstrate, and fix classic injection and client-side web vulnerabilities."
+    },
+    {
+      "title": "Broken Access Control, Auth & API Security",
+      "days": 9,
+      "objective": "Master the #1 real-world bug class: IDOR, privilege escalation, session hijacking, CSRF, and broken API authorization.",
+      "skipIf": "you regularly audit IDOR, CSRF, JWT flaws, and OAuth redirect bugs",
+      "learn": [
+        {
+          "title": "IDOR, vertical/horizontal privilege escalation & CSRF",
+          "links": [
+            {
+              "title": "PortSwigger Access Control",
+              "url": "https://portswigger.net/web-security/access-control"
+            }
+          ]
+        },
+        {
+          "title": "Session security, cookies (HttpOnly/SameSite) & JWT pitfalls",
+          "links": [
+            {
+              "title": "OWASP Cheat Sheet Series",
+              "url": "https://cheatsheetseries.owasp.org/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Access-Control & Auth Audit Lab",
+        "deliverable": "Complete 6 access-control/auth labs and design a reusable authorization checklist for web APIs.",
+        "doneWhen": [
+          "Covers object-level and function-level auth checks",
+          "Verifies secure cookie and JWT settings"
+        ]
+      },
+      "milestone": "Catch and prevent high-severity authorization and authentication flaws."
+    },
+    {
+      "title": "Defensive Hardening, Secrets & Reporting",
+      "days": 8,
+      "objective": "Think like a trusted security engineer: integrate dependency/secret scanning in CI and write crisp remediation reports.",
+      "skipIf": "you run automated security scanners in CI and write actionable security reports",
+      "learn": [
+        {
+          "title": "Automated secret scanning, SCA & SAST in CI",
+          "links": [
+            {
+              "title": "GitHub Code Security Docs",
+              "url": "https://docs.github.com/en/code-security"
+            }
+          ]
+        },
+        {
+          "title": "Writing clear, reproducible vulnerability reports & threat models",
+          "links": [
+            {
+              "title": "OWASP Threat Modeling",
+              "url": "https://owasp.org/www-community/Threat_Modeling"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Complete Web Security Assessment Report",
+        "deliverable": "A professional pentest & hardening report on an authorized local app with severity ratings and verified patches.",
+        "doneWhen": [
+          "Every finding includes impact, repro steps, and verified fix",
+          "Adds CI dependency & secret scanning"
+        ]
+      },
+      "milestone": "Deliver an actionable, ethical security audit paired with verified defensive fixes."
+    }
+  ]
+}

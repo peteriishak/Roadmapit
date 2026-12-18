@@ -1,0 +1,22 @@
+name: Suggest a roadmap
+description: A topic that deserves its own roadmap
+labels: [new roadmap]
+body:
+  - type: input
+    id: goal
+    attributes:
+      label: What can someone do at the end?
+      placeholder: Bake a sourdough loaf that rises every time
+    validations:
+      required: true
+  - type: textarea
+    id: stages
+    attributes:
+      label: What would the main stages be?
+      description: A rough list is fine.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to write it?
+      options:
+        - label: Yes, I can write or review it

@@ -1,0 +1,211 @@
+{
+  "title": "Vibe Coding & AI-First Development",
+  "description": "Turn ideas into real deployed software using AI coding editors, crisp specifications, context hygiene, and disciplined verification.",
+  "level": "Beginner",
+  "icon": "workflow",
+  "capstone": "Design, build, test, and deploy a full-stack web application end-to-end using an AI-first workflow.",
+  "stages": [
+    {
+      "title": "Spec-First Prompting & Architecture Scoping",
+      "days": 3,
+      "objective": "Great AI-assisted coding starts with a crisp one-page specification rather than vague one-line prompts.",
+      "skipIf": "you already write structured PRDs and acceptance criteria before prompting code",
+      "learn": [
+        {
+          "title": "Breaking an idea into user flows, data model & MVP scope",
+          "links": [
+            {
+              "title": "Shape Up: Setting Boundaries",
+              "url": "https://basecamp.com/shapeup/1.1-chapter-02"
+            }
+          ]
+        },
+        {
+          "title": "Choosing boring, AI-friendly stacks (Next.js, Tailwind, Postgres)",
+          "links": [
+            {
+              "title": "Next.js App Router Intro",
+              "url": "https://nextjs.org/docs/app"
+            }
+          ]
+        },
+        {
+          "title": "Writing project rules files (AGENTS.md / cursor rules)",
+          "links": [
+            {
+              "title": "Claude Code Best Practices",
+              "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "One-Page App Spec & Repo Blueprint",
+        "deliverable": "A concise SPEC.md, data schema, and project rules file ready for an AI coding agent.",
+        "doneWhen": [
+          "Lists exact MVP screens and non-goals",
+          "Defines folder layout and verification commands"
+        ]
+      },
+      "milestone": "Write an unambiguous app spec that keeps AI code generation focused and coherent."
+    },
+    {
+      "title": "Context Engineering in AI Editors",
+      "days": 3,
+      "objective": "Control what files, types, docs, and diffs the model sees so edits stay small, accurate, and maintainable.",
+      "skipIf": "you manage context windows, checkpoints, and small scoped diffs effortlessly",
+      "learn": [
+        {
+          "title": "Pinning exact files, schemas & error logs instead of full repos",
+          "links": [
+            {
+              "title": "Cursor Docs",
+              "url": "https://docs.cursor.com/"
+            }
+          ]
+        },
+        {
+          "title": "Working in tight vertical slices with Git checkpoints",
+          "links": [
+            {
+              "title": "Git Basics",
+              "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+            }
+          ]
+        },
+        {
+          "title": "Preventing context rot: starting fresh threads per feature",
+          "links": [
+            {
+              "title": "Effective Context Engineering",
+              "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Working UI Prototype via Vertical Slices",
+        "deliverable": "A responsive frontend with real routing and clean component hierarchy committed in small atomic Git commits.",
+        "doneWhen": [
+          "Zero dead files or unused dependencies",
+          "Every feature committed in a clean diff"
+        ]
+      },
+      "milestone": "Build features iteratively in small, reviewable vertical slices without breaking working code."
+    },
+    {
+      "title": "Backend, Auth & Database Integration",
+      "days": 4,
+      "objective": "Wire real persistence, authentication, and input validation without introducing accidental security holes.",
+      "skipIf": "you regularly review AI-generated SQL, RLS policies, and API validation",
+      "learn": [
+        {
+          "title": "Database migrations, environment variables & secrets hygiene",
+          "links": [
+            {
+              "title": "Supabase Quickstart",
+              "url": "https://supabase.com/docs/guides/getting-started"
+            }
+          ]
+        },
+        {
+          "title": "Auditing AI-generated auth, authorization & RLS rules",
+          "links": [
+            {
+              "title": "Supabase Row Level Security",
+              "url": "https://supabase.com/docs/guides/database/postgres/row-level-security"
+            }
+          ]
+        },
+        {
+          "title": "Server-side validation with Zod before every DB write",
+          "links": [
+            {
+              "title": "Zod Validation",
+              "url": "https://zod.dev/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Authenticated Full-Stack CRUD Backend",
+        "deliverable": "Sign-in flow, protected database tables with RLS, and validated server actions.",
+        "doneWhen": [
+          "Zero secrets committed to Git",
+          "Unauthenticated requests rejected cleanly"
+        ]
+      },
+      "milestone": "Add secure authentication and persistent storage to your AI-built application."
+    },
+    {
+      "title": "Debugging, Verification & Automated Tests",
+      "days": 2,
+      "objective": "Close the feedback loop: let TypeScript, linters, Playwright, and unit tests verify every AI change automatically.",
+      "skipIf": "you already run typecheck, lint, and end-to-end checks after every change",
+      "learn": [
+        {
+          "title": "Reading stack traces and reproducing bugs before prompting fixes",
+          "links": [
+            {
+              "title": "Playwright Docs",
+              "url": "https://playwright.dev/docs/intro"
+            }
+          ]
+        },
+        {
+          "title": "Using tsc, ESLint, and Playwright as automated guardrails",
+          "links": [
+            {
+              "title": "TypeScript Handbook",
+              "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Automated Smoke & Regression Suite",
+        "deliverable": "Typecheck + lint + end-to-end smoke test covering signup, core create/read flow, and mobile viewport.",
+        "doneWhen": [
+          "All checks pass with exit code 0",
+          "Catches broken flows before deploy"
+        ]
+      },
+      "milestone": "Verify every AI-generated change automatically with type-checks and smoke tests."
+    },
+    {
+      "title": "Design Polish & Live Deployment",
+      "days": 2,
+      "objective": "Move from generic default styling to intentional typography, mobile ergonomics, custom domain, and live analytics.",
+      "skipIf": "you have already shipped and monitored custom-domain web apps",
+      "learn": [
+        {
+          "title": "Mobile responsive checks, loading states & empty states",
+          "links": [
+            {
+              "title": "web.dev Responsive Design",
+              "url": "https://web.dev/learn/design"
+            }
+          ]
+        },
+        {
+          "title": "Deploying production builds with environment configs",
+          "links": [
+            {
+              "title": "Vercel Deployments Docs",
+              "url": "https://vercel.com/docs/deployments/overview"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Live Deployed MVP Web App",
+        "deliverable": "A polished, mobile-tested production web app deployed live with clean README and error monitoring.",
+        "doneWhen": [
+          "Clean mobile & desktop layouts with zero overflow",
+          "Live production URL passing end-to-end flow"
+        ]
+      },
+      "milestone": "Launch a clean, tested, production web application built with an AI-first workflow."
+    }
+  ]
+}

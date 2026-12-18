@@ -1,0 +1,283 @@
+{
+  "title": "Mathematics Fundamentals Roadmap",
+  "description": "A 90-day comprehensive learning roadmap designed for beginners to build a strong foundation in core mathematical concepts, from arithmetic to an introduction to pre-calculus.",
+  "level": "Beginner",
+  "icon": "sigma",
+  "stages": [
+    {
+      "title": "Phase 1: Arithmetic Fundamentals",
+      "days": 9,
+      "objective": "Master basic number operations, properties, and order of operations.",
+      "learn": [
+        {
+          "title": "Integers, rational numbers, real numbers"
+        },
+        {
+          "title": "Basic operations: Addition, Subtraction, Multiplication, Division"
+        },
+        {
+          "title": "Order of Operations (PEMDAS/BODMAS)"
+        },
+        {
+          "title": "Exponents and Square Roots"
+        },
+        {
+          "title": "Absolute Value"
+        }
+      ],
+      "practice": [
+        "Practice mental math exercises",
+        "Solve problems involving mixed arithmetic operations",
+        "Complete worksheets on order of operations"
+      ],
+      "milestone": "Accurately solve problems involving various arithmetic operations and order of operations."
+    },
+    {
+      "title": "Phase 2: Introduction to Algebra I",
+      "days": 9,
+      "objective": "Understand variables, algebraic expressions, and solve simple linear equations.",
+      "learn": [
+        {
+          "title": "Variables, constants, terms, and coefficients"
+        },
+        {
+          "title": "Algebraic expressions: writing and simplifying"
+        },
+        {
+          "title": "Solving one-step linear equations"
+        },
+        {
+          "title": "Solving two-step linear equations"
+        },
+        {
+          "title": "Introduction to inequalities (one-step)"
+        }
+      ],
+      "practice": [
+        "Translate word problems into algebraic expressions and equations",
+        "Practice simplifying various algebraic expressions",
+        "Solve a variety of one-step and two-step linear equations",
+        "Graph simple inequalities on a number line"
+      ],
+      "milestone": "Solve single-variable linear equations and interpret simple inequalities."
+    },
+    {
+      "title": "Phase 3: Geometry Fundamentals",
+      "days": 9,
+      "objective": "Grasp basic geometric shapes, their properties, and fundamental measurements.",
+      "learn": [
+        {
+          "title": "Points, lines, planes, and angles (types, properties)"
+        },
+        {
+          "title": "Types of triangles and quadrilaterals (properties, classification)"
+        },
+        {
+          "title": "Perimeter and Area of basic shapes (rectangles, triangles, circles)"
+        },
+        {
+          "title": "Volume of basic solids (cubes, rectangular prisms)"
+        },
+        {
+          "title": "Introduction to the Pythagorean Theorem"
+        }
+      ],
+      "practice": [
+        "Identify and classify geometric shapes based on their properties",
+        "Calculate perimeter and area for various 2D shapes",
+        "Compute volume for simple 3D solids",
+        "Solve problems using the Pythagorean theorem"
+      ],
+      "milestone": "Calculate measurements for basic geometric shapes and apply the Pythagorean theorem to right triangles."
+    },
+    {
+      "title": "Phase 4: Review & Catch-up",
+      "days": 9,
+      "review": true,
+      "objective": "Consolidate understanding of arithmetic, basic algebra, and geometry through comprehensive review and practice.",
+      "learn": [
+        {
+          "title": "Review of all concepts from Phases 1-3"
+        },
+        {
+          "title": "Re-visiting challenging arithmetic problems"
+        },
+        {
+          "title": "Practicing complex algebraic expressions and equations"
+        },
+        {
+          "title": "Re-evaluating geometric formulas and problem-solving strategies"
+        }
+      ],
+      "practice": [
+        "Work through comprehensive problem sets covering all previous topics",
+        "Identify and re-study areas of weakness using targeted practice",
+        "Take a cumulative quiz or assessment on foundational concepts"
+      ],
+      "milestone": "Identify and reinforce understanding of core foundational mathematical topics, ensuring readiness for subsequent phases."
+    },
+    {
+      "title": "Phase 5: Functions and Graphing",
+      "days": 9,
+      "objective": "Understand the concept of functions and represent them effectively using the Cartesian coordinate system.",
+      "learn": [
+        {
+          "title": "Cartesian coordinate system: plotting points, quadrants"
+        },
+        {
+          "title": "Introduction to functions: definition, domain, range"
+        },
+        {
+          "title": "Linear functions: slope, y-intercept"
+        },
+        {
+          "title": "Graphing linear equations using various methods (slope-intercept, point-slope)"
+        },
+        {
+          "title": "Function notation"
+        }
+      ],
+      "practice": [
+        "Plot points and graph various linear equations",
+        "Determine the slope and y-intercept from given equations and graphs",
+        "Evaluate functions using function notation",
+        "Analyze real-world scenarios that can be modeled by linear functions"
+      ],
+      "milestone": "Graph linear functions accurately and interpret their key features like slope and intercepts."
+    },
+    {
+      "title": "Phase 6: Basic Probability & Statistics",
+      "days": 9,
+      "objective": "Learn fundamental concepts of probability and descriptive statistics to analyze and interpret data.",
+      "learn": [
+        {
+          "title": "Basic probability: outcomes, events, sample space"
+        },
+        {
+          "title": "Calculating probabilities for simple and compound events"
+        },
+        {
+          "title": "Descriptive statistics: Mean, Median, Mode, Range"
+        },
+        {
+          "title": "Data representation: Bar graphs, Pie charts, Line plots"
+        }
+      ],
+      "practice": [
+        "Calculate probabilities for various simple experiments (e.g., coin toss, dice roll)",
+        "Find measures of central tendency and dispersion for small data sets",
+        "Create and interpret simple data visualizations (e.g., bar charts from given data)",
+        "Solve basic word problems involving probability and statistics"
+      ],
+      "milestone": "Calculate basic probabilities and effectively summarize and represent small data sets using common statistical measures and charts."
+    },
+    {
+      "title": "Phase 7: Intermediate Algebra",
+      "days": 9,
+      "objective": "Develop skills in solving systems of equations and working with polynomial expressions.",
+      "learn": [
+        {
+          "title": "Systems of linear equations: solving by graphing, substitution, and elimination"
+        },
+        {
+          "title": "Introduction to polynomials: adding, subtracting, multiplying"
+        },
+        {
+          "title": "Factoring simple polynomials: GCF, difference of squares, trinomials (a=1)"
+        },
+        {
+          "title": "Solving quadratic equations by factoring"
+        }
+      ],
+      "practice": [
+        "Solve various systems of linear equations using all three methods",
+        "Practice adding, subtracting, and multiplying simple polynomials",
+        "Factor quadratic expressions where the leading coefficient is one",
+        "Solve basic quadratic equations by applying factoring techniques"
+      ],
+      "milestone": "Solve systems of linear equations and basic quadratic equations by factoring."
+    },
+    {
+      "title": "Phase 8: Review & Catch-up",
+      "days": 9,
+      "review": true,
+      "objective": "Solidify understanding of functions, graphing, probability, statistics, and intermediate algebra concepts.",
+      "learn": [
+        {
+          "title": "Comprehensive review of Phases 5-7 concepts"
+        },
+        {
+          "title": "Revisiting graphing techniques for linear functions"
+        },
+        {
+          "title": "Practicing probability calculations and statistical analysis"
+        },
+        {
+          "title": "Reinforcing systems of equations and polynomial factoring methods"
+        }
+      ],
+      "practice": [
+        "Work through mixed problem sets integrating concepts from recent phases",
+        "Create flashcards for formulas and key definitions",
+        "Attempt timed practice tests to simulate assessment conditions",
+        "Review common mistakes and seek alternative problem-solving approaches"
+      ],
+      "milestone": "Confidently tackle problems from all topics covered so far, demonstrating robust problem-solving skills."
+    },
+    {
+      "title": "Phase 9: Introduction to Trigonometry",
+      "days": 9,
+      "objective": "Understand basic trigonometric ratios and their application in right-angled triangles.",
+      "learn": [
+        {
+          "title": "Right-angled triangles: sides and angles"
+        },
+        {
+          "title": "Trigonometric ratios: Sine, Cosine, Tangent (SOH CAH TOA)"
+        },
+        {
+          "title": "Using trigonometric ratios to find missing sides"
+        },
+        {
+          "title": "Using inverse trigonometric functions to find missing angles"
+        },
+        {
+          "title": "Introduction to angles in standard position and the unit circle (basic concept)"
+        }
+      ],
+      "practice": [
+        "Calculate sine, cosine, and tangent for angles in right triangles",
+        "Solve for unknown side lengths in right triangles using trigonometry",
+        "Solve for unknown angles in right triangles using inverse trigonometry",
+        "Apply trigonometry to simple real-world height and distance problems"
+      ],
+      "milestone": "Use trigonometric ratios and inverse functions to solve for unknown sides and angles in right-angled triangles."
+    },
+    {
+      "title": "Phase 10: Foundational Pre-Calculus Concepts",
+      "days": 9,
+      "objective": "Gain a conceptual introduction to advanced function types and the intuitive idea of limits.",
+      "learn": [
+        {
+          "title": "Introduction to exponential functions (basic properties and graphing)"
+        },
+        {
+          "title": "Introduction to logarithmic functions (inverse of exponential, basic definition)"
+        },
+        {
+          "title": "Sequences and series: Arithmetic and Geometric sequences (definition, finding terms)"
+        },
+        {
+          "title": "Intuitive understanding of limits (graphical approach, approaching a value)"
+        }
+      ],
+      "practice": [
+        "Sketch graphs of basic exponential and logarithmic functions",
+        "Identify and determine terms in simple arithmetic and geometric sequences",
+        "Explore the concept of limits by examining function behavior near a point graphically",
+        "Discuss real-world examples of exponential growth/decay"
+      ],
+      "milestone": "Demonstrate a conceptual understanding of exponential/logarithmic functions, basic sequences, and the intuitive idea of a limit."
+    }
+  ]
+}

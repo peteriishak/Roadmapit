@@ -1,0 +1,188 @@
+{
+  "title": "AWS Cloud Architecture & Serverless",
+  "description": "Design secure, scalable, cost-aware AWS architectures covering IAM, VPC networking, S3, CloudFront, Lambda, DynamoDB/RDS, and Infrastructure as Code.",
+  "level": "Intermediate",
+  "icon": "cloud",
+  "capstone": "Provision a full serverless + CDN web architecture on AWS using Infrastructure as Code with alarms and cost budgets.",
+  "stages": [
+    {
+      "title": "IAM, Account Security & Cost Guardrails",
+      "days": 8,
+      "objective": "Lock down root access, enforce least-privilege IAM roles, and set billing alarms before launching a single resource.",
+      "skipIf": "you always use IAM Identity Center/roles and automated AWS Budgets",
+      "learn": [
+        {
+          "title": "IAM users vs roles, policies & least-privilege design",
+          "links": [
+            {
+              "title": "AWS IAM Best Practices",
+              "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+            }
+          ]
+        },
+        {
+          "title": "Billing alarms, AWS Budgets & Free Tier safety",
+          "links": [
+            {
+              "title": "AWS Budgets Docs",
+              "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Hardened AWS Sandbox Setup",
+        "deliverable": "Secured AWS account with MFA, budget alert threshold, least-privilege deploy role, and CLI profile.",
+        "doneWhen": [
+          "Zero long-lived root access keys",
+          "Email budget alert configured cleanly"
+        ]
+      },
+      "milestone": "Operate AWS safely with least-privilege IAM roles and proactive spend alerts."
+    },
+    {
+      "title": "VPC Networking, S3 & CloudFront Edge Delivery",
+      "days": 9,
+      "objective": "Understand public/private subnets, security groups, private S3 buckets, and global edge caching via CloudFront.",
+      "skipIf": "you configure VPC subnets and CloudFront OAC distributions confidently",
+      "learn": [
+        {
+          "title": "VPCs, CIDR blocks, public vs private subnets & Security Groups",
+          "links": [
+            {
+              "title": "AWS VPC User Guide",
+              "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+            }
+          ]
+        },
+        {
+          "title": "S3 storage classes, bucket policies & CloudFront OAC",
+          "links": [
+            {
+              "title": "Amazon CloudFront Docs",
+              "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Global HTTPS Static App on S3 + CloudFront",
+        "deliverable": "A private S3 bucket served exclusively through CloudFront OAC with cache headers and custom error routing.",
+        "doneWhen": [
+          "Direct public S3 bucket access blocked",
+          "Assets cached at edge with HTTPS"
+        ]
+      },
+      "milestone": "Serve global web applications securely over CloudFront with locked-down storage."
+    },
+    {
+      "title": "Serverless Compute: Lambda, API Gateway & SQS",
+      "days": 10,
+      "objective": "Build pay-per-request event-driven backends with Lambda, HTTP API Gateway, and SQS queues for resilient buffering.",
+      "skipIf": "you build event-driven Lambda + API Gateway + SQS workflows cleanly",
+      "learn": [
+        {
+          "title": "Lambda execution model, cold starts & IAM execution roles",
+          "links": [
+            {
+              "title": "AWS Lambda Developer Guide",
+              "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"
+            }
+          ]
+        },
+        {
+          "title": "HTTP API Gateway, SQS queues & Dead-Letter Queues",
+          "links": [
+            {
+              "title": "Amazon SQS Docs",
+              "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Async Webhook Processor",
+        "deliverable": "API Gateway ingesting webhooks into SQS, processed by an idempotent Lambda consumer with a DLQ.",
+        "doneWhen": [
+          "Failed messages route cleanly to DLQ after retries",
+          "Function uses least-privilege IAM policy"
+        ]
+      },
+      "milestone": "Architect decoupled, event-driven serverless backends that handle traffic spikes cleanly."
+    },
+    {
+      "title": "Cloud Databases: RDS PostgreSQL & DynamoDB",
+      "days": 9,
+      "objective": "Choose the right AWS database for your access patterns and handle connection pooling, backups, and single-table keys.",
+      "skipIf": "you know when to pick RDS vs DynamoDB and design keys/pooling cleanly",
+      "learn": [
+        {
+          "title": "Amazon RDS / Aurora PostgreSQL, backups & RDS Proxy",
+          "links": [
+            {
+              "title": "Amazon RDS Docs",
+              "url": "https://docs.aws.amazon.com/rds/"
+            }
+          ]
+        },
+        {
+          "title": "DynamoDB partition/sort keys, GSIs & on-demand billing",
+          "links": [
+            {
+              "title": "DynamoDB Developer Guide",
+              "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "DynamoDB & Serverless CRUD API",
+        "deliverable": "An API backed by DynamoDB with clean PK/SK access patterns, GSI lookup, and point-in-time recovery enabled.",
+        "doneWhen": [
+          "Zero table scans on hot paths",
+          "Infrastructure cleanly documented with access-pattern table"
+        ]
+      },
+      "milestone": "Model scalable cloud data stores matched to real latency and cost goals."
+    },
+    {
+      "title": "Infrastructure as Code & CloudWatch Observability",
+      "days": 9,
+      "objective": "Eliminate manual ClickOps by defining every AWS resource in Terraform or AWS CDK with alarms and structured logs.",
+      "skipIf": "all your AWS environments are deployed reproducibly via CDK or Terraform",
+      "learn": [
+        {
+          "title": "Declarative stacks with AWS CDK or Terraform",
+          "links": [
+            {
+              "title": "AWS CDK Docs",
+              "url": "https://docs.aws.amazon.com/cdk/v2/guide/home.html"
+            },
+            {
+              "title": "Terraform AWS Tutorials",
+              "url": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started"
+            }
+          ]
+        },
+        {
+          "title": "CloudWatch Logs, metrics, alarms & Well-Architected checks",
+          "links": [
+            {
+              "title": "AWS Well-Architected Framework",
+              "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Full IaC Serverless Production Stack",
+        "deliverable": "A single `cdk deploy` or `terraform apply` repo provisioning CloudFront, API, Lambda, DynamoDB, and error alarms.",
+        "doneWhen": [
+          "Clean `destroy` tears down all resources with zero leftovers",
+          "CloudWatch alarm fires on 5xx error spike"
+        ]
+      },
+      "milestone": "Provision, monitor, and tear down an entire production AWS stack cleanly as code."
+    }
+  ]
+}

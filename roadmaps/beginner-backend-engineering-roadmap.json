@@ -1,0 +1,315 @@
+{
+  "title": "Beginner Backend Engineering Roadmap",
+  "description": "This 90-day roadmap guides beginners through the fundamentals of backend engineering, starting with Python programming, web essentials, databases, and culminating in building and deploying RESTful APIs.",
+  "level": "Beginner",
+  "icon": "server",
+  "stages": [
+    {
+      "title": "Phase 1: Python Fundamentals",
+      "days": 9,
+      "objective": "Master the core syntax and basic programming constructs of Python.",
+      "learn": [
+        {
+          "title": "Introduction to Programming & Python"
+        },
+        {
+          "title": "Variables, Data Types (Integers, Floats, Strings, Booleans)"
+        },
+        {
+          "title": "Operators (Arithmetic, Comparison, Logical)"
+        },
+        {
+          "title": "Control Flow (if/elif/else statements, for/while loops)"
+        },
+        {
+          "title": "Functions: Definition, Parameters, Return Values"
+        },
+        {
+          "title": "Basic Input/Output"
+        }
+      ],
+      "practice": [
+        "Write Python scripts for basic calculations (e.g., a tip calculator)",
+        "Implement a 'Guess the Number' game",
+        "Create functions for common tasks (e.g., checking if a number is prime)"
+      ],
+      "milestone": "Successfully write a Python script that uses conditional logic and loops to solve a simple problem."
+    },
+    {
+      "title": "Phase 2: Advanced Python & Data Structures",
+      "days": 9,
+      "objective": "Gain proficiency in essential Python data structures and object-oriented programming (OOP) concepts.",
+      "learn": [
+        {
+          "title": "Lists: Manipulation, Comprehensions"
+        },
+        {
+          "title": "Tuples, Dictionaries, Sets: Usage and Operations"
+        },
+        {
+          "title": "Error Handling (try-except blocks)"
+        },
+        {
+          "title": "Object-Oriented Programming (OOP) Introduction: Classes, Objects, Attributes, Methods"
+        },
+        {
+          "title": "Modules and Packages: Organizing Code"
+        },
+        {
+          "title": "File I/O (Reading and Writing Files)"
+        }
+      ],
+      "practice": [
+        "Build a simple contact manager using dictionaries",
+        "Implement a basic class (e.g., a 'Book' class with attributes like title, author)",
+        "Create a script that reads data from a CSV file and processes it"
+      ],
+      "milestone": "Develop a small object-oriented program that uses multiple data structures and handles potential errors."
+    },
+    {
+      "title": "Phase 3: Web Fundamentals & HTTP",
+      "days": 9,
+      "objective": "Understand how the web works, the client-server model, and the HTTP protocol.",
+      "learn": [
+        {
+          "title": "The Client-Server Model"
+        },
+        {
+          "title": "Introduction to the Internet, World Wide Web, and Browsers"
+        },
+        {
+          "title": "HTTP Protocol: Requests, Responses, Methods (GET, POST, PUT, DELETE)"
+        },
+        {
+          "title": "HTTP Status Codes (2xx, 4xx, 5xx)"
+        },
+        {
+          "title": "Headers and URLs"
+        },
+        {
+          "title": "Introduction to APIs: What they are and why they're used"
+        }
+      ],
+      "practice": [
+        "Use browser developer tools to inspect HTTP requests and responses",
+        "Interact with public APIs (e.g., GitHub API, OpenWeatherMap) using tools like Postman or 'curl'",
+        "Describe the journey of a request from a browser to a server and back"
+      ],
+      "milestone": "Clearly explain the fundamentals of HTTP and differentiate between various HTTP methods and status codes."
+    },
+    {
+      "title": "Phase 4: Database Fundamentals (SQL)",
+      "days": 9,
+      "objective": "Learn the basics of relational databases and perform essential operations using SQL.",
+      "learn": [
+        {
+          "title": "What is a Database? Relational vs. Non-Relational (brief overview)"
+        },
+        {
+          "title": "Introduction to SQL (Structured Query Language)"
+        },
+        {
+          "title": "Database Schema Design: Tables, Columns, Data Types"
+        },
+        {
+          "title": "Primary Keys and Foreign Keys"
+        },
+        {
+          "title": "CRUD Operations with SQL: SELECT, INSERT, UPDATE, DELETE"
+        },
+        {
+          "title": "Setting up and using SQLite"
+        }
+      ],
+      "practice": [
+        "Design a simple database schema for a blog or e-commerce site",
+        "Create an SQLite database and tables",
+        "Practice inserting, updating, deleting, and querying data using SQL commands"
+      ],
+      "milestone": "Successfully create a relational database, design its schema, and perform all CRUD operations using SQL queries."
+    },
+    {
+      "title": "Phase 5: Review & Catch-up",
+      "days": 9,
+      "review": true,
+      "objective": "Consolidate learning from previous phases, address challenging concepts, and reinforce foundational knowledge.",
+      "learn": [
+        {
+          "title": "Review of Python programming (syntax, data structures, OOP)"
+        },
+        {
+          "title": "Review of HTTP concepts and API interactions"
+        },
+        {
+          "title": "Review of SQL and database operations"
+        },
+        {
+          "title": "Troubleshooting common beginner issues"
+        }
+      ],
+      "practice": [
+        "Revisit any difficult exercises or concepts from the past four phases",
+        "Work on a small integrated project combining Python scripts, making HTTP requests, and storing data in SQLite",
+        "Explore advanced features of previously covered topics"
+      ],
+      "milestone": "Demonstrate a solid understanding of all foundational concepts by successfully completing a comprehensive review exercise."
+    },
+    {
+      "title": "Phase 6: Introduction to Web Frameworks (Flask)",
+      "days": 9,
+      "objective": "Build basic web applications using a Python web framework, specifically Flask.",
+      "learn": [
+        {
+          "title": "What is a Web Framework? (MVC/MTV pattern overview)"
+        },
+        {
+          "title": "Introduction to Flask: Installation, App Structure"
+        },
+        {
+          "title": "Routes and View Functions"
+        },
+        {
+          "title": "Jinja2 Templating Engine: Rendering HTML, Passing Data"
+        },
+        {
+          "title": "Handling HTTP Requests and Form Submissions"
+        },
+        {
+          "title": "Static Files (CSS, JS)"
+        }
+      ],
+      "practice": [
+        "Create a 'Hello World' Flask application",
+        "Build a simple webpage that displays dynamic data using templates",
+        "Develop a basic web application that handles form submissions (e.g., a simple feedback form)"
+      ],
+      "milestone": "Create and run a functional Flask web application that renders dynamic content and processes user input from a form."
+    },
+    {
+      "title": "Phase 7: Building RESTful APIs with Flask",
+      "days": 9,
+      "objective": "Develop robust RESTful APIs using Flask and integrate them with a database.",
+      "learn": [
+        {
+          "title": "RESTful API Design Principles"
+        },
+        {
+          "title": "JSON (JavaScript Object Notation): Serialization and Deserialization"
+        },
+        {
+          "title": "Integrating Flask with a Database (e.g., SQLAlchemy for ORM)"
+        },
+        {
+          "title": "Implementing API Endpoints for CRUD Operations"
+        },
+        {
+          "title": "Handling Request Bodies and Query Parameters"
+        },
+        {
+          "title": "Response Formatting and Error Handling in APIs"
+        }
+      ],
+      "practice": [
+        "Build a RESTful API for a simple resource (e.g., a 'Books' API with endpoints for GET, POST, PUT, DELETE)",
+        "Use Postman or similar tools to test API endpoints thoroughly",
+        "Connect the Flask application to an SQLite database using SQLAlchemy"
+      ],
+      "milestone": "Develop a complete RESTful API with Flask and a database, capable of performing all CRUD operations on a resource."
+    },
+    {
+      "title": "Phase 8: Authentication & Authorization",
+      "days": 9,
+      "objective": "Implement user authentication and secure API endpoints to control access.",
+      "learn": [
+        {
+          "title": "User Registration and Login Flows"
+        },
+        {
+          "title": "Password Hashing (e.g., using `werkzeug.security`)"
+        },
+        {
+          "title": "Session-Based Authentication vs. Token-Based Authentication (JWT introduction)"
+        },
+        {
+          "title": "Implementing JWT (JSON Web Tokens) for API Security"
+        },
+        {
+          "title": "Protecting Routes with Authentication Middleware/Decorators"
+        },
+        {
+          "title": "Basic Authorization Concepts (Roles, Permissions)"
+        }
+      ],
+      "practice": [
+        "Add user registration and login functionality to your existing API",
+        "Implement password hashing for secure storage of user credentials",
+        "Secure specific API endpoints using JWT authentication, requiring a valid token for access"
+      ],
+      "milestone": "Successfully implement user authentication and protect at least one API endpoint using JWT."
+    },
+    {
+      "title": "Phase 9: Deployment Basics & Caching",
+      "days": 9,
+      "objective": "Prepare backend applications for deployment and understand basic performance optimization techniques.",
+      "learn": [
+        {
+          "title": "Environment Variables for Configuration"
+        },
+        {
+          "title": "Containerization Introduction (Docker Basics)"
+        },
+        {
+          "title": "Deploying Flask Applications (e.g., to Heroku, or basic AWS EC2 setup)"
+        },
+        {
+          "title": "Introduction to Web Servers (Gunicorn) and Reverse Proxies (Nginx)"
+        },
+        {
+          "title": "Caching Concepts (e.g., using Redis for simple data caching)"
+        },
+        {
+          "title": "Logging and Monitoring Basics"
+        }
+      ],
+      "practice": [
+        "Containerize your Flask API using Docker",
+        "Deploy your API to a free tier cloud platform (e.g., Heroku)",
+        "Implement basic application logging",
+        "Explore basic caching for frequently accessed data"
+      ],
+      "milestone": "Successfully deploy your Flask API to a cloud service and demonstrate basic Docker knowledge and logging."
+    },
+    {
+      "title": "Phase 10: Final Project & Next Steps",
+      "days": 9,
+      "objective": "Consolidate all learned knowledge into a comprehensive final project and identify future learning paths.",
+      "learn": [
+        {
+          "title": "Review of Backend Best Practices"
+        },
+        {
+          "title": "Microservices Architecture (brief intro)"
+        },
+        {
+          "title": "Message Queues (e.g., Celery, RabbitMQ - brief intro)"
+        },
+        {
+          "title": "Choosing Your Next Framework/Language (e.g., Django, Node.js, Go)"
+        },
+        {
+          "title": "Further Cloud Services (AWS, GCP, Azure)"
+        },
+        {
+          "title": "Advanced Database Concepts (NoSQL, Database Optimization)"
+        }
+      ],
+      "practice": [
+        "Build a more complex backend application (e.g., a simple blog API with comments, or an e-commerce product catalog)",
+        "Document your API thoroughly using tools like Swagger/OpenAPI (basic config)",
+        "Consider integrating a simple frontend to interact with your backend",
+        "Research and plan your next learning steps in backend development"
+      ],
+      "milestone": "Complete and present a significant backend project that demonstrates proficiency in API development, database integration, and security."
+    }
+  ]
+}

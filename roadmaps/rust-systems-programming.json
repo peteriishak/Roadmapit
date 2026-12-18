@@ -1,0 +1,184 @@
+{
+  "title": "Rust Systems Programming",
+  "description": "Master Rust ownership, lifetimes, algebraic types, fearless concurrency, and async Tokio to build blazing-fast CLIs and backend services.",
+  "level": "Intermediate",
+  "icon": "rust",
+  "capstone": "Ship a high-throughput concurrent CLI or async Axum HTTP service with zero unsafe code and complete tests.",
+  "stages": [
+    {
+      "title": "Ownership, Borrowing & Lifetimes",
+      "days": 9,
+      "objective": "Stop fighting the borrow checker by understanding Rust's stack/heap memory model and single-owner rules.",
+      "skipIf": "you write idiomatic borrowing and slice code without cloning everything",
+      "learn": [
+        {
+          "title": "Stack vs heap, move semantics & Copy types",
+          "links": [
+            {
+              "title": "The Rust Programming Language: Ownership",
+              "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+            }
+          ]
+        },
+        {
+          "title": "Mutable/immutable references, slices & lifetime elision",
+          "links": [
+            {
+              "title": "Rust Lifetimes Guide",
+              "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Zero-Copy Log Line Parser",
+        "deliverable": "A fast parser borrowing `&str` slices directly from a file buffer to extract structured log fields.",
+        "doneWhen": [
+          "Zero unnecessary String allocations on hot path",
+          "Passes cargo clippy with zero warnings"
+        ]
+      },
+      "milestone": "Work with Rust's ownership and borrowing rules naturally without clone hacks."
+    },
+    {
+      "title": "Structs, Enums, Pattern Matching & Error Handling",
+      "days": 9,
+      "objective": "Model domains cleanly with algebraic enums, exhaustive `match`, `Option`, `Result`, and `thiserror`/`anyhow`.",
+      "skipIf": "you already design custom error enums and exhaustive domain state machines in Rust",
+      "learn": [
+        {
+          "title": "Enums with data, Option<T> & exhaustive match",
+          "links": [
+            {
+              "title": "Rust Enums & Pattern Matching",
+              "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+            }
+          ]
+        },
+        {
+          "title": "Recoverable errors with Result, `?` & thiserror",
+          "links": [
+            {
+              "title": "Rust Error Handling",
+              "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Typed Config & Rule Engine Crate",
+        "deliverable": "A modular library parsing TOML/JSON rules into validated domain enums with descriptive error messages.",
+        "doneWhen": [
+          "Zero `.unwrap()` calls in library code",
+          "Unit tests cover every error variant"
+        ]
+      },
+      "milestone": "Handle every edge case cleanly at compile time with enums and Result."
+    },
+    {
+      "title": "Traits, Generics & Zero-Cost Iterators",
+      "days": 9,
+      "objective": "Build composable abstractions using Rust traits, standard conversions (`From`/`Into`), and iterator pipelines.",
+      "skipIf": "you comfortably implement generic traits and custom iterators",
+      "learn": [
+        {
+          "title": "Traits, trait bounds, static vs dynamic dispatch (`dyn`)",
+          "links": [
+            {
+              "title": "Rust Traits Chapter",
+              "url": "https://doc.rust-lang.org/book/ch10-02-traits.html"
+            }
+          ]
+        },
+        {
+          "title": "Iterator adapters, closures & smart pointers (Box, Rc, Arc)",
+          "links": [
+            {
+              "title": "Rust Iterators",
+              "url": "https://doc.rust-lang.org/book/ch13-02-iterators.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Composable Streaming CSV Filter",
+        "deliverable": "A generic streaming pipeline filtering and aggregating large CSV files with low constant memory.",
+        "doneWhen": [
+          "Processes 1M+ rows smoothly in streaming mode",
+          "Clean trait-based pluggable filters"
+        ]
+      },
+      "milestone": "Write expressive, zero-cost generic abstractions using Rust traits and iterators."
+    },
+    {
+      "title": "Fearless Concurrency & Async Tokio",
+      "days": 9,
+      "objective": "Understand `Send` and `Sync`, channels, shared state, and non-blocking async I/O powered by Tokio.",
+      "skipIf": "you have built concurrent Tokio services with graceful cancellation",
+      "learn": [
+        {
+          "title": "Threads, Arc<Mutex<T>>, Send & Sync guarantees",
+          "links": [
+            {
+              "title": "Fearless Concurrency",
+              "url": "https://doc.rust-lang.org/book/ch16-00-concurrency.html"
+            }
+          ]
+        },
+        {
+          "title": "Async/await, Tokio tasks, select! & bounded channels",
+          "links": [
+            {
+              "title": "Tokio Tutorial",
+              "url": "https://tokio.rs/tokio/tutorial"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Concurrent URL Health & Latency Checker",
+        "deliverable": "An async Tokio worker pool checking hundreds of endpoints concurrently with bounded parallelism and timeouts.",
+        "doneWhen": [
+          "Respects concurrency semaphore limit",
+          "Handles Ctrl+C graceful cancellation"
+        ]
+      },
+      "milestone": "Build race-free concurrent systems using Tokio tasks and bounded channels."
+    },
+    {
+      "title": "Shipping Real CLIs & Axum Services",
+      "days": 9,
+      "objective": "Combine clap, serde, tracing, and Axum into a polished, benchmarked release binary.",
+      "skipIf": "you have shipped tested, profiled release Rust binaries or Axum APIs",
+      "learn": [
+        {
+          "title": "CLI parsing with clap & serialization with serde",
+          "links": [
+            {
+              "title": "Serde Documentation",
+              "url": "https://serde.rs/"
+            }
+          ]
+        },
+        {
+          "title": "Web APIs with Axum & structured diagnostics with tracing",
+          "links": [
+            {
+              "title": "Axum Docs",
+              "url": "https://docs.rs/axum/latest/axum/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Production Rust CLI or Axum Microservice",
+        "deliverable": "A documented, integration-tested release binary with structured logging and benchmarks.",
+        "doneWhen": [
+          "Passes cargo test & cargo clippy --all-targets",
+          "Optimized release binary with README benchmarks"
+        ]
+      },
+      "milestone": "Ship a fast, memory-safe Rust binary or web service ready for production."
+    }
+  ]
+}

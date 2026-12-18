@@ -1,0 +1,184 @@
+{
+  "title": "React 19 & Modern Frontend Architecture",
+  "description": "Build snappy, accessible, maintainable React applications using modern hooks, clean state architecture, forms, testing, and performance profiling.",
+  "level": "Intermediate",
+  "icon": "react",
+  "capstone": "Build a polished, keyboard-accessible collaborative workspace UI with optimistic updates and full component tests.",
+  "stages": [
+    {
+      "title": "Thinking in React, Rendering & Composition",
+      "days": 6,
+      "objective": "Understand reconciliation, component identity keys, pure rendering, and composition over prop drilling.",
+      "skipIf": "you consistently design pure, composable components without effect bugs",
+      "learn": [
+        {
+          "title": "Render lifecycle, purity & preserving/resetting state",
+          "links": [
+            {
+              "title": "React Learn: Describing the UI",
+              "url": "https://react.dev/learn"
+            }
+          ]
+        },
+        {
+          "title": "Component composition, slots & avoiding unnecessary Effects",
+          "links": [
+            {
+              "title": "You Might Not Need an Effect",
+              "url": "https://react.dev/learn/you-might-not-need-an-effect"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Composable Filterable Data Workspace",
+        "deliverable": "A multi-view list/grid workspace computing derived filters cleanly during render with zero redundant useEffect syncs.",
+        "doneWhen": [
+          "Zero derived-state useEffect calls",
+          "Clean reusable layout slots"
+        ]
+      },
+      "milestone": "Eliminate effect-spaghetti by deriving state cleanly during render."
+    },
+    {
+      "title": "State Architecture & Custom Hooks",
+      "days": 7,
+      "objective": "Put every piece of state in the right home: local state, URL state, server cache state, or minimal global stores.",
+      "skipIf": "you cleanly separate server state, URL state, and client UI state",
+      "learn": [
+        {
+          "title": "useReducer, Context boundaries & custom hooks",
+          "links": [
+            {
+              "title": "React Scaling Up with Reducer",
+              "url": "https://react.dev/learn/scaling-up-with-reducer-and-context"
+            }
+          ]
+        },
+        {
+          "title": "Server state caching with TanStack Query & URL search params",
+          "links": [
+            {
+              "title": "TanStack Query Docs",
+              "url": "https://tanstack.com/query/latest/docs/framework/react/overview"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "URL-Synced Search & Saved Filters",
+        "deliverable": "A paginated search view persisting filters in the URL and caching server pages cleanly.",
+        "doneWhen": [
+          "Refreshing or sharing URL restores exact view",
+          "Zero stale race conditions on fast typing"
+        ]
+      },
+      "milestone": "Architect clean state boundaries between URL, server cache, and local UI."
+    },
+    {
+      "title": "React 19 Actions, Optimistic UI & Forms",
+      "days": 6,
+      "objective": "Deliver instant-feeling interactions with Transitions, useActionState, useOptimistic, and accessible form validation.",
+      "skipIf": "you already ship optimistic updates and accessible forms in React 19",
+      "learn": [
+        {
+          "title": "React 19 Actions, useActionState & useOptimistic",
+          "links": [
+            {
+              "title": "React 19 Overview",
+              "url": "https://react.dev/blog/2024/12/05/react-19"
+            }
+          ]
+        },
+        {
+          "title": "useTransition & Suspense for smooth async UX",
+          "links": [
+            {
+              "title": "React useOptimistic",
+              "url": "https://react.dev/reference/react/useOptimistic"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Optimistic Task & Comment Board",
+        "deliverable": "Interactive task creation, editing, and liking with instant optimistic updates and clean rollback on failure.",
+        "doneWhen": [
+          "Immediate UI response with rollback toast on simulated error",
+          "Disabled duplicate submits cleanly"
+        ]
+      },
+      "milestone": "Build instantaneous optimistic interactions that roll back safely on error."
+    },
+    {
+      "title": "Accessibility, Keyboard UX & Design Systems",
+      "days": 6,
+      "objective": "Make dialogs, menus, tabs, and forms effortless for keyboard and screen-reader users using semantic primitives.",
+      "skipIf": "your interactive components pass WCAG keyboard and focus-management audits",
+      "learn": [
+        {
+          "title": "ARIA patterns, focus trapping & roving tabindex",
+          "links": [
+            {
+              "title": "WAI-ARIA Authoring Practices",
+              "url": "https://www.w3.org/WAI/ARIA/apg/"
+            }
+          ]
+        },
+        {
+          "title": "Headless accessible primitives with Radix UI",
+          "links": [
+            {
+              "title": "Radix Primitives",
+              "url": "https://www.radix-ui.com/primitives/docs/overview/introduction"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Accessible UI Kit (Dialog, Tabs, Combobox)",
+        "deliverable": "A small themed component kit supporting full keyboard navigation, Escape dismissal, and focus restoration.",
+        "doneWhen": [
+          "Navigable 100% by keyboard",
+          "Zero Lighthouse accessibility warnings"
+        ]
+      },
+      "milestone": "Ship accessible interactive components with rock-solid focus management."
+    },
+    {
+      "title": "Performance Profiling & Component Testing",
+      "days": 5,
+      "objective": "Diagnose slow renders with React DevTools Profiler and test user behavior rather than internal implementation details.",
+      "skipIf": "you regularly profile render bottlenecks and write behavioral tests",
+      "learn": [
+        {
+          "title": "React Profiler, memoization & virtualization",
+          "links": [
+            {
+              "title": "React DevTools Profiler",
+              "url": "https://react.dev/learn/react-developer-tools"
+            }
+          ]
+        },
+        {
+          "title": "Behavior-driven testing with Vitest & Testing Library",
+          "links": [
+            {
+              "title": "Testing Library React",
+              "url": "https://testing-library.com/docs/react-testing-library/intro/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Tested High-Performance Workspace",
+        "deliverable": "Profiled workspace app with behavioral tests covering search, optimistic edits, error states, and keyboard flows.",
+        "doneWhen": [
+          "Smooth 60fps interaction on 1,000+ rows",
+          "All user-journey tests green"
+        ]
+      },
+      "milestone": "Deliver a fast, accessible, well-tested modern React application."
+    }
+  ]
+}

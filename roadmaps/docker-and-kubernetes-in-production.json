@@ -1,0 +1,184 @@
+{
+  "title": "Docker & Kubernetes in Production",
+  "description": "Package lean, secure containers with Docker and orchestrate resilient, self-healing workloads on Kubernetes with Helm, Ingress, and autoscaling.",
+  "level": "Intermediate",
+  "icon": "container",
+  "capstone": "Deploy a multi-service web application with database, Ingress TLS, autoscaling, and zero-downtime rollouts onto Kubernetes.",
+  "stages": [
+    {
+      "title": "Docker Fundamentals & Slim Multi-Stage Images",
+      "days": 6,
+      "objective": "Build reproducible, tiny, non-root container images with smart layer caching so CI builds finish in seconds.",
+      "skipIf": "you already author slim multi-stage non-root Dockerfiles",
+      "learn": [
+        {
+          "title": "Images, layers, build cache & `.dockerignore`",
+          "links": [
+            {
+              "title": "Docker Get Started",
+              "url": "https://docs.docker.com/get-started/"
+            }
+          ]
+        },
+        {
+          "title": "Multi-stage builds, non-root users & image scanning",
+          "links": [
+            {
+              "title": "Docker Best Practices",
+              "url": "https://docs.docker.com/build/building/best-practices/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Hardened Multi-Stage App Image",
+        "deliverable": "A Dockerfile cutting image size by 60%+ while running as a non-root user with a healthcheck.",
+        "doneWhen": [
+          "Runs as non-root UID",
+          "Dependency layer stays cached across code-only edits"
+        ]
+      },
+      "milestone": "Build fast, slim, security-hardened Docker images ready for registries."
+    },
+    {
+      "title": "Multi-Container Local Stacks with Docker Compose",
+      "days": 5,
+      "objective": "Wire applications, databases, caches, networks, and named volumes together for one-command local environments.",
+      "skipIf": "you orchestrate multi-service dev stacks cleanly with Compose healthchecks",
+      "learn": [
+        {
+          "title": "Compose services, bridge networks, volumes & env files",
+          "links": [
+            {
+              "title": "Docker Compose Docs",
+              "url": "https://docs.docker.com/compose/"
+            }
+          ]
+        },
+        {
+          "title": "Service healthchecks & startup ordering (`depends_on`)",
+          "links": [
+            {
+              "title": "Compose File Specification",
+              "url": "https://docs.docker.com/reference/compose-file/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Full-Stack Compose Dev Environment",
+        "deliverable": "A `compose.yaml` spinning up web app + API + Postgres + Redis with persistent data and healthchecks.",
+        "doneWhen": [
+          "Starts cleanly with one `docker compose up`",
+          "Database state survives container recreation"
+        ]
+      },
+      "milestone": "Reproduce full multi-service environments locally with a single command."
+    },
+    {
+      "title": "Kubernetes Core Objects: Pods, Deployments & Services",
+      "days": 7,
+      "objective": "Understand declarative desired state: how controllers reconcile Pods, ReplicaSets, Deployments, and Service DNS.",
+      "skipIf": "you deploy and debug Pods, Deployments, and ClusterIP Services fluently",
+      "learn": [
+        {
+          "title": "Control plane, Nodes, Pods & Deployments",
+          "links": [
+            {
+              "title": "Kubernetes Concepts",
+              "url": "https://kubernetes.io/docs/concepts/overview/"
+            }
+          ]
+        },
+        {
+          "title": "Services (ClusterIP/NodePort/LoadBalancer) & kube-dns",
+          "links": [
+            {
+              "title": "Kubernetes Services",
+              "url": "https://kubernetes.io/docs/concepts/services-networking/service/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Local Cluster Deployment (kind / k3s)",
+        "deliverable": "Declarative YAML manifests running a 3-replica web + API stack with rolling updates and rollback tested.",
+        "doneWhen": [
+          "Survives manual Pod deletion automatically",
+          "Zero-downtime rolling update verified"
+        ]
+      },
+      "milestone": "Run and self-heal declarative workloads on a live Kubernetes cluster."
+    },
+    {
+      "title": "Config, Secrets, Ingress & Probes",
+      "days": 6,
+      "objective": "Keep containers environment-agnostic with ConfigMaps/Secrets, route HTTP traffic via Ingress, and configure accurate health probes.",
+      "skipIf": "you configure readiness/liveness probes, resource limits, and Ingress TLS",
+      "learn": [
+        {
+          "title": "ConfigMaps, Secrets & resource requests/limits",
+          "links": [
+            {
+              "title": "Managing Resources for Containers",
+              "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+            }
+          ]
+        },
+        {
+          "title": "Readiness/liveness probes & Ingress routing",
+          "links": [
+            {
+              "title": "Configure Liveness & Readiness Probes",
+              "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Production-Hardened K8s Manifests",
+        "deliverable": "Ingress-routed deployment with separate liveness/readiness probes, CPU/memory limits, and externalized config.",
+        "doneWhen": [
+          "Unready pods receive zero traffic",
+          "No plaintext secrets baked into images"
+        ]
+      },
+      "milestone": "Harden Kubernetes workloads with proper probes, resource bounds, and Ingress routing."
+    },
+    {
+      "title": "Helm, Autoscaling & Cluster Debugging",
+      "days": 6,
+      "objective": "Package reusable releases with Helm, scale automatically with HPA, and triage CrashLoopBackOff issues fast.",
+      "skipIf": "you author Helm charts, HPA policies, and debug live cluster incidents",
+      "learn": [
+        {
+          "title": "Helm charts, values files & release upgrades",
+          "links": [
+            {
+              "title": "Helm Quickstart",
+              "url": "https://helm.sh/docs/intro/quickstart/"
+            }
+          ]
+        },
+        {
+          "title": "Horizontal Pod Autoscaler (HPA) & `kubectl` debugging",
+          "links": [
+            {
+              "title": "Kubernetes Troubleshooting",
+              "url": "https://kubernetes.io/docs/tasks/debug/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Helm-Packaged Autoscaling Service",
+        "deliverable": "A reusable Helm chart with dev/prod values, HPA scaling rule, and a written incident-debugging runbook.",
+        "doneWhen": [
+          "`helm template` and `helm upgrade --install` succeed cleanly",
+          "HPA scales replicas under load test"
+        ]
+      },
+      "milestone": "Package, autoscale, and troubleshoot production applications on Kubernetes."
+    }
+  ]
+}

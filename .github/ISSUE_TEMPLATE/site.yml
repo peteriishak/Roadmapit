@@ -1,0 +1,11 @@
+name: Problem with the site
+description: Something on roadmapit.xyz doesn't work
+labels: [site]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What did you do, what did you expect, and what happened?
+      description: The link, your browser and a screenshot help a lot. Please leave out personal details.
+    validations:
+      required: true

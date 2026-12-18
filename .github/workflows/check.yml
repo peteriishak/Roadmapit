@@ -1,0 +1,29 @@
+name: Check roadmaps
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the files
+        run: node scripts/validate.mjs
+      - name: Open the links of changed roadmaps
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --name-only -z --diff-filter=AM "$BASE"...HEAD -- roadmaps/ > changed.txt
+          if [ -s changed.txt ]; then xargs -0 -a changed.txt node scripts/validate.mjs --links; fi

@@ -1,0 +1,184 @@
+{
+  "title": "AI Workflow Automation with n8n",
+  "description": "Build reliable AI-powered automations with n8n: webhooks, API integrations, autonomous AI agent nodes, error handling, and self-hosted Docker deployment.",
+  "level": "Beginner",
+  "icon": "workflow",
+  "capstone": "Self-host n8n and deploy an automated lead-triage, research, and Slack/email notification pipeline.",
+  "stages": [
+    {
+      "title": "n8n Fundamentals, Triggers & Data Flow",
+      "days": 4,
+      "objective": "Master how n8n passes JSON items between nodes, transforms fields with expressions, and triggers workflows reliably.",
+      "skipIf": "you already build multi-step n8n workflows using expressions and webhooks",
+      "learn": [
+        {
+          "title": "Nodes, items, expressions & data pinning",
+          "links": [
+            {
+              "title": "n8n Core Concepts",
+              "url": "https://docs.n8n.io/workflows/"
+            }
+          ]
+        },
+        {
+          "title": "Webhook triggers, cron schedules & HTTP Request nodes",
+          "links": [
+            {
+              "title": "n8n Webhook Node",
+              "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Automated RSS & News Digest Bot",
+        "deliverable": "A scheduled workflow that fetches feeds, filters duplicates, and posts a clean daily summary to Slack or email.",
+        "doneWhen": [
+          "Deduplicates previously sent links",
+          "Formats readable summaries cleanly"
+        ]
+      },
+      "milestone": "Build and debug JSON item flows across scheduled and webhook-triggered nodes."
+    },
+    {
+      "title": "APIs, Branching & Data Transformation",
+      "days": 5,
+      "objective": "Connect any SaaS tool via REST APIs, handle pagination and auth, and write lightweight Code nodes when needed.",
+      "skipIf": "you routinely call authenticated paginated REST APIs from n8n",
+      "learn": [
+        {
+          "title": "OAuth2, API keys & HTTP pagination patterns",
+          "links": [
+            {
+              "title": "n8n HTTP Request Node",
+              "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/"
+            }
+          ]
+        },
+        {
+          "title": "Switch, Merge, Split Out & JavaScript Code nodes",
+          "links": [
+            {
+              "title": "n8n Code Node Docs",
+              "url": "https://docs.n8n.io/code/code-node/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "CRM & Notion Sync Pipeline",
+        "deliverable": "A webhook-driven sync workflow that normalizes incoming form submissions and upserts clean records.",
+        "doneWhen": [
+          "Handles missing optional fields safely",
+          "Idempotent upsert avoids duplicate records"
+        ]
+      },
+      "milestone": "Integrate third-party APIs cleanly with branching, pagination, and idempotent upserts."
+    },
+    {
+      "title": "AI Agent Nodes, Structured Parsers & Memory",
+      "days": 5,
+      "objective": "Combine deterministic workflow steps with LLM reasoning, structured output parsers, and tool sub-workflows.",
+      "skipIf": "you have built production n8n AI Agent workflows with structured JSON outputs",
+      "learn": [
+        {
+          "title": "AI Agent nodes, model selection & system prompts",
+          "links": [
+            {
+              "title": "n8n Advanced AI Docs",
+              "url": "https://docs.n8n.io/advanced-ai/"
+            }
+          ]
+        },
+        {
+          "title": "Structured Output Parser & calling sub-workflows as tools",
+          "links": [
+            {
+              "title": "n8n Sub-workflows",
+              "url": "https://docs.n8n.io/flow-logic/subworkflows/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "AI Inbox Classifier & Auto-Drafter",
+        "deliverable": "An AI workflow that classifies incoming inquiries, pulls FAQ context, and drafts tailored replies for review.",
+        "doneWhen": [
+          "Outputs validated JSON category and urgency",
+          "Routes urgent messages immediately"
+        ]
+      },
+      "milestone": "Embed reliable, schema-enforced AI reasoning directly inside business automations."
+    },
+    {
+      "title": "Error Handling, Retries & Human Approvals",
+      "days": 4,
+      "objective": "Make automations trustworthy in production with dedicated Error Workflows, retry backoff, and approval gates.",
+      "skipIf": "every workflow you build has alerting and human-in-the-loop checkpoints",
+      "learn": [
+        {
+          "title": "Error Trigger workflows, retry settings & dead-letter logs",
+          "links": [
+            {
+              "title": "n8n Error Handling",
+              "url": "https://docs.n8n.io/flow-logic/error-handling/"
+            }
+          ]
+        },
+        {
+          "title": "Wait nodes for human-in-the-loop approval via Slack/email",
+          "links": [
+            {
+              "title": "n8n Wait Node",
+              "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Human-Approved Publishing Workflow",
+        "deliverable": "An AI draft workflow that pauses for click approval before posting and alerts on any node failure.",
+        "doneWhen": [
+          "Sends clear failure alerts with execution link",
+          "Never publishes without explicit approval"
+        ]
+      },
+      "milestone": "Guarantee resilient automations with automatic alerts and human approval gates."
+    },
+    {
+      "title": "Self-Hosting n8n with Docker & Backups",
+      "days": 3,
+      "objective": "Run your own secure, low-cost n8n instance on a VPS with HTTPS, PostgreSQL, and automated backups.",
+      "skipIf": "you already operate self-hosted Dockerized n8n with Postgres and TLS",
+      "learn": [
+        {
+          "title": "Docker Compose setup with Postgres & encryption key",
+          "links": [
+            {
+              "title": "n8n Docker Hosting",
+              "url": "https://docs.n8n.io/hosting/installation/docker/"
+            }
+          ]
+        },
+        {
+          "title": "Reverse proxy HTTPS, webhook URLs & credential backups",
+          "links": [
+            {
+              "title": "n8n Environment Variables",
+              "url": "https://docs.n8n.io/hosting/configuration/environment-variables/"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Self-Hosted Production n8n Stack",
+        "deliverable": "A documented Docker Compose stack running n8n + Postgres behind HTTPS with exported workflow backups.",
+        "doneWhen": [
+          "Webhooks resolve over HTTPS",
+          "Workflow JSON files backed up cleanly to Git"
+        ]
+      },
+      "milestone": "Operate a self-hosted, backed-up n8n automation server running live AI workflows."
+    }
+  ]
+}

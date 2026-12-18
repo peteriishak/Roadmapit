@@ -1,0 +1,159 @@
+{
+  "title": "Linux Fundamentals Roadmap",
+  "description": "A structured 8-day beginner roadmap designed to take you from initial terminal setup to writing automated shell scripts and managing basic Linux systems.",
+  "level": "Beginner",
+  "icon": "terminal",
+  "stages": [
+    {
+      "title": "Introduction & Architecture Basics",
+      "days": 1,
+      "objective": "Understand what Linux is, how the terminal functions, and navigate the filesystem structure.",
+      "learn": [
+        {
+          "title": "What is Linux: Kernel, Shell, and Distributions (Ubuntu, Debian, RHEL)"
+        },
+        {
+          "title": "The Linux Directory Structure hierarchy (/home, /etc, /var, /usr, /bin)"
+        },
+        {
+          "title": "Terminal fundamentals: Command syntax, options, and arguments"
+        }
+      ],
+      "practice": [
+        "Set up a Linux environment (WSL2, VirtualBox, or Cloud VPS)",
+        "Explore directory structure using `pwd`, `ls -la`, and `cd` commands",
+        "Use `man` and `--help` to learn details about standard commands"
+      ],
+      "milestone": "Successfully configure a working terminal and navigate through root and user directories."
+    },
+    {
+      "title": "File & Directory Operations",
+      "days": 1,
+      "objective": "Master core command-line tools for managing, reading, and editing files.",
+      "learn": [
+        {
+          "title": "Creating, moving, copying, and removing files/directories (`touch`, `mkdir`, `cp`, `mv`, `rm`)"
+        },
+        {
+          "title": "Viewing file contents (`cat`, `less`, `head`, `tail`)"
+        },
+        {
+          "title": "Basic terminal text editing with Nano or Vim"
+        }
+      ],
+      "practice": [
+        "Create a structured set of nested project directories from command line",
+        "Monitor real-time updates to log files using `tail -f`",
+        "Create and save a system configuration file using Nano"
+      ],
+      "milestone": "Perform full CRUD operations on files and directories entirely from the CLI."
+    },
+    {
+      "title": "Permissions & User Administration",
+      "days": 1,
+      "objective": "Understand the Linux permissions model and manage system users and privileges.",
+      "learn": [
+        {
+          "title": "Linux permissions model: Read, Write, Execute for User, Group, Others"
+        },
+        {
+          "title": "Modifying permissions (`chmod`) in absolute (numeric) and symbolic modes"
+        },
+        {
+          "title": "User and group management (`useradd`, `usermod`, `groupadd`, `sudo` usage)"
+        }
+      ],
+      "practice": [
+        "Create a restricted secondary user and assign them to a custom group",
+        "Set file permissions so a file is readable by group members but private to others",
+        "Practice running administrative tasks securely using `sudo`"
+      ],
+      "milestone": "Successfully create user accounts and configure custom permission levels on shared files."
+    },
+    {
+      "title": "Process Management & Software Installation",
+      "days": 1,
+      "objective": "Monitor active system processes, manage background jobs, and install software packages.",
+      "learn": [
+        {
+          "title": "Process lifecycle and monitoring (`ps`, `top`, `htop`)"
+        },
+        {
+          "title": "Process control: Foreground/background jobs, sending signals (`kill`, `pkill`, `bg`, `fg`)"
+        },
+        {
+          "title": "Package managers (`apt` or `yum/dnf`) for software installation and maintenance"
+        }
+      ],
+      "practice": [
+        "Install system monitoring utility `htop` using package manager",
+        "Launch a background process, inspect its PID, and terminate it safely",
+        "Search, install, and update software dependencies via CLI"
+      ],
+      "milestone": "Monitor system resources and safely terminate unresponsive processes."
+    },
+    {
+      "title": "Mid-Point Review & Catch-up",
+      "days": 1,
+      "review": true,
+      "objective": "Review foundational concepts, resolve any pending exercises, and solidify understanding.",
+      "learn": [
+        {
+          "title": "Review of file operations, permission flags, and process commands"
+        },
+        {
+          "title": "Common terminal error messages and troubleshooting"
+        }
+      ],
+      "practice": [
+        "Re-run exercises from Days 1-4 without referencing cheat sheets",
+        "Clean up temporary test files and reset practice directory structures"
+      ],
+      "milestone": "Confidently demonstrate basic Linux command-line fluency without error."
+    },
+    {
+      "title": "Text Processing & Shell Scripting Basics",
+      "days": 2,
+      "objective": "Learn output redirection, text manipulation tools, and construct simple Bash scripts.",
+      "learn": [
+        {
+          "title": "Standard I/O redirection (`>`, `>>`, `2>`) and Piping (`|`)"
+        },
+        {
+          "title": "Searching and filtering text (`grep`, `find`, `wc`)"
+        },
+        {
+          "title": "Bash script fundamentals: Shebang line (`#!/bin/bash`), variables, loops, and conditions"
+        }
+      ],
+      "practice": [
+        "Filter user entries from `/etc/passwd` using `grep` and pipe commands",
+        "Write a Bash script to search for log files modified in the last 24 hours",
+        "Build a simple script that automates backing up a directory to a zip archive"
+      ],
+      "milestone": "Write, grant execution permissions to, and run a custom Bash automation script."
+    },
+    {
+      "title": "Networking Basics, Logs & Capstone Project",
+      "days": 1,
+      "objective": "Inspect network interfaces, review system logs, and complete a final automation project.",
+      "learn": [
+        {
+          "title": "Networking command-line tools (`ip`, `ping`, `curl`, `netstat`/`ss`)"
+        },
+        {
+          "title": "System log inspection via `/var/log` and `journalctl`"
+        },
+        {
+          "title": "Connecting securely via SSH"
+        }
+      ],
+      "practice": [
+        "Test connectivity and query web endpoints using `curl` and `ping`",
+        "Inspect `/var/log/syslog` or `journalctl` for system error messages",
+        "Capstone Project: Write a shell script that checks system disk space, inspects failed login attempts, and outputs a formatted report file"
+      ],
+      "milestone": "Complete and execute the System Health & Security Audit Capstone Script."
+    }
+  ]
+}

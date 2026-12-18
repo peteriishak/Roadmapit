@@ -1,0 +1,188 @@
+{
+  "title": "Next.js & Modern Full-Stack Web",
+  "description": "Master Next.js App Router, React Server Components, Server Actions, PostgreSQL persistence, authentication, caching, and production SEO.",
+  "level": "Intermediate",
+  "icon": "nextjs",
+  "capstone": "Build and deploy a fast, authenticated multi-user SaaS web app with App Router, Postgres, and full SEO.",
+  "stages": [
+    {
+      "title": "App Router, Layouts & Server Components",
+      "days": 6,
+      "objective": "Think Server-First: keep data fetching and secrets on the server while sending minimal JavaScript to the browser.",
+      "skipIf": "you cleanly separate Server and Client Components across nested App Router layouts",
+      "learn": [
+        {
+          "title": "File-based routing, nested layouts, loading & error boundaries",
+          "links": [
+            {
+              "title": "Next.js Routing Fundamentals",
+              "url": "https://nextjs.org/docs/app/building-your-application/routing"
+            }
+          ]
+        },
+        {
+          "title": "React Server Components vs Client Components composition",
+          "links": [
+            {
+              "title": "Server and Client Components",
+              "url": "https://nextjs.org/docs/app/getting-started/server-and-client-components"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Multi-Page App Shell with Streaming",
+        "deliverable": "A responsive multi-route Next.js app with shared layouts, Suspense skeletons, and custom 404/error pages.",
+        "doneWhen": [
+          "Zero unnecessary 'use client' directives on static layouts",
+          "Smooth streaming loading states"
+        ]
+      },
+      "milestone": "Architect clean Server-First page trees with instant navigation and streaming UI."
+    },
+    {
+      "title": "Data Fetching, Server Actions & Validation",
+      "days": 7,
+      "objective": "Mutate data safely with Server Actions, Zod validation, optimistic feedback, and predictable cache revalidation.",
+      "skipIf": "you already ship validated Server Actions with revalidatePath/Tag",
+      "learn": [
+        {
+          "title": "Server Actions, progressive forms & useActionState",
+          "links": [
+            {
+              "title": "Next.js Updating Data",
+              "url": "https://nextjs.org/docs/app/getting-started/updating-data"
+            }
+          ]
+        },
+        {
+          "title": "Caching, ISR, revalidatePath & revalidateTag",
+          "links": [
+            {
+              "title": "Next.js Caching & Revalidating",
+              "url": "https://nextjs.org/docs/app/getting-started/caching-and-revalidating"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Validated CRUD Workspace",
+        "deliverable": "Create, edit, and delete workflows powered by Server Actions, Zod schemas, and clean inline error states.",
+        "doneWhen": [
+          "All mutations validated server-side with Zod",
+          "UI updates immediately without full page reload"
+        ]
+      },
+      "milestone": "Build type-safe server mutations with deterministic cache invalidation."
+    },
+    {
+      "title": "PostgreSQL, Drizzle/Prisma & Auth",
+      "days": 7,
+      "objective": "Connect relational schemas, migrations, and session authentication with strict per-user authorization checks.",
+      "skipIf": "you already manage relational migrations and server session auth in Next.js",
+      "learn": [
+        {
+          "title": "Schema design & migrations with Drizzle or Prisma",
+          "links": [
+            {
+              "title": "Drizzle ORM Docs",
+              "url": "https://orm.drizzle.team/docs/overview"
+            },
+            {
+              "title": "Prisma Docs",
+              "url": "https://www.prisma.io/docs"
+            }
+          ]
+        },
+        {
+          "title": "Session auth, protected routes & Data Access Layer checks",
+          "links": [
+            {
+              "title": "Next.js Authentication Guide",
+              "url": "https://nextjs.org/docs/app/guides/authentication"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Multi-Tenant Authenticated App Backend",
+        "deliverable": "User signup/login, owned resources table, and authorization guards on every Server Action and route.",
+        "doneWhen": [
+          "Users cannot read or mutate another user's records",
+          "Migrations run cleanly from scratch"
+        ]
+      },
+      "milestone": "Protect every route and server mutation with rock-solid database authorization."
+    },
+    {
+      "title": "Performance, Metadata & Technical SEO",
+      "days": 5,
+      "objective": "Optimize Core Web Vitals (LCP, CLS, INP), dynamic Open Graph images, sitemaps, and structured JSON-LD.",
+      "skipIf": "your Next.js apps consistently score 95+ on Lighthouse with dynamic OG cards",
+      "learn": [
+        {
+          "title": "generateMetadata, sitemaps, robots & Image/Font optimization",
+          "links": [
+            {
+              "title": "Next.js Metadata & OG Images",
+              "url": "https://nextjs.org/docs/app/getting-started/metadata-and-og-images"
+            }
+          ]
+        },
+        {
+          "title": "Core Web Vitals profiling & bundle analysis",
+          "links": [
+            {
+              "title": "web.dev Core Web Vitals",
+              "url": "https://web.dev/articles/vitals"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "SEO & Dynamic OG Card Pipeline",
+        "deliverable": "Dynamic per-item metadata, auto-generated sitemap.xml, and branded Open Graph social previews.",
+        "doneWhen": [
+          "Zero layout shift (CLS < 0.05)",
+          "Valid Open Graph and canonical tags on every page"
+        ]
+      },
+      "milestone": "Ship fast, search-ready pages with crisp dynamic social previews."
+    },
+    {
+      "title": "Testing, Observability & Production Deploy",
+      "days": 5,
+      "objective": "Verify end-to-end journeys with Playwright, track runtime errors, and ship zero-downtime production builds.",
+      "skipIf": "you operate automated CI builds and live production Next.js deployments",
+      "learn": [
+        {
+          "title": "End-to-end tests with Playwright",
+          "links": [
+            {
+              "title": "Next.js Playwright Guide",
+              "url": "https://nextjs.org/docs/app/guides/testing/playwright"
+            }
+          ]
+        },
+        {
+          "title": "Production deployment, env vars & runtime logs",
+          "links": [
+            {
+              "title": "Next.js Production Checklist",
+              "url": "https://nextjs.org/docs/app/guides/production-checklist"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Deployed Full-Stack SaaS Starter",
+        "deliverable": "Production-deployed Next.js app passing type-check, lint, Playwright smoke tests, and Lighthouse audit.",
+        "doneWhen": [
+          "Green CI pipeline",
+          "Verified production signup, CRUD, and mobile layout"
+        ]
+      },
+      "milestone": "Deploy a full-stack Next.js application ready for real users and search engines."
+    }
+  ]
+}

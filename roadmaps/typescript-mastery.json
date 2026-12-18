@@ -1,0 +1,184 @@
+{
+  "title": "TypeScript Mastery",
+  "description": "Go beyond basic type annotations to master narrowing, discriminated unions, generics, utility types, and end-to-end runtime validation.",
+  "level": "Intermediate",
+  "icon": "typescript",
+  "capstone": "Author a fully type-safe API client and form validation toolkit with zero `any` types.",
+  "stages": [
+    {
+      "title": "Strict Mode, Narrowing & Control Flow",
+      "days": 4,
+      "objective": "Let TypeScript infer types automatically and use narrowing guards so illegal states become compile errors.",
+      "skipIf": "you always run strict: true with zero `any` casts",
+      "learn": [
+        {
+          "title": "tsconfig strict flags, unknown vs any & type narrowing",
+          "links": [
+            {
+              "title": "TypeScript Narrowing",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
+            }
+          ]
+        },
+        {
+          "title": "Type predicates, `in` checks & `satisfies` operator",
+          "links": [
+            {
+              "title": "TypeScript Everyday Types",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Strict Type Refactor Challenge",
+        "deliverable": "Convert a loosely typed JavaScript utility module to strict TypeScript with zero `any` or unsafe assertions.",
+        "doneWhen": [
+          "Passes tsc --strict --noUncheckedIndexedAccess",
+          "All runtime checks narrow cleanly"
+        ]
+      },
+      "milestone": "Eliminate `any` and catch null/undefined bugs automatically at compile time."
+    },
+    {
+      "title": "Discriminated Unions & Exhaustive Modeling",
+      "days": 5,
+      "objective": "Model domain workflows, async states, and API responses so impossible combinations cannot even be represented.",
+      "skipIf": "you regularly model state machines with discriminated unions and assertNever",
+      "learn": [
+        {
+          "title": "Discriminated unions & `never` exhaustiveness checks",
+          "links": [
+            {
+              "title": "TypeScript Handbook: Unions",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html#discriminated-unions"
+            }
+          ]
+        },
+        {
+          "title": "Branded types for IDs, emails & validated primitives",
+          "links": [
+            {
+              "title": "Total TypeScript Tips",
+              "url": "https://www.totaltypescript.com/concepts"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Type-Safe Order & Async State Machine",
+        "deliverable": "A reducer and renderer handling idle/loading/success/error states with exhaustive compile-time checks.",
+        "doneWhen": [
+          "Adding a new state triggers a compile error until handled",
+          "Branded IDs prevent mixing user and order IDs"
+        ]
+      },
+      "milestone": "Make illegal application states unrepresentable with discriminated unions."
+    },
+    {
+      "title": "Generics & Built-In Utility Types",
+      "days": 5,
+      "objective": "Write reusable functions, hooks, and data helpers that preserve exact caller types without duplicating interfaces.",
+      "skipIf": "you comfortably design constrained generic APIs and custom utility types",
+      "learn": [
+        {
+          "title": "Generic functions, constraints (`extends`) & defaults",
+          "links": [
+            {
+              "title": "TypeScript Generics",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/generics.html"
+            }
+          ]
+        },
+        {
+          "title": "Pick, Omit, Partial, Record, ReturnType & Awaited",
+          "links": [
+            {
+              "title": "Utility Types Reference",
+              "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Typed Cache & Event Emitter Library",
+        "deliverable": "A generic EventEmitter and typed query wrapper where event payloads autocomplete per event name.",
+        "doneWhen": [
+          "Zero manual type annotations needed at call sites",
+          "Wrong payload shape fails compile"
+        ]
+      },
+      "milestone": "Build ergonomic, self-documenting generic helpers with automatic inference."
+    },
+    {
+      "title": "Conditional, Mapped & Template Literal Types",
+      "days": 4,
+      "objective": "Understand type-level transformations cleanly without turning your codebase into unreadable type gymnastics.",
+      "skipIf": "you can read and write mapped, conditional, and `infer` types cleanly",
+      "learn": [
+        {
+          "title": "keyof, indexed access & mapped types",
+          "links": [
+            {
+              "title": "Mapped Types",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/mapped-types.html"
+            }
+          ]
+        },
+        {
+          "title": "Conditional types, `infer` & template literal types",
+          "links": [
+            {
+              "title": "Template Literal Types",
+              "url": "https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Typed Route & Query Param Builder",
+        "deliverable": "A URL helper extracting `:param` names from route strings so missing or mistyped params fail at compile time.",
+        "doneWhen": [
+          "Infers route parameter keys from string literals",
+          "Readable, well-commented type helpers"
+        ]
+      },
+      "milestone": "Create practical type-level utilities for routes, schemas, and builders."
+    },
+    {
+      "title": "Runtime Boundaries & End-to-End Type Safety",
+      "days": 3,
+      "objective": "Remember TypeScript disappears at runtime: pair static types with Zod schemas at every network and storage boundary.",
+      "skipIf": "you infer static types from runtime schemas across client and server",
+      "learn": [
+        {
+          "title": "Schema-first validation with Zod (`z.infer`)",
+          "links": [
+            {
+              "title": "Zod Documentation",
+              "url": "https://zod.dev/"
+            }
+          ]
+        },
+        {
+          "title": "Type-safe fetch wrappers & API contracts",
+          "links": [
+            {
+              "title": "TypeScript Module Resolution",
+              "url": "https://www.typescriptlang.org/docs/handbook/modules/theory.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "End-to-End Typed API Client",
+        "deliverable": "A typed HTTP client validating all API responses with Zod and surfacing discriminated error results.",
+        "doneWhen": [
+          "Catches malformed server JSON at runtime",
+          "Full IDE autocomplete across all endpoints"
+        ]
+      },
+      "milestone": "Guarantee both compile-time and runtime type safety across every API boundary."
+    }
+  ]
+}

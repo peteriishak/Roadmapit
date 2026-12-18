@@ -1,0 +1,276 @@
+{
+  "title": "How to market your website like a Pro",
+  "description": "Plan, launch and measure a website marketing campaign that drives tracked traffic and sign-ups.",
+  "level": "Beginner",
+  "icon": "megaphone",
+  "capstone": "Run a 2-week acquisition campaign with UTM-tracked channels and a measured results report.",
+  "stages": [
+    {
+      "title": "Audience and positioning",
+      "days": 2,
+      "objective": "Pick one visitor segment and one job to be done; a narrow, specific promise converts better than a broad one that tries to fit everyone.",
+      "skipIf": "you can already write a segment-specific value proposition and test it on real visitors.",
+      "learn": [
+        {
+          "title": "Jobs-to-be-done framing of visitor intent",
+          "links": [
+            {
+              "title": "Know Your Customers' \"Jobs to Be Done\" (HBR)",
+              "url": "https://hbr.org/2016/09/know-your-customers-jobs-to-be-done"
+            }
+          ]
+        },
+        {
+          "title": "Behavioral personas versus demographic segments"
+        },
+        {
+          "title": "Value proposition structure: customer jobs, pains, gains",
+          "links": [
+            {
+              "title": "Value Proposition Canvas (Strategyzer)",
+              "url": "https://www.strategyzer.com/canvas/value-proposition-canvas"
+            },
+            {
+              "title": "Positioning (marketing)",
+              "url": "https://en.wikipedia.org/wiki/Positioning_(marketing)"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Audience Profile and Tested Value Proposition",
+        "deliverable": "A one-page audience profile and a one-line value proposition, validated in five recorded visitor tests.",
+        "doneWhen": [
+          "Five real visitors tested, none of them team members or friends",
+          "Profile names one segment, one job, and at least three pains",
+          "Value proposition is 15 words or fewer and names audience and outcome",
+          "Test log records each visitor's restated proposition and verdict"
+        ],
+        "need": [
+          "Current site URL and homepage copy",
+          "Two to three hypotheses about target visitors",
+          "Five-visitor recruitment list of real, non-team people"
+        ],
+        "result": [
+          "Audience profile: segment, job, pains, triggers, objections",
+          "One-line value proposition with test log and recall verdicts"
+        ],
+        "watchOutFor": [
+          "Visitor falls outside the target segment; record but exclude from the count",
+          "Visitor cannot restate the proposition after five seconds; log as a failed recall",
+          "Two plausible segments conflict; pick one for the test and note the rejected one"
+        ],
+        "keepTo": [
+          "Test with the live page or a static mockup only, no paid ads",
+          "Five-second recall test uses a fixed script for every visitor"
+        ]
+      },
+      "questions": [
+        "Why does narrowing to one segment and one job usually raise conversion, and what do you give up by doing it?",
+        "Given a visitor who restates your proposition correctly but never clicks, what does that result tell you about the proposition versus the page?"
+      ],
+      "milestone": "Written audience profile and one-line value proposition tested on five real visitors."
+    },
+    {
+      "title": "Analytics and tracking setup",
+      "days": 2,
+      "objective": "Attribution is only as good as tag consistency: one tracking tag per page, strict UTM naming, and verification before any traffic is counted.",
+      "skipIf": "you can install GA4 on a site and confirm a tagged test link in real-time reports",
+      "learn": [
+        {
+          "title": "GA4 events, parameters and conversions"
+        },
+        {
+          "title": "gtag.js installation and measurement ID"
+        },
+        {
+          "title": "UTM parameter naming and source/medium attribution",
+          "links": [
+            {
+              "title": "URLSearchParams",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams"
+            }
+          ]
+        },
+        {
+          "title": "Data layer pushes for custom event tracking"
+        }
+      ],
+      "build": {
+        "title": "Verified tracking and UTM setup",
+        "deliverable": "Instrument the landing site with a GA4 tag, one conversion event and a UTM link register verified live.",
+        "doneWhen": [
+          "Real-time report shows a hit from each test UTM link",
+          "Source and medium match the register exactly, lowercase",
+          "Conversion event fires once per form submit, not per load",
+          "Each page loads exactly one GA4 tag in the page source"
+        ],
+        "need": [
+          "Site URL and GA4 measurement ID",
+          "Tracking plan listing events and conversion name",
+          "Campaign list with channel, medium and content values"
+        ],
+        "result": [
+          "Live GA4 tag firing on every page",
+          "Conversion event visible in real-time reports",
+          "UTM link register with one lowercase row per channel",
+          "Screenshots of real-time source/medium hits"
+        ],
+        "watchOutFor": [
+          "Duplicate tag firing counted twice on one page load",
+          "Mixed-case UTM values splitting one channel into two rows",
+          "Own-domain or redirect hops overwriting the original source"
+        ],
+        "keepTo": [
+          "Use one GA4 property and one measurement ID only",
+          "No paid ad accounts or third-party tag managers"
+        ]
+      },
+      "questions": [
+        "A link tagged utm_source=Newsletter appears as a separate channel from utm_source=newsletter. Why does this happen, and how do you prevent it in the link register?",
+        "A test visit appears in real-time reports but the conversion count stays at zero. Name two causes that would produce this and how you would isolate each."
+      ],
+      "milestone": "Analytics tracking and UTM-tagged links verified in live real-time reports."
+    },
+    {
+      "title": "SEO and on-page content",
+      "days": 2,
+      "objective": "Each page targets one search intent across its title, meta description and H1, and the sitemap lists only the canonical URLs that state it.",
+      "skipIf": "write unique titles, meta descriptions and a valid sitemap.xml for two pages",
+      "learn": [
+        {
+          "title": "Title and meta description length and uniqueness",
+          "links": [
+            {
+              "title": "The title element - MDN",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title"
+            }
+          ]
+        },
+        {
+          "title": "Sitemap XML structure, loc and lastmod rules",
+          "links": [
+            {
+              "title": "Sitemaps XML format - sitemaps.org",
+              "url": "https://www.sitemaps.org/protocol.html"
+            }
+          ]
+        },
+        {
+          "title": "Canonical URLs to consolidate duplicate pages"
+        },
+        {
+          "title": "Heading hierarchy as on-page intent signal",
+          "links": [
+            {
+              "title": "Heading elements (h1-h6) - MDN",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Two SEO-ready landing pages",
+        "deliverable": "Two static landing pages with unique title, meta description, H1 and canonical link, plus a sitemap.xml listing both.",
+        "doneWhen": [
+          "Each title is 30-60 characters and differs from the other page",
+          "Each meta description is 70-160 characters and unique",
+          "Each page has exactly one h1 matching its target phrase",
+          "sitemap.xml passes xmllint --noout and lists canonical URLs only"
+        ],
+        "need": [
+          "Value proposition and audience profile from phase 1",
+          "One target search phrase per page",
+          "Production base URL over https"
+        ],
+        "result": [
+          "index.html and a second landing page in HTML",
+          "sitemap.xml with absolute https URLs and lastmod dates"
+        ],
+        "watchOutFor": [
+          "Two pages sharing a title or description text",
+          "Trailing slash mismatch between canonical link and sitemap loc",
+          "Description outside 70-160 characters or missing entirely"
+        ],
+        "keepTo": [
+          "Hand-written HTML and XML only, no CMS or SEO plugins",
+          "Validate sitemap with xmllint or an XML parser, no online validators"
+        ]
+      },
+      "questions": [
+        "Why does a duplicate title or description across two landing pages weaken both, and what exactly do you change to fix it?",
+        "What belongs in sitemap.xml and what should be left out, and what breaks if a non-canonical URL is listed?"
+      ],
+      "milestone": "Two landing pages with unique titles, meta descriptions and a valid sitemap.xml."
+    },
+    {
+      "title": "Channel campaign and measurement",
+      "days": 1,
+      "objective": "Results count only when each channel's UTM tags are fixed before launch and compared against a pre-launch baseline.",
+      "skipIf": "run a tagged two-channel campaign and show lift over baseline with a sample-size caveat.",
+      "learn": [
+        {
+          "title": "UTM naming conventions for channel tagging",
+          "links": [
+            {
+              "title": "Campaign URL Builder",
+              "url": "https://ga-dev-tools.google/campaign-url-builder/"
+            }
+          ]
+        },
+        {
+          "title": "Referrer policy and lost source data",
+          "links": [
+            {
+              "title": "Referrer-Policy header - MDN",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy"
+            }
+          ]
+        },
+        {
+          "title": "Baseline lift and sample-size limits",
+          "links": [
+            {
+              "title": "A/B Testing Sample Size Calculator - Evan Miller",
+              "url": "https://www.evanmiller.org/ab-testing/sample-size.html"
+            }
+          ]
+        }
+      ],
+      "build": {
+        "title": "Two-Channel Campaign Results Report",
+        "deliverable": "A live two-channel campaign with UTM-tagged links and a written report comparing results to baseline.",
+        "doneWhen": [
+          "Every live link resolves and shows its UTM values in real-time reports",
+          "Results table matches analytics export totals within 1%",
+          "Report states baseline period and comparison method explicitly",
+          "Report names at least one caveat that limits the conclusion"
+        ],
+        "need": [
+          "Pre-launch 14-day baseline export from analytics",
+          "Two chosen channels with budget or post schedule",
+          "UTM scheme sheet with source, medium, campaign values"
+        ],
+        "result": [
+          "Two live channel placements with tagged URLs",
+          "Results table: sessions, conversions, rate per channel",
+          "Written report with lift vs. baseline and caveats"
+        ],
+        "watchOutFor": [
+          "Channel reports zero sessions or conversions",
+          "Traffic stripped of UTMs shows as direct",
+          "Sample too small to separate lift from noise"
+        ],
+        "keepTo": [
+          "Two channels only; no paid spend above 50 USD total",
+          "Report capped at 600 words"
+        ]
+      },
+      "questions": [
+        "Why must UTM values be fixed before launch rather than chosen per post, and what breaks in the report if they drift?",
+        "If channel A shows a 20% lift over baseline on 35 sessions, what would you write in the report to keep the conclusion honest?"
+      ],
+      "milestone": "Live campaign on two channels with a written results report against baseline."
+    }
+  ]
+}

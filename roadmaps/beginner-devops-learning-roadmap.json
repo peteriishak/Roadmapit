@@ -1,0 +1,369 @@
+{
+  "title": "Beginner DevOps Learning Roadmap",
+  "description": "This roadmap guides beginners through foundational Linux, scripting, Git, CI/CD, Docker, Kubernetes, IaC, and monitoring, providing a balanced approach to theory and hands-on practice over 90 days.",
+  "level": "Beginner",
+  "icon": "cloud",
+  "stages": [
+    {
+      "title": "Days 1-9: Linux & Networking Fundamentals",
+      "days": 9,
+      "objective": "Establish a strong foundation in Linux command-line operations and basic networking concepts essential for DevOps.",
+      "learn": [
+        {
+          "title": "What is Linux? Introduction to Operating Systems"
+        },
+        {
+          "title": "Common Linux distributions (Ubuntu, CentOS)"
+        },
+        {
+          "title": "Basic Linux commands (ls, cd, pwd, mkdir, rm, cp, mv, cat, less, grep)"
+        },
+        {
+          "title": "Linux file system hierarchy (/, /bin, /etc, /var, /home)"
+        },
+        {
+          "title": "User management and permissions (chmod, chown)"
+        },
+        {
+          "title": "Package management (apt, yum) and software installation"
+        },
+        {
+          "title": "Introduction to Networking: IP addresses, DNS, ports, firewalls"
+        },
+        {
+          "title": "SSH (Secure Shell) for remote access"
+        }
+      ],
+      "practice": [
+        "Set up a Linux Virtual Machine (e.g., using VirtualBox or WSL2)",
+        "Practice core Linux commands and navigate the file system",
+        "Create/manage users and assign file permissions",
+        "Install and update software packages using apt/yum",
+        "Connect to a remote server using SSH"
+      ],
+      "milestone": "Proficiency in basic Linux commands and secure remote access."
+    },
+    {
+      "title": "Days 10-18: Scripting Essentials & Basic Tools",
+      "days": 9,
+      "objective": "Develop fundamental scripting skills in Python and Bash for automation, and become familiar with common text processing tools.",
+      "learn": [
+        {
+          "title": "Introduction to Python for scripting: variables, data types, control flow (if/else, loops), functions"
+        },
+        {
+          "title": "Working with files in Python"
+        },
+        {
+          "title": "Introduction to Bash scripting: variables, conditionals, loops, functions"
+        },
+        {
+          "title": "Executing Bash scripts and setting permissions"
+        },
+        {
+          "title": "Text processing tools: grep, sed, awk"
+        },
+        {
+          "title": "Environment variables and their use"
+        }
+      ],
+      "practice": [
+        "Write simple Python scripts to automate file operations or data manipulation",
+        "Create Bash scripts for system maintenance tasks (e.g., backup, log rotation)",
+        "Use grep, sed, and awk to parse and manipulate text files",
+        "Automate a basic task by combining Python and Bash scripts"
+      ],
+      "milestone": "Ability to write basic automation scripts in Python and Bash."
+    },
+    {
+      "title": "Days 19-27: Version Control with Git",
+      "days": 9,
+      "objective": "Master Git for version control, including branching, merging, and collaborating with remote repositories like GitHub.",
+      "learn": [
+        {
+          "title": "What is Version Control? Why Git?"
+        },
+        {
+          "title": "Git architecture: working directory, staging area, local repository"
+        },
+        {
+          "title": "Basic Git commands: init, add, commit, status, log, diff"
+        },
+        {
+          "title": "Branching and Merging: creating, switching, deleting branches"
+        },
+        {
+          "title": "Handling merge conflicts"
+        },
+        {
+          "title": "Working with remote repositories (GitHub/GitLab): clone, pull, push, fetch"
+        },
+        {
+          "title": "Introduction to Pull Requests/Merge Requests"
+        }
+      ],
+      "practice": [
+        "Initialize a local Git repository and track changes",
+        "Create and manage branches for new features",
+        "Perform merges and resolve merge conflicts manually",
+        "Push local changes to a remote GitHub repository",
+        "Collaborate on a small project using branches and pull requests"
+      ],
+      "milestone": "Proficient use of Git for individual and collaborative version control."
+    },
+    {
+      "title": "Days 28-36: Introduction to CI/CD & Automation",
+      "days": 9,
+      "objective": "Understand the core concepts of Continuous Integration/Continuous Delivery and get an initial exposure to CI/CD tools.",
+      "learn": [
+        {
+          "title": "What is CI/CD? Benefits and principles"
+        },
+        {
+          "title": "Phases of a CI/CD pipeline (build, test, deploy)"
+        },
+        {
+          "title": "Introduction to Continuous Integration (CI): automated builds and testing"
+        },
+        {
+          "title": "Introduction to Continuous Delivery/Deployment (CD): automated releases"
+        },
+        {
+          "title": "Overview of popular CI/CD tools (Jenkins, GitLab CI, GitHub Actions)"
+        },
+        {
+          "title": "Basic concepts of build automation tools (e.g., Maven, npm – conceptual only)"
+        },
+        {
+          "title": "Webhooks and basic integrations"
+        }
+      ],
+      "practice": [
+        "Explore the UI of a CI/CD platform (e.g., GitHub Actions web interface)",
+        "Set up a basic CI pipeline to automatically build and test a simple application (e.g., Python script)",
+        "Trigger builds automatically on code pushes to a Git repository",
+        "Interpret CI/CD pipeline logs and identify failures"
+      ],
+      "milestone": "Conceptual understanding of CI/CD principles and basic interaction with a CI/CD platform."
+    },
+    {
+      "title": "Days 37-45: Review & Catch-up",
+      "days": 9,
+      "review": true,
+      "objective": "Consolidate learning from previous phases, reinforce challenging concepts, and address any gaps in understanding.",
+      "learn": [
+        {
+          "title": "Review of Linux fundamentals and advanced commands"
+        },
+        {
+          "title": "Revisiting Python and Bash scripting challenges"
+        },
+        {
+          "title": "Deep dive into complex Git scenarios (rebase, cherry-pick - conceptual)"
+        },
+        {
+          "title": "Re-evaluation of CI/CD concepts and chosen tool"
+        }
+      ],
+      "practice": [
+        "Re-do challenging exercises from previous phases",
+        "Work on a small personal project integrating Git and a simple CI script",
+        "Read official documentation for chosen tools",
+        "Engage in online forums for clarification",
+        "Take a planned break to prevent burnout"
+      ],
+      "milestone": "Solidified understanding of initial DevOps foundations; refreshed and ready for new challenges."
+    },
+    {
+      "title": "Days 46-54: Containerization with Docker",
+      "days": 9,
+      "objective": "Learn to containerize applications using Docker, manage images and containers, and orchestrate multi-container setups with Docker Compose.",
+      "learn": [
+        {
+          "title": "What are containers? Introduction to containerization vs. VMs"
+        },
+        {
+          "title": "Docker architecture: Daemon, Client, Images, Containers, Registries (Docker Hub)"
+        },
+        {
+          "title": "Installing Docker Engine"
+        },
+        {
+          "title": "Docker commands: run, ps, stop, start, rm, rmi, images, pull, push"
+        },
+        {
+          "title": "Dockerfile: syntax, instructions (FROM, RUN, CMD, ENTRYPOINT, EXPOSE, ENV, WORKDIR)"
+        },
+        {
+          "title": "Building custom Docker images"
+        },
+        {
+          "title": "Docker volumes for persistent data"
+        },
+        {
+          "title": "Docker networking basics"
+        },
+        {
+          "title": "Introduction to Docker Compose: defining multi-service applications"
+        }
+      ],
+      "practice": [
+        "Install Docker on your system",
+        "Run various official Docker images (e.g., Nginx, Redis)",
+        "Create Dockerfiles to containerize simple web applications (e.g., Python Flask app)",
+        "Build, tag, and push custom images to Docker Hub",
+        "Use Docker Compose to run a multi-container application (e.g., web app with a database)"
+      ],
+      "milestone": "Ability to containerize applications and manage them with Docker and Docker Compose."
+    },
+    {
+      "title": "Days 55-63: Infrastructure as Code (Terraform & Ansible)",
+      "days": 9,
+      "objective": "Grasp the principles of Infrastructure as Code and gain practical experience with Terraform for provisioning and Ansible for configuration management.",
+      "learn": [
+        {
+          "title": "What is Infrastructure as Code (IaC)? Benefits and principles"
+        },
+        {
+          "title": "Declarative vs. Imperative IaC"
+        },
+        {
+          "title": "Introduction to Terraform: HCL (HashiCorp Configuration Language)"
+        },
+        {
+          "title": "Terraform basics: providers, resources, variables, outputs, state file"
+        },
+        {
+          "title": "Terraform commands: init, plan, apply, destroy"
+        },
+        {
+          "title": "Introduction to Ansible: agentless configuration management"
+        },
+        {
+          "title": "Ansible architecture: control node, managed nodes, inventory"
+        },
+        {
+          "title": "Ansible playbooks: tasks, modules, variables, handlers"
+        },
+        {
+          "title": "Basic Ansible roles and command-line ad-hoc commands"
+        }
+      ],
+      "practice": [
+        "Install Terraform and configure a cloud provider (e.g., AWS Free Tier)",
+        "Write Terraform configurations to provision basic cloud resources (e.g., EC2 instance, VPC)",
+        "Apply and destroy infrastructure using Terraform",
+        "Install Ansible and create an inventory file",
+        "Write Ansible playbooks to configure a web server (e.g., Nginx) on a provisioned EC2 instance",
+        "Run ad-hoc Ansible commands to manage remote hosts"
+      ],
+      "milestone": "Capability to provision cloud infrastructure with Terraform and configure it with Ansible."
+    },
+    {
+      "title": "Days 64-72: Container Orchestration with Kubernetes",
+      "days": 9,
+      "objective": "Understand the fundamentals of Kubernetes and deploy, manage, and scale containerized applications on a basic cluster.",
+      "learn": [
+        {
+          "title": "What is Kubernetes? Benefits of container orchestration"
+        },
+        {
+          "title": "Kubernetes architecture: Master and Worker Nodes, Pods, Deployments, Services, Namespaces"
+        },
+        {
+          "title": "kubectl: The Kubernetes command-line tool"
+        },
+        {
+          "title": "YAML for Kubernetes manifests"
+        },
+        {
+          "title": "Key Kubernetes objects: Pods, Deployments, ReplicaSets"
+        },
+        {
+          "title": "Services: exposing applications within and outside the cluster"
+        },
+        {
+          "title": "Basic networking in Kubernetes"
+        },
+        {
+          "title": "Setting up a local Kubernetes cluster (Minikube or Kind)"
+        }
+      ],
+      "practice": [
+        "Set up a local Kubernetes cluster using Minikube or Kind",
+        "Use kubectl to interact with the cluster (get nodes, pods, services)",
+        "Write YAML manifests for a simple Pod and Deployment",
+        "Deploy a containerized application to Kubernetes",
+        "Expose the application using a Kubernetes Service",
+        "Scale a deployment up and down"
+      ],
+      "milestone": "Basic understanding of Kubernetes concepts and ability to deploy and manage simple applications."
+    },
+    {
+      "title": "Days 73-81: Monitoring, Logging & Security Basics",
+      "days": 9,
+      "objective": "Learn the importance of monitoring and logging, explore basic tools, and understand fundamental security practices in a DevOps context.",
+      "learn": [
+        {
+          "title": "Importance of Monitoring and Logging in DevOps"
+        },
+        {
+          "title": "Metrics vs. Logs vs. Traces (conceptual)"
+        },
+        {
+          "title": "Introduction to Prometheus: architecture, exporters, basic querying (PromQL)"
+        },
+        {
+          "title": "Introduction to Grafana: creating dashboards for visualization"
+        },
+        {
+          "title": "Basic concepts of centralized logging with ELK Stack (Elasticsearch, Logstash, Kibana)"
+        },
+        {
+          "title": "DevOps Security (DevSecOps) principles: 'Shift Left'"
+        },
+        {
+          "title": "Secrets management (e.g., environment variables, basic vaults - conceptual)"
+        },
+        {
+          "title": "Least privilege principle and basic network security"
+        }
+      ],
+      "practice": [
+        "Set up Prometheus to monitor a basic application or system metrics",
+        "Create simple dashboards in Grafana to visualize metrics from Prometheus",
+        "Explore basic log collection and viewing using a tool like rsyslog or a simple ELK setup",
+        "Implement basic security best practices for your containerized applications (e.g., non-root user in Dockerfile)"
+      ],
+      "milestone": "Ability to implement basic monitoring, logging, and foundational security practices."
+    },
+    {
+      "title": "Days 82-90: Final Project Integration & Advanced Concepts Preview",
+      "days": 9,
+      "review": true,
+      "objective": "Integrate learned tools into a cohesive project, reinforce understanding, and identify next steps for advanced learning.",
+      "learn": [
+        {
+          "title": "Review of all learned concepts: Linux, Git, CI/CD, Docker, IaC, Kubernetes, Monitoring"
+        },
+        {
+          "title": "Project planning and architectural considerations"
+        },
+        {
+          "title": "Troubleshooting common issues across the toolchain"
+        },
+        {
+          "title": "Introduction to advanced topics: Service Mesh (Istio), Serverless, Cloud-Native security, FinOps (conceptual)"
+        }
+      ],
+      "practice": [
+        "Design and implement a final project that integrates: Git, CI/CD for a Dockerized application, deployed to Kubernetes via IaC, with basic monitoring.",
+        "Document the project architecture and deployment process.",
+        "Troubleshoot and debug issues encountered during project integration.",
+        "Present the final project and discuss design choices and challenges.",
+        "Research and outline a personal learning path for the next 3-6 months based on interests."
+      ],
+      "milestone": "Successful completion of an end-to-end DevOps project and a clear path for continued learning."
+    }
+  ]
+}

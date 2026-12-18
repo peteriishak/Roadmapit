@@ -1,6 +1,6 @@
 # Roadmapit roadmaps
 
-Free, step-by-step roadmaps for learning anything: cooking, languages, strength training, guitar, money, gardening, drawing, programming and more. Read them at [roadmapit.xyz](https://roadmapit.xyz/roadmaps).
+Free, step-by-step roadmaps for tech and growth: AI, programming, web development, cloud and DevOps, design, marketing, business, money and career, plus a few for everyday life. Read them at [roadmapit.xyz](https://roadmapit.xyz/roadmaps).
 
 This repository holds the roadmaps written by the Roadmapit Team, one file each, so that anyone can make them better. When a change is merged here, the roadmap on the site updates by itself.
 
